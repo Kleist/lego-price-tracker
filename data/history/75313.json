@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-27",
+    "minPriceDkk": 10999,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 10999,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-star-wars-at-at-75313/239T5U/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-27",
+    "minPriceDkk": 2499,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 2499,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-disney-sanderson-soestrenes-hytte-21341/23GZ95/"
+      }
+    ]
+  }
+]

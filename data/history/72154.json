@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-27",
+    "minPriceDkk": 1623,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1623,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-pokemon-ikoniske-traener-oejeblikke-poke-ball-72154/23Y684/"
+      }
+    ]
+  }
+]
