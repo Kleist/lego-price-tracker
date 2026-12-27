@@ -1,0 +1,174 @@
+import { describe, expect, it } from "vitest";
+import { evaluateAlerts, markAlertsSent } from "../src/alerts.ts";
+import {
+  buildCatalogSets,
+  buildThemeMap,
+  normalizeSetNum,
+  parseCsv,
+} from "../src/fetchers/catalog.ts";
+import {
+  extractSetNumFromLegoUrl,
+  parseDkkPrice,
+} from "../src/fetchers/lego-dk.ts";
+import { parseCoolshopHtml } from "../src/fetchers/shops/coolshop.ts";
+import { mergeShopOffers } from "../src/fetchers/shops/index.ts";
+import { formatAlertEmail } from "../src/notify/email.ts";
+import { ConfigSchema, type LegoSet } from "../src/types.ts";
+
+describe("catalog parsing and sorting", () => {
+  it("normalizes retail set numbers and ignores variants/gear", () => {
+    expect(normalizeSetNum("10316-1")).toBe("10316");
+    expect(normalizeSetNum("75192-1")).toBe("75192");
+    expect(normalizeSetNum("10316-2")).toBeNull();
+    expect(normalizeSetNum("5007622-1")).toBeNull();
+  });
+
+  it("sorts sets largest-first and keeps rated older sets", () => {
+    const themes = buildThemeMap(
+      parseCsv("id,name,parent_id\n1,Icons,\n2,Books,\n"),
+    );
+    const setRows = parseCsv(
+      [
+        "set_num,name,year,theme_id,num_parts,img_url",
+        '10307-1,"Eiffel Tower",2022,1,10001,https://example.com/10307.jpg',
+        '10316-1,"Rivendell",2023,1,6167,https://example.com/10316.jpg',
+        '75192-1,"Millennium Falcon",2017,1,7541,https://example.com/75192.jpg',
+        '99999-1,"LEGO Book",2024,2,10,https://example.com/book.jpg',
+      ].join("\n"),
+    );
+
+    const config = ConfigSchema.parse({ minYear: 2021, alerts: {} });
+    const prefs = { sets: { "75192": { interest: "yes" as const } } };
+
+    const result = buildCatalogSets(
+      setRows,
+      themes,
+      config,
+      prefs,
+      new Map(),
+    );
+
+    expect(result.map((s) => s.setNum)).toEqual(["10307", "75192", "10316"]);
+    expect(result[0]?.pieces).toBe(10001);
+  });
+});
+
+describe("Danish shop & LEGO DK parsers", () => {
+  it("parses Coolshop product card HTML for matching set", () => {
+    const html = `
+      <div class="product__card">
+        <button class="product__card-add-to-basket"></button>
+        <div class="product__card-price">3.399 kr</div>
+        <a href="/produkt/lego-rivendell-10316/abc/" class="product__card-link">
+          <h3 class="product__card-title">LEGO - Ringenes Herre - Kløvedal (10316).</h3>
+        </a>
+      </div>
+    `;
+    const offer = parseCoolshopHtml(html, "10316");
+    expect(offer).toEqual({
+      shop: "Coolshop.dk",
+      priceDkk: 3399,
+      inStock: true,
+      url: "https://www.coolshop.dk/produkt/lego-rivendell-10316/abc/",
+    });
+  });
+
+  it("extracts LEGO DK prices and set numbers", () => {
+    expect(parseDkkPrice("Pris 3.899,00 kr.")).toBe(3899);
+    expect(parseDkkPrice("999 kr")).toBe(999);
+    expect(
+      extractSetNumFromLegoUrl("/da-dk/product/rivendell-10316"),
+    ).toBe("10316");
+  });
+
+  it("merges shop offers and computes lowest in-stock price and shop count", () => {
+    const merged = mergeShopOffers(
+      [
+        { shop: "Proshop.dk", priceDkk: 3299, inStock: true },
+        { shop: "Coolshop.dk", priceDkk: 3399, inStock: true },
+        { shop: "proshop.dk", priceDkk: 3499, inStock: true },
+        { shop: "Bilka", priceDkk: 2999, inStock: false },
+      ],
+      6,
+    );
+    expect(merged.minPriceDkk).toBe(3299);
+    expect(merged.cheapestShop).toBe("Proshop.dk");
+    expect(merged.shopsInStock).toBe(6);
+    expect(merged.offers).toHaveLength(3);
+  });
+});
+
+describe("alert evaluation and email formatting", () => {
+  const sampleSet: LegoSet = {
+    setNum: "10316",
+    rebrickableSetNum: "10316-1",
+    name: "The Lord of the Rings: Rivendell",
+    year: 2023,
+    theme: "Icons",
+    pieces: 6167,
+    imageUrl: null,
+    rebrickableUrl: "https://rebrickable.com/sets/10316-1/",
+    legoDkUrl: "https://www.lego.com/da-dk/product/10316",
+    pricerunnerUrl: "https://www.pricerunner.dk/sp/lego-10316.html",
+    retiringSoon: true,
+    exitDate: "2026-12-31",
+    legoPriceDkk: 3899,
+    latestMinPriceDkk: 2999,
+    latestShopsInStock: 2,
+    latestCheapestShop: "Coolshop.dk",
+    lastCheckedAt: "2026-12-27T06:00:00Z",
+  };
+
+  it("triggers retiring_soon, target_price, price_drop, and low_stock alerts and respects cooldown", () => {
+    const config = ConfigSchema.parse({ alerts: {} });
+    const preferences = {
+      sets: {
+        "10316": { interest: "yes" as const, maxPriceDkk: 3100 },
+      },
+    };
+    const today = "2026-12-27T06:00:00Z";
+    const events = evaluateAlerts({
+      sets: [sampleSet],
+      preferences,
+      config,
+      historyBySet: new Map(),
+      alertsSent: { sent: {} },
+      todayIso: today,
+    });
+
+    expect(events.map((e) => e.kind)).toEqual([
+      "retiring_soon",
+      "target_price",
+      "price_drop",
+      "low_stock",
+    ]);
+
+    const email = formatAlertEmail(events);
+    expect(email.subject).toContain("Last Chance to Buy");
+    expect(email.html).toContain("10316");
+
+    const updatedSent = markAlertsSent({ sent: {} }, events, today);
+    const repeatEvents = evaluateAlerts({
+      sets: [sampleSet],
+      preferences,
+      config,
+      historyBySet: new Map(),
+      alertsSent: updatedSent,
+      todayIso: "2026-12-28T06:00:00Z",
+    });
+    expect(repeatEvents).toHaveLength(0);
+  });
+
+  it("ignores sets rated no", () => {
+    const config = ConfigSchema.parse({ alerts: {} });
+    const events = evaluateAlerts({
+      sets: [sampleSet],
+      preferences: { sets: { "10316": { interest: "no" } } },
+      config,
+      historyBySet: new Map(),
+      alertsSent: { sent: {} },
+      todayIso: "2026-12-27T06:00:00Z",
+    });
+    expect(events).toHaveLength(0);
+  });
+});

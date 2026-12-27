@@ -1,0 +1,4 @@
+{
+  "_comment": "Rate LEGO sets by set number (without -1 suffix). interest: 'yes' | 'maybe' | 'no'. Optional maxPriceDkk and note.",
+  "sets": {}
+}

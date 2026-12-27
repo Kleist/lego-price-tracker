@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEGO DK Price &amp; Stock Tracker</title>
+    <link rel="stylesheet" href="/web/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div>
+          <h1>LEGO DK Price &amp; Stock Tracker</h1>
+          <p class="subtitle">
+            All active sets sorted largest-first · Danish prices, in-stock shop count &amp; Last Chance to Buy
+          </p>
+        </div>
+        <div id="updated-at" class="updated-at"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="stats-bar" class="stats-bar"></section>
+
+      <section class="controls">
+        <div class="tabs" role="tablist" aria-label="Filter by interest">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="unrated">Unrated</button>
+          <button class="tab" data-filter="yes">Yes</button>
+          <button class="tab" data-filter="maybe">Maybe</button>
+          <button class="tab" data-filter="no">No</button>
+          <button class="tab tab-retiring" data-filter="retiring">
+            Last Chance to Buy
+          </button>
+        </div>
+
+        <div class="search-row">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search by set number, name, or theme..."
+            aria-label="Search sets"
+          />
+          <select id="min-pieces-select" aria-label="Minimum pieces">
+            <option value="0">All sizes (largest first)</option>
+            <option value="500">500+ pieces</option>
+            <option value="1000">1,000+ pieces</option>
+            <option value="1500">1,500+ pieces</option>
+            <option value="2000">2,000+ pieces</option>
+            <option value="3000">3,000+ pieces</option>
+          </select>
+        </div>
+      </section>
+
+      <div id="results-meta" class="results-meta"></div>
+      <section id="sets-grid" class="sets-grid"></section>
+
+      <div class="load-more-wrap">
+        <button id="load-more-btn" class="load-more-btn" hidden>
+          Show more sets
+        </button>
+      </div>
+    </main>
+
+    <dialog id="detail-dialog" class="detail-dialog">
+      <div class="dialog-header">
+        <div>
+          <div id="dialog-badges" class="card-badges"></div>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-meta" class="dialog-meta"></p>
+        </div>
+        <button id="dialog-close" class="dialog-close" aria-label="Close">
+          &times;
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <div id="dialog-links" class="dialog-links"></div>
+
+        <div class="charts-grid">
+          <div class="chart-card">
+            <h3>Lowest Danish Price Over Time (DKK)</h3>
+            <div class="chart-wrap">
+              <canvas id="price-chart"></canvas>
+            </div>
+            <p id="price-empty" class="empty-note" hidden>
+              No price history recorded yet.
+            </p>
+          </div>
+
+          <div class="chart-card">
+            <h3>Danish Shops In Stock Over Time</h3>
+            <div class="chart-wrap">
+              <canvas id="shops-chart"></canvas>
+            </div>
+            <p id="shops-empty" class="empty-note" hidden>
+              No Danish shop stock history recorded yet.
+            </p>
+          </div>
+        </div>
+
+        <div id="dialog-offers-wrap" class="offers-wrap" hidden>
+          <h3>Latest Danish Shop Offers</h3>
+          <table class="offers-table">
+            <thead>
+              <tr>
+                <th>Shop</th>
+                <th>Status</th>
+                <th class="num">Price (DKK)</th>
+              </tr>
+            </thead>
+            <tbody id="dialog-offers-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/web/main.ts"></script>
+  </body>
+</html>

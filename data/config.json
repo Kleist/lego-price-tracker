@@ -1,0 +1,14 @@
+{
+  "minYear": 2021,
+  "minPiecesForCatalog": 1,
+  "minPiecesForPriceTracking": 1500,
+  "maxDailyPriceChecks": 80,
+  "requestDelayMs": 1200,
+  "useBrowserFetchers": true,
+  "alerts": {
+    "interests": ["yes", "maybe"],
+    "onRetiringSoon": true,
+    "lowShopCountThreshold": 3,
+    "priceDropPercentThreshold": 15
+  }
+}
