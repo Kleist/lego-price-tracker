@@ -1,5 +1,5 @@
 {
-  "minYear": 2021,
+  "minYear": 2023,
   "minPiecesForCatalog": 1,
   "minPiecesForPriceTracking": 1500,
   "maxDailyPriceChecks": 80,

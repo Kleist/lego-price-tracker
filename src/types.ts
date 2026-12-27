@@ -63,6 +63,8 @@ export const LegoSetSchema = z.object({
   legoDkUrl: z.string().url(),
   pricerunnerUrl: z.string().url(),
   retiringSoon: z.boolean().default(false),
+  retired: z.boolean().default(false),
+  availability: z.string().nullable().default(null),
   exitDate: z.string().nullable().default(null),
   legoPriceDkk: z.number().positive().nullable().default(null),
   latestMinPriceDkk: z.number().positive().nullable().default(null),

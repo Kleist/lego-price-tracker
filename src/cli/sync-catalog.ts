@@ -28,20 +28,43 @@ export async function runSyncCatalog(): Promise<void> {
     years,
     process.env.BRICKSET_API_KEY,
   );
+  const todayDate = new Date().toISOString().slice(0, 10);
+  const nonRetailAvailabilities = new Set([
+    "Not sold",
+    "Promotional",
+    "Promotional (airline)",
+    "LEGOLAND exclusive",
+    "Unknown",
+  ]);
+
+  let finalSets = sets;
   if (brickset.size > 0) {
     let enriched = 0;
     for (const set of sets) {
       const meta = brickset.get(set.setNum);
       if (!meta) continue;
       if (meta.exitDate) set.exitDate = meta.exitDate;
+      if (meta.availability) set.availability = meta.availability;
+      const pastExit = Boolean(meta.exitDate && meta.exitDate < todayDate);
+      const nonRetail = Boolean(
+        meta.availability && nonRetailAvailabilities.has(meta.availability),
+      );
+      set.retired = pastExit || nonRetail;
       enriched++;
     }
-    console.log(`[catalog] Enriched ${enriched} sets with Brickset metadata.`);
+    finalSets = sets.filter(
+      (s) =>
+        !s.retired ||
+        Object.prototype.hasOwnProperty.call(preferences.sets, s.setNum),
+    );
+    console.log(
+      `[catalog] Enriched ${enriched} sets with Brickset metadata; kept ${finalSets.length} active/rated sets.`,
+    );
   }
 
   saveCatalog({
     updatedAt: new Date().toISOString(),
-    sets,
+    sets: finalSets,
   });
   console.log("[catalog] Saved data/sets.json.");
 }

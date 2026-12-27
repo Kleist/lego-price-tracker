@@ -28,9 +28,18 @@ describe("catalog parsing and sorting", () => {
     expect(normalizeSetNum("5007622-1")).toBeNull();
   });
 
-  it("sorts sets largest-first and keeps rated older sets", () => {
+  it("sorts sets largest-first, excludes non-retail themes, and keeps rated older sets", () => {
     const themes = buildThemeMap(
-      parseCsv("id,name,parent_id\n1,Icons,\n2,Books,\n"),
+      parseCsv(
+        [
+          "id,name,parent_id",
+          "1,Icons,",
+          "2,Books,",
+          "3,BrickLink Designer Program,",
+          "4,Promotional,",
+          "5,FIRST LEGO League,",
+        ].join("\n"),
+      ),
     );
     const setRows = parseCsv(
       [
@@ -39,6 +48,9 @@ describe("catalog parsing and sorting", () => {
         '10316-1,"Rivendell",2023,1,6167,https://example.com/10316.jpg',
         '75192-1,"Millennium Falcon",2017,1,7541,https://example.com/75192.jpg',
         '99999-1,"LEGO Book",2024,2,10,https://example.com/book.jpg',
+        '910059-1,"Privateer Frigate Fortuna",2026,3,4092,https://example.com/bdp.jpg',
+        '40699-1,"Retro Record Player GWP",2024,4,310,https://example.com/gwp.jpg',
+        '45832-1,"BIOGLOW Challenge Set",2026,5,2096,https://example.com/fll.jpg',
       ].join("\n"),
     );
 
@@ -116,6 +128,8 @@ describe("alert evaluation and email formatting", () => {
     legoDkUrl: "https://www.lego.com/da-dk/product/10316",
     pricerunnerUrl: "https://www.pricerunner.dk/sp/lego-10316.html",
     retiringSoon: true,
+    retired: false,
+    availability: "Retail",
     exitDate: "2026-12-31",
     legoPriceDkk: 3899,
     latestMinPriceDkk: 2999,
@@ -224,6 +238,8 @@ describe("Quick Rate staging helpers", () => {
       legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
       pricerunnerUrl: `https://www.pricerunner.dk/sp/lego-${setNum}.html`,
       retiringSoon: false,
+      retired: false,
+      availability: null,
       exitDate: null,
       legoPriceDkk: null,
       latestMinPriceDkk: null,

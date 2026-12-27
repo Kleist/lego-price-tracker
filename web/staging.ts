@@ -69,6 +69,7 @@ export function getUnratedQueue(
 ): LegoSet[] {
   return allSets.filter(
     (s) =>
+      !s.retired &&
       !Object.prototype.hasOwnProperty.call(baseSets, s.setNum) &&
       !Object.prototype.hasOwnProperty.call(staged, s.setNum) &&
       !skipped.has(s.setNum),

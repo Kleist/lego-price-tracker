@@ -21,6 +21,13 @@ const EXCLUDED_THEMES = new Set([
   "Service Packs",
   "Supplemental",
   "Educational and Dacta",
+  "BrickLink Designer Program",
+  "Promotional",
+  "FIRST LEGO League",
+  "LEGOLAND",
+  "LEGO Brand Store",
+  "Serious Play",
+  "Mindstorms",
 ]);
 
 export function parseCsvLine(line: string): string[] {
@@ -148,9 +155,11 @@ export function buildCatalogSets(
     if (!isRated) {
       if (year < config.minYear) continue;
       if (pieces < config.minPiecesForCatalog) continue;
+      if (/^910\d{3}$/.test(setNum)) continue;
       if (EXCLUDED_THEMES.has(themeName) || EXCLUDED_THEMES.has(rootTheme)) {
         continue;
       }
+      if (existingBySetNum.get(setNum)?.retired) continue;
     }
 
     seen.add(setNum);
@@ -170,6 +179,8 @@ export function buildCatalogSets(
       legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
       pricerunnerUrl: `https://www.pricerunner.dk/sp/lego-${setNum}.html`,
       retiringSoon: prev?.retiringSoon ?? false,
+      retired: prev?.retired ?? false,
+      availability: prev?.availability ?? null,
       exitDate: prev?.exitDate ?? null,
       legoPriceDkk: prev?.legoPriceDkk ?? null,
       latestMinPriceDkk: prev?.latestMinPriceDkk ?? null,
