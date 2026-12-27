@@ -1,4 +1,359 @@
 {
   "_comment": "Rate LEGO sets by set number (without -1 suffix). interest: 'yes' | 'maybe' | 'no'. Optional maxPriceDkk and note.",
-  "sets": {}
+  "sets": {
+    "10278": {
+      "interest": "no"
+    },
+    "10284": {
+      "interest": "no"
+    },
+    "10294": {
+      "interest": "yes"
+    },
+    "10297": {
+      "interest": "no"
+    },
+    "10299": {
+      "interest": "no"
+    },
+    "10303": {
+      "interest": "yes"
+    },
+    "10305": {
+      "interest": "yes"
+    },
+    "10307": {
+      "interest": "yes"
+    },
+    "10312": {
+      "interest": "no"
+    },
+    "10316": {
+      "interest": "maybe"
+    },
+    "10323": {
+      "interest": "yes"
+    },
+    "10326": {
+      "interest": "no"
+    },
+    "10332": {
+      "interest": "no"
+    },
+    "10333": {
+      "interest": "no"
+    },
+    "10335": {
+      "interest": "yes"
+    },
+    "10341": {
+      "interest": "yes"
+    },
+    "10350": {
+      "interest": "no"
+    },
+    "10356": {
+      "interest": "no"
+    },
+    "10365": {
+      "interest": "yes"
+    },
+    "10366": {
+      "interest": "no"
+    },
+    "11371": {
+      "interest": "no"
+    },
+    "11377": {
+      "interest": "maybe"
+    },
+    "11388": {
+      "interest": "no"
+    },
+    "21061": {
+      "interest": "maybe"
+    },
+    "21063": {
+      "interest": "yes"
+    },
+    "21065": {
+      "interest": "yes"
+    },
+    "21067": {
+      "interest": "no"
+    },
+    "21226": {
+      "interest": "no"
+    },
+    "21330": {
+      "interest": "yes"
+    },
+    "21348": {
+      "interest": "no"
+    },
+    "21353": {
+      "interest": "no"
+    },
+    "21356": {
+      "interest": "yes"
+    },
+    "21359": {
+      "interest": "no"
+    },
+    "21363": {
+      "interest": "no"
+    },
+    "21373": {
+      "interest": "no"
+    },
+    "21375": {
+      "interest": "no"
+    },
+    "31201": {
+      "interest": "yes"
+    },
+    "31202": {
+      "interest": "no"
+    },
+    "31203": {
+      "interest": "maybe"
+    },
+    "31204": {
+      "interest": "no"
+    },
+    "31205": {
+      "interest": "no"
+    },
+    "31207": {
+      "interest": "no"
+    },
+    "31212": {
+      "interest": "no"
+    },
+    "31215": {
+      "interest": "no"
+    },
+    "31220": {
+      "interest": "no"
+    },
+    "31221": {
+      "interest": "no"
+    },
+    "41843": {
+      "interest": "no"
+    },
+    "42131": {
+      "interest": "yes"
+    },
+    "42143": {
+      "interest": "yes"
+    },
+    "42146": {
+      "interest": "yes"
+    },
+    "42172": {
+      "interest": "yes"
+    },
+    "42177": {
+      "interest": "yes"
+    },
+    "42232": {
+      "interest": "yes"
+    },
+    "43020": {
+      "interest": "no"
+    },
+    "43222": {
+      "interest": "no"
+    },
+    "43263": {
+      "interest": "no"
+    },
+    "43302": {
+      "interest": "no"
+    },
+    "71411": {
+      "interest": "yes"
+    },
+    "71741": {
+      "interest": "maybe"
+    },
+    "71799": {
+      "interest": "yes"
+    },
+    "71814": {
+      "interest": "no"
+    },
+    "71837": {
+      "interest": "yes"
+    },
+    "71861": {
+      "interest": "maybe"
+    },
+    "72153": {
+      "interest": "no"
+    },
+    "75309": {
+      "interest": "no"
+    },
+    "75313": {
+      "interest": "yes"
+    },
+    "75331": {
+      "interest": "no"
+    },
+    "75367": {
+      "interest": "no"
+    },
+    "75397": {
+      "interest": "no"
+    },
+    "75409": {
+      "interest": "no"
+    },
+    "75419": {
+      "interest": "yes"
+    },
+    "75457": {
+      "interest": "no"
+    },
+    "75640": {
+      "interest": "no"
+    },
+    "76178": {
+      "interest": "no"
+    },
+    "76210": {
+      "interest": "no"
+    },
+    "76215": {
+      "interest": "no"
+    },
+    "76218": {
+      "interest": "no"
+    },
+    "76252": {
+      "interest": "yes"
+    },
+    "76262": {
+      "interest": "no"
+    },
+    "76269": {
+      "interest": "no"
+    },
+    "76271": {
+      "interest": "no"
+    },
+    "76294": {
+      "interest": "no"
+    },
+    "76300": {
+      "interest": "no"
+    },
+    "76354": {
+      "interest": "no"
+    },
+    "76391": {
+      "interest": "yes"
+    },
+    "76405": {
+      "interest": "yes"
+    },
+    "76417": {
+      "interest": "yes"
+    },
+    "76419": {
+      "interest": "no"
+    },
+    "76444": {
+      "interest": "yes"
+    },
+    "76457": {
+      "interest": "yes"
+    },
+    "76476": {
+      "interest": "yes"
+    },
+    "76968": {
+      "interest": "yes"
+    },
+    "910002": {
+      "interest": "yes"
+    },
+    "910004": {
+      "interest": "no"
+    },
+    "910008": {
+      "interest": "no"
+    },
+    "910013": {
+      "interest": "no"
+    },
+    "910023": {
+      "interest": "no"
+    },
+    "910027": {
+      "interest": "no"
+    },
+    "910029": {
+      "interest": "yes"
+    },
+    "910032": {
+      "interest": "no"
+    },
+    "910034": {
+      "interest": "yes"
+    },
+    "910035": {
+      "interest": "yes"
+    },
+    "910038": {
+      "interest": "no"
+    },
+    "910039": {
+      "interest": "no"
+    },
+    "910042": {
+      "interest": "no"
+    },
+    "910043": {
+      "interest": "yes"
+    },
+    "910044": {
+      "interest": "yes"
+    },
+    "910045": {
+      "interest": "no"
+    },
+    "910048": {
+      "interest": "no"
+    },
+    "910049": {
+      "interest": "yes"
+    },
+    "910053": {
+      "interest": "no"
+    },
+    "910055": {
+      "interest": "yes"
+    },
+    "910057": {
+      "interest": "no"
+    },
+    "910058": {
+      "interest": "no"
+    },
+    "910059": {
+      "interest": "yes"
+    },
+    "910060": {
+      "interest": "no"
+    },
+    "910064": {
+      "interest": "yes"
+    },
+    "910068": {
+      "interest": "no"
+    }
+  }
 }
