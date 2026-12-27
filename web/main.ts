@@ -19,6 +19,12 @@ import type {
   PreferencesFile,
   SetPreference,
 } from "../src/types.ts";
+import {
+  formatCompactRatings,
+  getUnratedQueue,
+  mergePreferences,
+  type StagedRating,
+} from "./staging.ts";
 
 Chart.register(
   LineController,
@@ -36,9 +42,16 @@ Chart.register(
 type FilterMode = "all" | "unrated" | "yes" | "maybe" | "no" | "retiring";
 
 const PAGE_SIZE = 60;
+const STAGED_STORAGE_KEY = "lego-tracker-staged-ratings-v1";
+const GITHUB_EDIT_PREFS_URL =
+  "https://github.com/Kleist/lego-price-tracker/edit/main/data/preferences.json";
 
 let allSets: LegoSet[] = [];
-let preferences: Record<string, SetPreference> = {};
+let basePreferencesFile: PreferencesFile = { sets: {} };
+let stagedRatings: Record<string, StagedRating> = {};
+let undoStack: { setNum: string; prev: StagedRating | undefined }[] = [];
+const skippedSetNums = new Set<string>();
+
 let activeFilter: FilterMode = "all";
 let searchQuery = "";
 let minPieces = 0;
@@ -46,14 +59,107 @@ let visibleCount = PAGE_SIZE;
 
 let priceChart: Chart | null = null;
 let shopsChart: Chart | null = null;
+let toastTimer: number | null = null;
 
 function formatDkk(value: number | null): string {
   if (value === null) return "—";
   return `${value.toLocaleString("da-DK")} kr`;
 }
 
+function showToast(message: string): void {
+  const el = document.getElementById("toast");
+  if (!el) return;
+  el.textContent = message;
+  el.hidden = false;
+  if (toastTimer !== null) window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => {
+    el.hidden = true;
+  }, 3000);
+}
+
+function loadStagedFromStorage(): Record<string, StagedRating> {
+  try {
+    const raw = localStorage.getItem(STAGED_STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, StagedRating>;
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveStagedToStorage(): void {
+  try {
+    if (Object.keys(stagedRatings).length === 0) {
+      localStorage.removeItem(STAGED_STORAGE_KEY);
+    } else {
+      localStorage.setItem(STAGED_STORAGE_KEY, JSON.stringify(stagedRatings));
+    }
+  } catch {
+    // ignore storage quota / privacy mode errors
+  }
+}
+
+function pruneAlreadyMergedStaged(): void {
+  let changed = false;
+  for (const [setNum, staged] of Object.entries(stagedRatings)) {
+    const base = basePreferencesFile.sets[setNum];
+    if (
+      base &&
+      base.interest === staged.interest &&
+      (staged.maxPriceDkk === undefined ||
+        base.maxPriceDkk === staged.maxPriceDkk)
+    ) {
+      delete stagedRatings[setNum];
+      changed = true;
+    }
+  }
+  if (changed) saveStagedToStorage();
+}
+
+function getEffectivePreference(setNum: string): SetPreference | null {
+  const staged = stagedRatings[setNum];
+  const base = basePreferencesFile.sets[setNum];
+  if (staged) {
+    return {
+      interest: staged.interest,
+      maxPriceDkk: staged.maxPriceDkk ?? base?.maxPriceDkk,
+      note: staged.note ?? base?.note,
+    };
+  }
+  return base ?? null;
+}
+
 function getInterest(setNum: string): Interest | null {
-  return preferences[setNum]?.interest ?? null;
+  return getEffectivePreference(setNum)?.interest ?? null;
+}
+
+function stageRating(
+  setNum: string,
+  interest: Interest,
+  maxPriceDkk?: number,
+): void {
+  undoStack.push({ setNum, prev: stagedRatings[setNum] });
+  const entry: StagedRating = { interest };
+  if (maxPriceDkk !== undefined && Number.isFinite(maxPriceDkk) && maxPriceDkk > 0) {
+    entry.maxPriceDkk = Math.round(maxPriceDkk);
+  }
+  stagedRatings[setNum] = entry;
+  skippedSetNums.delete(setNum);
+  saveStagedToStorage();
+  renderAll();
+}
+
+function undoLastRating(): void {
+  const last = undoStack.pop();
+  if (!last) return;
+  if (last.prev) {
+    stagedRatings[last.setNum] = last.prev;
+  } else {
+    delete stagedRatings[last.setNum];
+  }
+  saveStagedToStorage();
+  renderAll();
 }
 
 function filteredSets(): LegoSet[] {
@@ -75,9 +181,49 @@ function filteredSets(): LegoSet[] {
   });
 }
 
+function createBadge(text: string, cls: string): HTMLSpanElement {
+  const span = document.createElement("span");
+  span.className = `badge ${cls}`;
+  span.textContent = text;
+  return span;
+}
+
+function renderStagedBanner(): void {
+  const banner = document.getElementById("staged-banner");
+  const summary = document.getElementById("staged-summary");
+  const rateStagedCount = document.getElementById("rate-staged-count");
+  const rateCopyPr = document.getElementById(
+    "rate-copy-pr-btn",
+  ) as HTMLButtonElement | null;
+  const rateCopyChat = document.getElementById(
+    "rate-copy-chat-btn",
+  ) as HTMLButtonElement | null;
+  const undoBtn = document.getElementById(
+    "rate-undo-btn",
+  ) as HTMLButtonElement | null;
+
+  const entries = Object.values(stagedRatings);
+  const count = entries.length;
+  const yes = entries.filter((e) => e.interest === "yes").length;
+  const maybe = entries.filter((e) => e.interest === "maybe").length;
+  const no = entries.filter((e) => e.interest === "no").length;
+
+  const text =
+    count > 0
+      ? `${count} staged rating${count === 1 ? "" : "s"} (${yes} Yes · ${maybe} Maybe · ${no} No) — not committed yet`
+      : "No staged ratings yet";
+
+  if (banner) banner.hidden = count === 0;
+  if (summary) summary.textContent = text;
+  if (rateStagedCount) rateStagedCount.textContent = text;
+  if (rateCopyPr) rateCopyPr.disabled = count === 0;
+  if (rateCopyChat) rateCopyChat.disabled = count === 0;
+  if (undoBtn) undoBtn.disabled = undoStack.length === 0;
+}
+
 function renderStats(): void {
   const statsBar = document.getElementById("stats-bar");
-  if (!statsBar) return;
+  const quickRateBtn = document.getElementById("quick-rate-btn");
 
   let yes = 0;
   let maybe = 0;
@@ -93,21 +239,20 @@ function renderStats(): void {
   }
   const unrated = allSets.length - yes - maybe - no;
 
-  statsBar.innerHTML = `
-    <div class="stat-pill"><strong>${allSets.length.toLocaleString("en-US")}</strong><span>Sets</span></div>
-    <div class="stat-pill"><strong>${yes}</strong><span>Yes</span></div>
-    <div class="stat-pill"><strong>${maybe}</strong><span>Maybe</span></div>
-    <div class="stat-pill"><strong>${unrated.toLocaleString("en-US")}</strong><span>Unrated</span></div>
-    <div class="stat-pill"><strong>${no}</strong><span>No</span></div>
-    <div class="stat-pill"><strong>${retiring}</strong><span>Last Chance to Buy</span></div>
-  `;
-}
+  if (quickRateBtn) {
+    quickRateBtn.textContent = `Quick Rate (${unrated.toLocaleString("en-US")} unrated)`;
+  }
 
-function createBadge(text: string, cls: string): HTMLSpanElement {
-  const span = document.createElement("span");
-  span.className = `badge ${cls}`;
-  span.textContent = text;
-  return span;
+  if (statsBar) {
+    statsBar.innerHTML = `
+      <div class="stat-pill"><strong>${allSets.length.toLocaleString("en-US")}</strong><span>Sets</span></div>
+      <div class="stat-pill"><strong>${yes}</strong><span>Yes</span></div>
+      <div class="stat-pill"><strong>${maybe}</strong><span>Maybe</span></div>
+      <div class="stat-pill"><strong>${unrated.toLocaleString("en-US")}</strong><span>Unrated</span></div>
+      <div class="stat-pill"><strong>${no}</strong><span>No</span></div>
+      <div class="stat-pill"><strong>${retiring}</strong><span>Last Chance to Buy</span></div>
+    `;
+  }
 }
 
 function renderGrid(): void {
@@ -125,6 +270,10 @@ function renderGrid(): void {
   grid.innerHTML = "";
   for (const set of slice) {
     const interest = getInterest(set.setNum);
+    const isStaged = Object.prototype.hasOwnProperty.call(
+      stagedRatings,
+      set.setNum,
+    );
     const card = document.createElement("article");
     card.className = `set-card${interest === "no" ? " set-card-no" : ""}`;
     card.addEventListener("click", () => {
@@ -155,6 +304,9 @@ function renderGrid(): void {
         createBadge(interest.toUpperCase(), `badge-${interest}`),
       );
     }
+    if (isStaged) {
+      badges.appendChild(createBadge("staged", "badge-staged"));
+    }
     if (set.retiringSoon) {
       badges.appendChild(createBadge("Last Chance to Buy", "badge-retiring"));
     }
@@ -166,6 +318,22 @@ function renderGrid(): void {
     const theme = document.createElement("p");
     theme.className = "card-theme";
     theme.textContent = `${set.theme} · ${set.year}${set.exitDate ? ` · Est. exit ${set.exitDate}` : ""}`;
+
+    // Inline one-click Yes / Maybe / No buttons right on every card
+    const quickRow = document.createElement("div");
+    quickRow.className = "card-quick-actions";
+    for (const option of ["yes", "maybe", "no"] as const) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `mini-rate-btn${interest === option ? ` active-${option}` : ""}`;
+      btn.textContent =
+        option === "yes" ? "Yes" : option === "maybe" ? "Maybe" : "No";
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        stageRating(set.setNum, option);
+      });
+      quickRow.appendChild(btn);
+    }
 
     const metrics = document.createElement("div");
     metrics.className = "card-metrics";
@@ -192,6 +360,7 @@ function renderGrid(): void {
     body.appendChild(badges);
     body.appendChild(title);
     body.appendChild(theme);
+    body.appendChild(quickRow);
     body.appendChild(metrics);
 
     card.appendChild(imgWrap);
@@ -200,6 +369,168 @@ function renderGrid(): void {
   }
 
   loadMoreBtn.hidden = slice.length >= list.length;
+}
+
+function getCurrentRateTarget(): { set: LegoSet | null; remaining: number } {
+  const queue = getUnratedQueue(
+    allSets,
+    basePreferencesFile.sets,
+    stagedRatings,
+    skippedSetNums,
+  );
+  return { set: queue[0] ?? null, remaining: queue.length };
+}
+
+function renderRateModal(): void {
+  const dialog = document.getElementById(
+    "rate-dialog",
+  ) as HTMLDialogElement | null;
+  if (!dialog?.open) return;
+
+  const progressEl = document.getElementById("rate-progress");
+  const cardEl = document.getElementById("rate-card");
+  const emptyEl = document.getElementById("rate-empty");
+  const imgEl = document.getElementById("rate-img") as HTMLImageElement | null;
+  const badgesEl = document.getElementById("rate-badges");
+  const titleEl = document.getElementById("rate-title");
+  const metaEl = document.getElementById("rate-meta");
+  const metricsEl = document.getElementById("rate-metrics");
+  const linksEl = document.getElementById("rate-links");
+  const maxPriceInput = document.getElementById(
+    "rate-max-price",
+  ) as HTMLInputElement | null;
+
+  const { set, remaining } = getCurrentRateTarget();
+
+  if (progressEl) {
+    progressEl.textContent = set
+      ? `${remaining.toLocaleString("en-US")} unrated left · currently at ${set.pieces.toLocaleString("en-US")} pieces`
+      : "Queue complete";
+  }
+
+  if (!set) {
+    if (cardEl) cardEl.hidden = true;
+    if (emptyEl) emptyEl.hidden = false;
+    return;
+  }
+
+  if (cardEl) cardEl.hidden = false;
+  if (emptyEl) emptyEl.hidden = true;
+  if (maxPriceInput) maxPriceInput.value = "";
+
+  if (imgEl) {
+    imgEl.src = set.imageUrl ?? "";
+    imgEl.alt = set.name;
+  }
+
+  if (badgesEl) {
+    badgesEl.innerHTML = "";
+    badgesEl.appendChild(createBadge(set.setNum, "badge-num"));
+    badgesEl.appendChild(
+      createBadge(`${set.pieces.toLocaleString("en-US")} pcs`, "badge-pieces"),
+    );
+    if (set.retiringSoon) {
+      badgesEl.appendChild(createBadge("Last Chance to Buy", "badge-retiring"));
+    }
+  }
+
+  if (titleEl) titleEl.textContent = set.name;
+  if (metaEl) {
+    metaEl.textContent = `${set.theme} · ${set.year}${set.exitDate ? ` · Est. exit ${set.exitDate}` : ""}`;
+  }
+
+  if (metricsEl) {
+    const pricePart =
+      set.latestMinPriceDkk !== null
+        ? `Lowest DK: ${formatDkk(set.latestMinPriceDkk)}`
+        : set.legoPriceDkk !== null
+          ? `LEGO RRP: ${formatDkk(set.legoPriceDkk)}`
+          : "No DK price tracked yet";
+    const shopsPart =
+      set.latestShopsInStock !== null
+        ? `${set.latestShopsInStock} DK shop${set.latestShopsInStock === 1 ? "" : "s"} in stock`
+        : "";
+    metricsEl.textContent = [pricePart, shopsPart].filter(Boolean).join(" · ");
+  }
+
+  if (linksEl) {
+    linksEl.innerHTML = "";
+    const links: [string, string][] = [
+      ["LEGO.com DK", set.legoDkUrl],
+      ["PriceRunner DK", set.pricerunnerUrl],
+      ["Rebrickable", set.rebrickableUrl],
+    ];
+    for (const [label, href] of links) {
+      const a = document.createElement("a");
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = label;
+      linksEl.appendChild(a);
+    }
+  }
+}
+
+function handleQuickRateAction(action: Interest | "skip"): void {
+  const { set } = getCurrentRateTarget();
+  if (!set) return;
+
+  if (action === "skip") {
+    skippedSetNums.add(set.setNum);
+    renderRateModal();
+    return;
+  }
+
+  const maxPriceInput = document.getElementById(
+    "rate-max-price",
+  ) as HTMLInputElement | null;
+  const rawMax = maxPriceInput?.value.trim();
+  const maxPrice = rawMax ? Number.parseInt(rawMax, 10) : undefined;
+  stageRating(set.setNum, action, maxPrice);
+}
+
+async function copyMergedJsonAndOpenPr(): Promise<void> {
+  const merged = mergePreferences(basePreferencesFile, stagedRatings);
+  const json = `${JSON.stringify(merged, null, 2)}\n`;
+  try {
+    await navigator.clipboard.writeText(json);
+    showToast("Copied merged preferences.json — paste & open PR on GitHub");
+  } catch {
+    showToast("Opening GitHub editor (copy failed — use Download JSON)");
+  }
+  window.open(GITHUB_EDIT_PREFS_URL, "_blank", "noopener,noreferrer");
+}
+
+async function copyCompactForChat(): Promise<void> {
+  const text = formatCompactRatings(stagedRatings);
+  if (!text) return;
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast("Copied compact ratings — paste in chat to open a PR");
+  } catch {
+    showToast("Clipboard blocked — use Download JSON instead");
+  }
+}
+
+function downloadMergedJson(): void {
+  const merged = mergePreferences(basePreferencesFile, stagedRatings);
+  const blob = new Blob([`${JSON.stringify(merged, null, 2)}\n`], {
+    type: "application/json",
+  });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "preferences.json";
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast("Downloaded preferences.json");
+}
+
+function renderAll(): void {
+  renderStagedBanner();
+  renderStats();
+  renderGrid();
+  renderRateModal();
 }
 
 async function fetchSetHistory(setNum: string): Promise<HistoryEntry[]> {
@@ -227,7 +558,7 @@ async function openDetail(set: LegoSet): Promise<void> {
   const priceEmpty = document.getElementById("price-empty");
   const shopsEmpty = document.getElementById("shops-empty");
 
-  const pref = preferences[set.setNum];
+  const pref = getEffectivePreference(set.setNum);
 
   if (badgesEl) {
     badgesEl.innerHTML = "";
@@ -396,6 +727,8 @@ async function openDetail(set: LegoSet): Promise<void> {
 }
 
 async function init(): Promise<void> {
+  stagedRatings = loadStagedFromStorage();
+
   const [catalogRes, prefsRes] = await Promise.all([
     fetch("./sets.json"),
     fetch("./preferences.json"),
@@ -411,10 +744,11 @@ async function init(): Promise<void> {
   }
 
   if (prefsRes.ok) {
-    const prefs = (await prefsRes.json()) as PreferencesFile;
-    preferences = prefs.sets ?? {};
+    basePreferencesFile = (await prefsRes.json()) as PreferencesFile;
+    pruneAlreadyMergedStaged();
   }
 
+  // Filter tabs
   document.querySelectorAll<HTMLButtonElement>(".tab").forEach((btn) => {
     btn.addEventListener("click", () => {
       document
@@ -445,24 +779,116 @@ async function init(): Promise<void> {
     renderGrid();
   });
 
-  const loadMoreBtn = document.getElementById("load-more-btn");
-  loadMoreBtn?.addEventListener("click", () => {
+  document.getElementById("load-more-btn")?.addEventListener("click", () => {
     visibleCount += PAGE_SIZE;
     renderGrid();
   });
 
-  const dialog = document.getElementById(
+  // Staged banner & export buttons
+  document.getElementById("copy-pr-btn")?.addEventListener("click", () => {
+    void copyMergedJsonAndOpenPr();
+  });
+  document.getElementById("rate-copy-pr-btn")?.addEventListener("click", () => {
+    void copyMergedJsonAndOpenPr();
+  });
+  document.getElementById("copy-chat-btn")?.addEventListener("click", () => {
+    void copyCompactForChat();
+  });
+  document
+    .getElementById("rate-copy-chat-btn")
+    ?.addEventListener("click", () => {
+      void copyCompactForChat();
+    });
+  document
+    .getElementById("download-json-btn")
+    ?.addEventListener("click", downloadMergedJson);
+  document
+    .getElementById("clear-staged-btn")
+    ?.addEventListener("click", () => {
+      stagedRatings = {};
+      undoStack = [];
+      saveStagedToStorage();
+      renderAll();
+      showToast("Cleared staged ratings");
+    });
+
+  // Quick Rate modal
+  const rateDialog = document.getElementById(
+    "rate-dialog",
+  ) as HTMLDialogElement | null;
+  document.getElementById("quick-rate-btn")?.addEventListener("click", () => {
+    rateDialog?.showModal();
+    renderRateModal();
+  });
+  document.getElementById("rate-close")?.addEventListener("click", () => {
+    rateDialog?.close();
+  });
+  rateDialog?.addEventListener("click", (ev) => {
+    if (ev.target === rateDialog) rateDialog.close();
+  });
+
+  document.getElementById("btn-rate-yes")?.addEventListener("click", () => {
+    handleQuickRateAction("yes");
+  });
+  document.getElementById("btn-rate-maybe")?.addEventListener("click", () => {
+    handleQuickRateAction("maybe");
+  });
+  document.getElementById("btn-rate-no")?.addEventListener("click", () => {
+    handleQuickRateAction("no");
+  });
+  document.getElementById("btn-rate-skip")?.addEventListener("click", () => {
+    handleQuickRateAction("skip");
+  });
+  document
+    .getElementById("rate-undo-btn")
+    ?.addEventListener("click", undoLastRating);
+
+  // Keyboard shortcuts when Quick Rate modal is open
+  window.addEventListener("keydown", (ev) => {
+    if (!rateDialog?.open) return;
+    const active = document.activeElement;
+    if (
+      active instanceof HTMLInputElement ||
+      active instanceof HTMLTextAreaElement
+    ) {
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        active.blur();
+      }
+      return;
+    }
+
+    const key = ev.key.toLowerCase();
+    if (key === "y") {
+      ev.preventDefault();
+      handleQuickRateAction("yes");
+    } else if (key === "m") {
+      ev.preventDefault();
+      handleQuickRateAction("maybe");
+    } else if (key === "n") {
+      ev.preventDefault();
+      handleQuickRateAction("no");
+    } else if (key === "s" || ev.key === "ArrowRight") {
+      ev.preventDefault();
+      handleQuickRateAction("skip");
+    } else if (key === "z" || ev.key === "Backspace") {
+      ev.preventDefault();
+      undoLastRating();
+    }
+  });
+
+  // Detail modal
+  const detailDialog = document.getElementById(
     "detail-dialog",
   ) as HTMLDialogElement | null;
   document.getElementById("dialog-close")?.addEventListener("click", () => {
-    dialog?.close();
+    detailDialog?.close();
   });
-  dialog?.addEventListener("click", (ev) => {
-    if (ev.target === dialog) dialog.close();
+  detailDialog?.addEventListener("click", (ev) => {
+    if (ev.target === detailDialog) detailDialog.close();
   });
 
-  renderStats();
-  renderGrid();
+  renderAll();
 }
 
 void init();

@@ -15,9 +15,34 @@
             All active sets sorted largest-first · Danish prices, in-stock shop count &amp; Last Chance to Buy
           </p>
         </div>
-        <div id="updated-at" class="updated-at"></div>
+        <div class="topbar-actions">
+          <button id="quick-rate-btn" class="primary-btn">
+            Quick Rate
+          </button>
+          <div id="updated-at" class="updated-at"></div>
+        </div>
       </div>
     </header>
+
+    <section id="staged-banner" class="staged-banner" hidden>
+      <div class="staged-banner-inner">
+        <div id="staged-summary" class="staged-summary"></div>
+        <div class="staged-actions">
+          <button id="copy-pr-btn" class="primary-btn btn-sm">
+            Copy JSON &amp; Open GitHub PR
+          </button>
+          <button id="copy-chat-btn" class="secondary-btn btn-sm">
+            Copy for Chat
+          </button>
+          <button id="download-json-btn" class="secondary-btn btn-sm">
+            Download JSON
+          </button>
+          <button id="clear-staged-btn" class="ghost-btn btn-sm">
+            Clear
+          </button>
+        </div>
+      </div>
+    </section>
 
     <main class="container">
       <section id="stats-bar" class="stats-bar"></section>
@@ -62,6 +87,86 @@
       </div>
     </main>
 
+    <!-- Quick Rate Modal -->
+    <dialog id="rate-dialog" class="rate-dialog">
+      <div class="rate-header">
+        <div>
+          <h2>Quick Rate</h2>
+          <p id="rate-progress" class="dialog-meta"></p>
+        </div>
+        <div class="rate-header-right">
+          <button id="rate-undo-btn" class="secondary-btn btn-sm" disabled>
+            Undo (Z)
+          </button>
+          <button id="rate-close" class="dialog-close" aria-label="Close">
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <div id="rate-body" class="rate-body">
+        <div id="rate-card" class="rate-card">
+          <div class="rate-img-wrap">
+            <img id="rate-img" alt="" />
+          </div>
+          <div class="rate-info">
+            <div id="rate-badges" class="card-badges"></div>
+            <h3 id="rate-title"></h3>
+            <p id="rate-meta" class="dialog-meta"></p>
+            <div id="rate-metrics" class="rate-metrics"></div>
+            <div id="rate-links" class="dialog-links"></div>
+
+            <div class="rate-optional">
+              <label for="rate-max-price">Optional max price (DKK):</label>
+              <input
+                id="rate-max-price"
+                type="number"
+                min="1"
+                step="50"
+                placeholder="e.g. 3000"
+              />
+            </div>
+
+            <div class="rate-buttons">
+              <button id="btn-rate-no" class="rate-btn rate-btn-no">
+                <span class="rate-btn-label">No</span>
+                <kbd>N</kbd>
+              </button>
+              <button id="btn-rate-maybe" class="rate-btn rate-btn-maybe">
+                <span class="rate-btn-label">Maybe</span>
+                <kbd>M</kbd>
+              </button>
+              <button id="btn-rate-yes" class="rate-btn rate-btn-yes">
+                <span class="rate-btn-label">Yes</span>
+                <kbd>Y</kbd>
+              </button>
+              <button id="btn-rate-skip" class="rate-btn rate-btn-skip">
+                <span class="rate-btn-label">Skip</span>
+                <kbd>&rarr;</kbd>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="rate-empty" class="rate-empty" hidden>
+          <p>All sets in this queue have been rated!</p>
+        </div>
+      </div>
+
+      <div class="rate-footer">
+        <span id="rate-staged-count" class="dialog-meta"></span>
+        <div class="staged-actions">
+          <button id="rate-copy-pr-btn" class="primary-btn btn-sm" disabled>
+            Copy JSON &amp; Open GitHub PR
+          </button>
+          <button id="rate-copy-chat-btn" class="secondary-btn btn-sm" disabled>
+            Copy for Chat
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Set Detail Modal -->
     <dialog id="detail-dialog" class="detail-dialog">
       <div class="dialog-header">
         <div>
@@ -114,6 +219,8 @@
         </div>
       </div>
     </dialog>
+
+    <div id="toast" class="toast" hidden></div>
 
     <script type="module" src="/web/main.ts"></script>
   </body>

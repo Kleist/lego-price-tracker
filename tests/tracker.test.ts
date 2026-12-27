@@ -14,6 +14,11 @@ import { parseCoolshopHtml } from "../src/fetchers/shops/coolshop.ts";
 import { mergeShopOffers } from "../src/fetchers/shops/index.ts";
 import { formatAlertEmail } from "../src/notify/email.ts";
 import { ConfigSchema, type LegoSet } from "../src/types.ts";
+import {
+  formatCompactRatings,
+  getUnratedQueue,
+  mergePreferences,
+} from "../web/staging.ts";
 
 describe("catalog parsing and sorting", () => {
   it("normalizes retail set numbers and ignores variants/gear", () => {
@@ -170,5 +175,68 @@ describe("alert evaluation and email formatting", () => {
       todayIso: "2026-12-27T06:00:00Z",
     });
     expect(events).toHaveLength(0);
+  });
+});
+
+describe("Quick Rate staging helpers", () => {
+  it("merges staged ratings with base preferences and sorts numerically", () => {
+    const merged = mergePreferences(
+      {
+        sets: {
+          "75192": { interest: "yes", note: "UCS Falcon" },
+        },
+      },
+      {
+        "10316": { interest: "yes", maxPriceDkk: 3000 },
+        "75192": { interest: "maybe" },
+      },
+    );
+
+    expect(Object.keys(merged.sets)).toEqual(["10316", "75192"]);
+    expect(merged.sets["10316"]).toEqual({
+      interest: "yes",
+      maxPriceDkk: 3000,
+    });
+    expect(merged.sets["75192"]).toEqual({
+      interest: "maybe",
+      note: "UCS Falcon",
+    });
+  });
+
+  it("formats compact ratings for chat PRs", () => {
+    const compact = formatCompactRatings({
+      "31203": { interest: "no" },
+      "10316": { interest: "yes", maxPriceDkk: 3000 },
+    });
+    expect(compact).toBe("10316: yes (max 3000 kr)\n31203: no");
+  });
+
+  it("filters unrated queue excluding base, staged, and skipped sets", () => {
+    const mk = (setNum: string, pieces: number): LegoSet => ({
+      setNum,
+      rebrickableSetNum: `${setNum}-1`,
+      name: `Set ${setNum}`,
+      year: 2025,
+      theme: "Icons",
+      pieces,
+      imageUrl: null,
+      rebrickableUrl: `https://rebrickable.com/sets/${setNum}-1/`,
+      legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
+      pricerunnerUrl: `https://www.pricerunner.dk/sp/lego-${setNum}.html`,
+      retiringSoon: false,
+      exitDate: null,
+      legoPriceDkk: null,
+      latestMinPriceDkk: null,
+      latestShopsInStock: null,
+      latestCheapestShop: null,
+      lastCheckedAt: null,
+    });
+    const queue = getUnratedQueue(
+      [mk("21065", 12060), mk("10307", 10001), mk("10316", 6181), mk("10294", 9092)],
+      { "21065": { interest: "no" } },
+      { "10307": { interest: "maybe" } },
+      new Set(["10316"]),
+    );
+    expect(queue.map((s) => s.setNum)).toEqual(["10294"]);
   });
 });
