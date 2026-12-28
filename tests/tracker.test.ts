@@ -22,6 +22,11 @@ import {
   selectMatchingPriceRunnerProduct,
 } from "../src/fetchers/shops/pricerunner.ts";
 import { formatAlertEmail } from "../src/notify/email.ts";
+import {
+  applyPriceStats,
+  computeMedianPriceLastYear,
+  computePercentChange,
+} from "../src/price-stats.ts";
 import { mergeHistoricPrices, upsertHistoryEntry } from "../src/storage.ts";
 import { ConfigSchema, type LegoSet } from "../src/types.ts";
 import {
@@ -29,6 +34,7 @@ import {
   formatCompactRatings,
   getUnratedQueue,
   mergePreferences,
+  sortSets,
 } from "../web/staging.ts";
 
 describe("catalog parsing and sorting", () => {
@@ -144,6 +150,9 @@ describe("alert evaluation and email formatting", () => {
     exitDate: "2026-12-31",
     legoPriceDkk: 3899,
     latestMinPriceDkk: 2999,
+    medianPrice1yDkk: 3499,
+    pctVsListPrice: -23.1,
+    pctVsMedian1y: -14.3,
     latestShopsInStock: 2,
     latestCheapestShop: "Coolshop.dk",
     lastCheckedAt: "2026-12-27T06:00:00Z",
@@ -254,6 +263,9 @@ describe("Quick Rate staging helpers", () => {
       exitDate: null,
       legoPriceDkk: null,
       latestMinPriceDkk: null,
+      medianPrice1yDkk: null,
+      pctVsListPrice: null,
+      pctVsMedian1y: null,
       latestShopsInStock: null,
       latestCheapestShop: null,
       lastCheckedAt: null,
@@ -285,6 +297,9 @@ describe("Quick Rate staging helpers", () => {
       exitDate: null,
       legoPriceDkk: null,
       latestMinPriceDkk: null,
+      medianPrice1yDkk: null,
+      pctVsListPrice: null,
+      pctVsMedian1y: null,
       latestShopsInStock: null,
       latestCheapestShop: null,
       lastCheckedAt: null,
@@ -501,5 +516,134 @@ describe("PriceRunner historic price backfill", () => {
     } finally {
       fs.rmSync(tmpDir, { recursive: true, force: true });
     }
+  });
+});
+
+describe("price change stats and sorting", () => {
+  it("computes 1-year median ignoring older points and computes percent changes", () => {
+    const history = [
+      {
+        date: "2024-06-01",
+        minPriceDkk: 9000,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: null,
+      },
+      {
+        date: "2026-02-01",
+        minPriceDkk: 3500,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: null,
+      },
+      {
+        date: "2026-06-01",
+        minPriceDkk: 3400,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: null,
+      },
+      {
+        date: "2026-12-28",
+        minPriceDkk: 3000,
+        legoPriceDkk: null,
+        shopsInStock: 5,
+        retiringSoon: false,
+        cheapestShop: "Proshop.dk",
+        offers: [
+          { shop: "Proshop.dk", priceDkk: 3000, inStock: true },
+          { shop: "LEGO", priceDkk: 4000, inStock: true },
+        ],
+      },
+    ];
+
+    expect(computeMedianPriceLastYear(history, "2026-12-28")).toBe(3400);
+    expect(computePercentChange(3000, 4000)).toBe(-25);
+
+    const set: LegoSet = {
+      setNum: "10316",
+      rebrickableSetNum: "10316-1",
+      name: "Rivendell",
+      year: 2023,
+      theme: "Icons",
+      pieces: 6181,
+      imageUrl: null,
+      rebrickableUrl: "https://rebrickable.com/sets/10316-1/",
+      legoDkUrl: "https://www.lego.com/da-dk/product/10316",
+      pricerunnerUrl: null,
+      retiringSoon: false,
+      retired: false,
+      availability: null,
+      exitDate: null,
+      legoPriceDkk: null,
+      latestMinPriceDkk: 3000,
+      medianPrice1yDkk: null,
+      pctVsListPrice: null,
+      pctVsMedian1y: null,
+      latestShopsInStock: 5,
+      latestCheapestShop: "Proshop.dk",
+      lastCheckedAt: null,
+    };
+    applyPriceStats(set, history, "2026-12-28");
+    expect(set.legoPriceDkk).toBe(4000);
+    expect(set.medianPrice1yDkk).toBe(3400);
+    expect(set.pctVsListPrice).toBe(-25);
+    expect(set.pctVsMedian1y).toBe(-11.8);
+  });
+
+  it("sorts by % vs list price and % vs 1y median with nulls last", () => {
+    const mk = (
+      setNum: string,
+      pctVsListPrice: number | null,
+      pctVsMedian1y: number | null,
+    ): LegoSet => ({
+      setNum,
+      rebrickableSetNum: `${setNum}-1`,
+      name: `Set ${setNum}`,
+      year: 2025,
+      theme: "Icons",
+      pieces: 2000,
+      imageUrl: null,
+      rebrickableUrl: `https://rebrickable.com/sets/${setNum}-1/`,
+      legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
+      pricerunnerUrl: null,
+      retiringSoon: false,
+      retired: false,
+      availability: null,
+      exitDate: null,
+      legoPriceDkk: null,
+      latestMinPriceDkk: null,
+      medianPrice1yDkk: null,
+      pctVsListPrice,
+      pctVsMedian1y,
+      latestShopsInStock: null,
+      latestCheapestShop: null,
+      lastCheckedAt: null,
+    });
+
+    const sets = [
+      mk("A", -10, -5),
+      mk("B", null, -20),
+      mk("C", -30, 5),
+    ];
+
+    expect(sortSets(sets, "vs-list-asc").map((s) => s.setNum)).toEqual([
+      "C",
+      "A",
+      "B",
+    ]);
+    expect(sortSets(sets, "vs-median-asc").map((s) => s.setNum)).toEqual([
+      "B",
+      "A",
+      "C",
+    ]);
+    expect(sortSets(sets, "vs-median-desc").map((s) => s.setNum)).toEqual([
+      "C",
+      "A",
+      "B",
+    ]);
   });
 });

@@ -2,6 +2,7 @@ import type { Browser } from "playwright";
 import { fetchLegoDkLastChance } from "../fetchers/lego-dk.ts";
 import { fetchDanishMarketForSet } from "../fetchers/shops/index.ts";
 import { PriceRunnerSession } from "../fetchers/shops/pricerunner.ts";
+import { applyPriceStats } from "../price-stats.ts";
 import {
   loadCatalog,
   loadConfig,
@@ -146,7 +147,7 @@ export async function runSyncPrices(): Promise<void> {
         market.shopsInStock !== null ||
         set.retiringSoon
       ) {
-        upsertHistoryEntry(set.setNum, {
+        const updatedHistory = upsertHistoryEntry(set.setNum, {
           date: todayDate,
           minPriceDkk: market.minPriceDkk ?? set.latestMinPriceDkk,
           legoPriceDkk: set.legoPriceDkk,
@@ -155,6 +156,9 @@ export async function runSyncPrices(): Promise<void> {
           cheapestShop: market.cheapestShop ?? set.latestCheapestShop,
           offers: market.offers.length > 0 ? market.offers : undefined,
         });
+        applyPriceStats(set, updatedHistory, todayDate);
+      } else {
+        applyPriceStats(set, loadHistory(set.setNum), todayDate);
       }
 
       if (i < targets.length - 1 && config.requestDelayMs > 0) {

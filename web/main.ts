@@ -24,7 +24,9 @@ import {
   formatCompactRatings,
   getUnratedQueue,
   mergePreferences,
+  sortSets,
   type RatingOption,
+  type SortMode,
   type StagedRating,
 } from "./staging.ts";
 
@@ -56,6 +58,7 @@ const selectedRatings = new Set<RatingOption>();
 let retiringOnly = false;
 let searchQuery = "";
 let minPieces = 0;
+let sortMode: SortMode = "pieces-desc";
 let visibleCount = PAGE_SIZE;
 
 let priceChart: Chart | null = null;
@@ -164,7 +167,7 @@ function undoLastRating(): void {
 }
 
 function filteredSets(): LegoSet[] {
-  return filterSets({
+  const filtered = filterSets({
     sets: allSets,
     getInterest,
     selectedRatings,
@@ -172,6 +175,20 @@ function filteredSets(): LegoSet[] {
     minPieces,
     searchQuery,
   });
+  return sortSets(filtered, sortMode);
+}
+
+function formatPct(pct: number): string {
+  const sign = pct > 0 ? "+" : "";
+  return `${sign}${pct.toFixed(1)}%`;
+}
+
+function createDeltaPill(pct: number, label: string): HTMLSpanElement {
+  const span = document.createElement("span");
+  const dir = pct < 0 ? " delta-down" : pct > 0 ? " delta-up" : "";
+  span.className = `delta-pill${dir}`;
+  span.textContent = `${formatPct(pct)} ${label}`;
+  return span;
 }
 
 function createBadge(text: string, cls: string): HTMLSpanElement {
@@ -360,6 +377,18 @@ function renderGrid(): void {
     body.appendChild(theme);
     body.appendChild(quickRow);
     body.appendChild(metrics);
+
+    if (set.pctVsListPrice !== null || set.pctVsMedian1y !== null) {
+      const deltas = document.createElement("div");
+      deltas.className = "card-deltas";
+      if (set.pctVsListPrice !== null) {
+        deltas.appendChild(createDeltaPill(set.pctVsListPrice, "vs list"));
+      }
+      if (set.pctVsMedian1y !== null) {
+        deltas.appendChild(createDeltaPill(set.pctVsMedian1y, "vs 1y med"));
+      }
+      body.appendChild(deltas);
+    }
 
     card.appendChild(imgWrap);
     card.appendChild(body);
@@ -578,6 +607,12 @@ async function openDetail(set: LegoSet): Promise<void> {
   if (metaEl) {
     const parts = [
       `${set.theme} (${set.year})`,
+      set.legoPriceDkk !== null
+        ? `List: ${formatDkk(set.legoPriceDkk)}${set.pctVsListPrice !== null ? ` (${formatPct(set.pctVsListPrice)})` : ""}`
+        : null,
+      set.medianPrice1yDkk !== null
+        ? `1y median: ${formatDkk(set.medianPrice1yDkk)}${set.pctVsMedian1y !== null ? ` (${formatPct(set.pctVsMedian1y)})` : ""}`
+        : null,
       set.exitDate ? `Est. exit: ${set.exitDate}` : null,
       pref?.maxPriceDkk ? `Target: ${formatDkk(pref.maxPriceDkk)}` : null,
       pref?.note ? `Note: ${pref.note}` : null,
@@ -822,6 +857,15 @@ async function init(): Promise<void> {
   ) as HTMLSelectElement | null;
   minPiecesSelect?.addEventListener("change", () => {
     minPieces = Number.parseInt(minPiecesSelect.value, 10) || 0;
+    visibleCount = PAGE_SIZE;
+    renderGrid();
+  });
+
+  const sortSelect = document.getElementById(
+    "sort-select",
+  ) as HTMLSelectElement | null;
+  sortSelect?.addEventListener("change", () => {
+    sortMode = (sortSelect.value as SortMode) || "pieces-desc";
     visibleCount = PAGE_SIZE;
     renderGrid();
   });

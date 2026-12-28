@@ -112,3 +112,41 @@ export function filterSets(params: {
     return true;
   });
 }
+
+export type SortMode =
+  | "pieces-desc"
+  | "vs-list-asc"
+  | "vs-list-desc"
+  | "vs-median-asc"
+  | "vs-median-desc";
+
+function compareNullableNumber(
+  a: number | null,
+  b: number | null,
+  direction: "asc" | "desc",
+): number {
+  if (a === null && b === null) return 0;
+  if (a === null) return 1;
+  if (b === null) return -1;
+  return direction === "asc" ? a - b : b - a;
+}
+
+export function sortSets(sets: LegoSet[], mode: SortMode): LegoSet[] {
+  if (mode === "pieces-desc") return sets;
+  const copy = [...sets];
+  copy.sort((a, b) => {
+    let cmp = 0;
+    if (mode === "vs-list-asc") {
+      cmp = compareNullableNumber(a.pctVsListPrice, b.pctVsListPrice, "asc");
+    } else if (mode === "vs-list-desc") {
+      cmp = compareNullableNumber(a.pctVsListPrice, b.pctVsListPrice, "desc");
+    } else if (mode === "vs-median-asc") {
+      cmp = compareNullableNumber(a.pctVsMedian1y, b.pctVsMedian1y, "asc");
+    } else if (mode === "vs-median-desc") {
+      cmp = compareNullableNumber(a.pctVsMedian1y, b.pctVsMedian1y, "desc");
+    }
+    if (cmp !== 0) return cmp;
+    return b.pieces - a.pieces;
+  });
+  return copy;
+}

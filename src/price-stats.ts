@@ -1,0 +1,80 @@
+import type { HistoryEntry, LegoSet } from "./types.ts";
+
+export function computeMedian(values: number[]): number | null {
+  if (values.length === 0) return null;
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  if (sorted.length % 2 === 1) {
+    return Math.round(sorted[mid] ?? 0);
+  }
+  const a = sorted[mid - 1] ?? 0;
+  const b = sorted[mid] ?? 0;
+  return Math.round((a + b) / 2);
+}
+
+export function computeMedianPriceLastYear(
+  history: HistoryEntry[],
+  referenceDateIso: string,
+): number | null {
+  const refMs = Date.parse(referenceDateIso.slice(0, 10));
+  if (Number.isNaN(refMs)) return null;
+  const cutoffMs = refMs - 365 * 24 * 60 * 60 * 1000;
+
+  const prices: number[] = [];
+  for (const entry of history) {
+    if (entry.minPriceDkk === null) continue;
+    const entryMs = Date.parse(entry.date);
+    if (!Number.isNaN(entryMs) && entryMs >= cutoffMs && entryMs <= refMs) {
+      prices.push(entry.minPriceDkk);
+    }
+  }
+  return computeMedian(prices);
+}
+
+export function computePercentChange(
+  currentPrice: number | null,
+  referencePrice: number | null,
+): number | null {
+  if (
+    currentPrice === null ||
+    referencePrice === null ||
+    referencePrice <= 0
+  ) {
+    return null;
+  }
+  return Math.round(((currentPrice - referencePrice) / referencePrice) * 1000) / 10;
+}
+
+export function extractLegoOfferPrice(history: HistoryEntry[]): number | null {
+  for (let i = history.length - 1; i >= 0; i--) {
+    const entry = history[i];
+    if (entry?.legoPriceDkk) return entry.legoPriceDkk;
+    const legoOffer = entry?.offers?.find((o) =>
+      /^lego(\.com)?$/i.test(o.shop.trim()),
+    );
+    if (legoOffer) return legoOffer.priceDkk;
+  }
+  return null;
+}
+
+export function applyPriceStats(
+  set: LegoSet,
+  history: HistoryEntry[],
+  referenceDateIso: string,
+): void {
+  if (set.legoPriceDkk === null) {
+    const inferredRrp = extractLegoOfferPrice(history);
+    if (inferredRrp !== null) {
+      set.legoPriceDkk = inferredRrp;
+    }
+  }
+  set.medianPrice1yDkk = computeMedianPriceLastYear(history, referenceDateIso);
+  set.pctVsListPrice = computePercentChange(
+    set.latestMinPriceDkk,
+    set.legoPriceDkk,
+  );
+  set.pctVsMedian1y = computePercentChange(
+    set.latestMinPriceDkk,
+    set.medianPrice1yDkk,
+  );
+}

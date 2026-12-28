@@ -88,12 +88,19 @@
             aria-label="Search sets"
           />
           <select id="min-pieces-select" aria-label="Minimum pieces">
-            <option value="0">All sizes (largest first)</option>
+            <option value="0">All sizes</option>
             <option value="500">500+ pieces</option>
             <option value="1000">1,000+ pieces</option>
             <option value="1500">1,500+ pieces</option>
             <option value="2000">2,000+ pieces</option>
             <option value="3000">3,000+ pieces</option>
+          </select>
+          <select id="sort-select" aria-label="Sort sets">
+            <option value="pieces-desc">Sort: Largest first</option>
+            <option value="vs-list-asc">Sort: Biggest drop vs. list price (%)</option>
+            <option value="vs-list-desc">Sort: Highest vs. list price (%)</option>
+            <option value="vs-median-asc">Sort: Biggest drop vs. 1y median (%)</option>
+            <option value="vs-median-desc">Sort: Highest vs. 1y median (%)</option>
           </select>
         </div>
       </section>
