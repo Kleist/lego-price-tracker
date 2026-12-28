@@ -45,16 +45,29 @@
     </section>
 
     <main class="container">
-      <section id="stats-bar" class="stats-bar"></section>
-
       <section class="controls">
         <div class="filter-bar">
           <div class="tabs" role="tablist" aria-label="Filter by interest">
-            <button class="tab active" data-filter="all">All</button>
-            <button class="tab" data-filter="unrated">Unrated</button>
-            <button class="tab" data-filter="yes">Yes</button>
-            <button class="tab" data-filter="maybe">Maybe</button>
-            <button class="tab" data-filter="no">No</button>
+            <button class="tab active" data-filter="all">
+              <span>All</span>
+              <span class="tab-count" data-count="all">0</span>
+            </button>
+            <button class="tab" data-filter="unrated">
+              <span>Unrated</span>
+              <span class="tab-count" data-count="unrated">0</span>
+            </button>
+            <button class="tab" data-filter="yes">
+              <span>Yes</span>
+              <span class="tab-count" data-count="yes">0</span>
+            </button>
+            <button class="tab" data-filter="maybe">
+              <span>Maybe</span>
+              <span class="tab-count" data-count="maybe">0</span>
+            </button>
+            <button class="tab" data-filter="no">
+              <span>No</span>
+              <span class="tab-count" data-count="no">0</span>
+            </button>
           </div>
           <button
             id="retiring-only-btn"
@@ -62,7 +75,8 @@
             type="button"
             aria-pressed="false"
           >
-            Last Chance to Buy only
+            <span>Last Chance to Buy only</span>
+            <span class="tab-count" data-count="retiring">0</span>
           </button>
         </div>
 

@@ -155,28 +155,6 @@ body {
   padding: 20px;
 }
 
-.stats-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 18px;
-}
-
-.stat-pill {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 8px 14px;
-  font-size: 0.85rem;
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
-
-.stat-pill strong {
-  font-size: 1.05rem;
-}
-
 .controls {
   display: flex;
   flex-direction: column;
@@ -198,15 +176,27 @@ body {
   gap: 8px;
 }
 
+.tab,
+.toggle-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
 .tab {
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 0.88rem;
   font-weight: 500;
-  cursor: pointer;
+}
+
+.tab:hover:not(.active) {
+  background: #f1f5f9;
 }
 
 .tab.active {
@@ -215,19 +205,35 @@ body {
   border-color: var(--text);
 }
 
+.tab-count {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  background: #f1f5f9;
+  color: var(--muted);
+}
+
+.tab.active .tab-count {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
 .toggle-chip {
   border: 1px solid #fecaca;
   background: var(--surface);
   color: var(--retiring-fg);
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 0.88rem;
   font-weight: 600;
-  cursor: pointer;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
 }
 
-.toggle-chip:hover {
+.toggle-chip .tab-count {
+  background: var(--retiring-bg);
+  color: var(--retiring-fg);
+}
+
+.toggle-chip:hover:not(.active) {
   background: #fef2f2;
 }
 
@@ -235,6 +241,11 @@ body {
   background: var(--retiring-fg);
   color: #fff;
   border-color: var(--retiring-fg);
+}
+
+.toggle-chip.active .tab-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
 }
 
 .search-row {

@@ -215,7 +215,6 @@ function renderStagedBanner(): void {
 }
 
 function renderStats(): void {
-  const statsBar = document.getElementById("stats-bar");
   const quickRateBtn = document.getElementById("quick-rate-btn");
 
   let yes = 0;
@@ -236,16 +235,22 @@ function renderStats(): void {
     quickRateBtn.textContent = `Quick Rate (${unrated.toLocaleString("en-US")} unrated)`;
   }
 
-  if (statsBar) {
-    statsBar.innerHTML = `
-      <div class="stat-pill"><strong>${allSets.length.toLocaleString("en-US")}</strong><span>Sets</span></div>
-      <div class="stat-pill"><strong>${yes}</strong><span>Yes</span></div>
-      <div class="stat-pill"><strong>${maybe}</strong><span>Maybe</span></div>
-      <div class="stat-pill"><strong>${unrated.toLocaleString("en-US")}</strong><span>Unrated</span></div>
-      <div class="stat-pill"><strong>${no}</strong><span>No</span></div>
-      <div class="stat-pill"><strong>${retiring}</strong><span>Last Chance to Buy</span></div>
-    `;
-  }
+  const counts: Record<string, number> = {
+    all: allSets.length,
+    unrated,
+    yes,
+    maybe,
+    no,
+    retiring,
+  };
+  document
+    .querySelectorAll<HTMLElement>("[data-count]")
+    .forEach((el) => {
+      const key = el.dataset.count;
+      if (key && key in counts) {
+        el.textContent = (counts[key] ?? 0).toLocaleString("en-US");
+      }
+    });
 }
 
 function renderGrid(): void {
