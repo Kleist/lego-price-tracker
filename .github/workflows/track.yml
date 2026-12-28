@@ -52,6 +52,7 @@ jobs:
           git add data/
           if ! git diff --staged --quiet; then
             git commit -m "data: daily LEGO price & stock snapshot"
+            git pull --rebase origin main
             git push
           else
             echo "No data changes to commit."
