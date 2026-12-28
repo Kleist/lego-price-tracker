@@ -14,5 +14,21 @@
         "url": "https://www.coolshop.dk/produkt/lego-icons-ringenes-herre-minas-tirith-tm-11377/23X8H6/"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 4909,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 4909,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-ringenes-herre-minas-tirith-tm-11377/23X8H6/"
+      }
+    ]
   }
 ]

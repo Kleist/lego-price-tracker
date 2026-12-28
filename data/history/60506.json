@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 480,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 480,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-lego-city-klassisk-sporvogn-med-strandstop-60506/23X6WQ/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1399,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1399,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-lamborghini-countach-5000-quattrovalvole-10337/23MT5E/"
+      }
+    ]
+  }
+]

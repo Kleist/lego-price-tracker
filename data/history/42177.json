@@ -14,5 +14,21 @@
         "url": "https://www.coolshop.dk/produkt/lego-technic-mercedes-benz-g-500-professional-line-42177/23N4WX/"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1949,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1949,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-mercedes-benz-g-500-professional-line-42177/23N4WX/"
+      }
+    ]
   }
 ]

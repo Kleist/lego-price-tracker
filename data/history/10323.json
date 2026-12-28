@@ -14,5 +14,21 @@
         "url": "https://www.coolshop.dk/produkt/lego-icons-pac-man-arkadespil-10323/23HP8K/"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 2199,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 2199,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-pac-man-arkadespil-10323/23HP8K/"
+      }
+    ]
   }
 ]

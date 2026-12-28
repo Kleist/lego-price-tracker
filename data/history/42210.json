@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 998,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 998,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-2-fast-2-furious-nissan-skyline-gt-r-r34-bil-42210/23RS7V/"
+      }
+    ]
+  }
+]

@@ -14,5 +14,21 @@
         "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-diagonalstraedes-butikker-76444/23Q4CZ/"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1183,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1183,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-diagonalstraedes-butikker-76444/23Q4CZ/"
+      }
+    ]
   }
 ]

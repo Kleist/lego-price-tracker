@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1131,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1131,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-super-mario-mario-kart-tm-mario-og-standard-kart-72037/23R9SF/"
+      }
+    ]
+  }
+]

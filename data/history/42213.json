@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 529,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 529,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-ford-bronco-r-suv-42213/23RM8T/"
+      }
+    ]
+  }
+]

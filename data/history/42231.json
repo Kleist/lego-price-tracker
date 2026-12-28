@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1030,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1030,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-fast-and-furious-dodge-charger-r-t-bil-42231/23X6ZM/"
+      }
+    ]
+  }
+]

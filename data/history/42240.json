@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 1471,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1471,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-aston-martin-aramco-amr25-f1-r-bil-42240/23XE7Y/"
+      }
+    ]
+  }
+]

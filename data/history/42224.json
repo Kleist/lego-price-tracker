@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 961,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 961,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-porsche-911-gt3-r-rexy-ao-racing-racerbil-42224/23V4SZ/"
+      }
+    ]
+  }
+]

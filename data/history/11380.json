@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 762,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 762,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-racercykel-11380/23X7CS/"
+      }
+    ]
+  }
+]
