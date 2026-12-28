@@ -48,14 +48,21 @@
       <section id="stats-bar" class="stats-bar"></section>
 
       <section class="controls">
-        <div class="tabs" role="tablist" aria-label="Filter by interest">
-          <button class="tab active" data-filter="all">All</button>
-          <button class="tab" data-filter="unrated">Unrated</button>
-          <button class="tab" data-filter="yes">Yes</button>
-          <button class="tab" data-filter="maybe">Maybe</button>
-          <button class="tab" data-filter="no">No</button>
-          <button class="tab tab-retiring" data-filter="retiring">
-            Last Chance to Buy
+        <div class="filter-bar">
+          <div class="tabs" role="tablist" aria-label="Filter by interest">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="unrated">Unrated</button>
+            <button class="tab" data-filter="yes">Yes</button>
+            <button class="tab" data-filter="maybe">Maybe</button>
+            <button class="tab" data-filter="no">No</button>
+          </div>
+          <button
+            id="retiring-only-btn"
+            class="toggle-chip"
+            type="button"
+            aria-pressed="false"
+          >
+            Last Chance to Buy only
           </button>
         </div>
 

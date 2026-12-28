@@ -75,3 +75,41 @@ export function getUnratedQueue(
       !skipped.has(s.setNum),
   );
 }
+
+export type RatingFilter = "all" | "unrated" | "yes" | "maybe" | "no";
+
+export function filterSets(params: {
+  sets: LegoSet[];
+  getInterest: (setNum: string) => Interest | null;
+  ratingFilter: RatingFilter;
+  retiringOnly: boolean;
+  minPieces: number;
+  searchQuery: string;
+}): LegoSet[] {
+  const {
+    sets,
+    getInterest,
+    ratingFilter,
+    retiringOnly,
+    minPieces,
+    searchQuery,
+  } = params;
+  const q = searchQuery.trim().toLowerCase();
+
+  return sets.filter((set) => {
+    if (set.pieces < minPieces) return false;
+    if (retiringOnly && !set.retiringSoon) return false;
+
+    const interest = getInterest(set.setNum);
+    if (ratingFilter === "unrated" && interest !== null) return false;
+    if (ratingFilter === "yes" && interest !== "yes") return false;
+    if (ratingFilter === "maybe" && interest !== "maybe") return false;
+    if (ratingFilter === "no" && interest !== "no") return false;
+
+    if (q) {
+      const hay = `${set.setNum} ${set.name} ${set.theme}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}

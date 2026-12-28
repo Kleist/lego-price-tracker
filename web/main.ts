@@ -20,9 +20,11 @@ import type {
   SetPreference,
 } from "../src/types.ts";
 import {
+  filterSets,
   formatCompactRatings,
   getUnratedQueue,
   mergePreferences,
+  type RatingFilter,
   type StagedRating,
 } from "./staging.ts";
 
@@ -39,8 +41,6 @@ Chart.register(
   Filler,
 );
 
-type FilterMode = "all" | "unrated" | "yes" | "maybe" | "no" | "retiring";
-
 const PAGE_SIZE = 60;
 const STAGED_STORAGE_KEY = "lego-tracker-staged-ratings-v1";
 const GITHUB_EDIT_PREFS_URL =
@@ -52,7 +52,8 @@ let stagedRatings: Record<string, StagedRating> = {};
 let undoStack: { setNum: string; prev: StagedRating | undefined }[] = [];
 const skippedSetNums = new Set<string>();
 
-let activeFilter: FilterMode = "all";
+let activeFilter: RatingFilter = "all";
+let retiringOnly = false;
 let searchQuery = "";
 let minPieces = 0;
 let visibleCount = PAGE_SIZE;
@@ -163,21 +164,13 @@ function undoLastRating(): void {
 }
 
 function filteredSets(): LegoSet[] {
-  const q = searchQuery.trim().toLowerCase();
-  return allSets.filter((set) => {
-    if (set.pieces < minPieces) return false;
-    const interest = getInterest(set.setNum);
-    if (activeFilter === "unrated" && interest !== null) return false;
-    if (activeFilter === "yes" && interest !== "yes") return false;
-    if (activeFilter === "maybe" && interest !== "maybe") return false;
-    if (activeFilter === "no" && interest !== "no") return false;
-    if (activeFilter === "retiring" && !set.retiringSoon) return false;
-
-    if (q) {
-      const hay = `${set.setNum} ${set.name} ${set.theme}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
+  return filterSets({
+    sets: allSets,
+    getInterest,
+    ratingFilter: activeFilter,
+    retiringOnly,
+    minPieces,
+    searchQuery,
   });
 }
 
@@ -755,10 +748,21 @@ async function init(): Promise<void> {
         .querySelectorAll(".tab")
         .forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      activeFilter = (btn.dataset.filter as FilterMode) ?? "all";
+      activeFilter = (btn.dataset.filter as RatingFilter) ?? "all";
       visibleCount = PAGE_SIZE;
       renderGrid();
     });
+  });
+
+  const retiringBtn = document.getElementById(
+    "retiring-only-btn",
+  ) as HTMLButtonElement | null;
+  retiringBtn?.addEventListener("click", () => {
+    retiringOnly = !retiringOnly;
+    retiringBtn.classList.toggle("active", retiringOnly);
+    retiringBtn.setAttribute("aria-pressed", String(retiringOnly));
+    visibleCount = PAGE_SIZE;
+    renderGrid();
   });
 
   const searchInput = document.getElementById(

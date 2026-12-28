@@ -15,6 +15,7 @@ import { mergeShopOffers } from "../src/fetchers/shops/index.ts";
 import { formatAlertEmail } from "../src/notify/email.ts";
 import { ConfigSchema, type LegoSet } from "../src/types.ts";
 import {
+  filterSets,
   formatCompactRatings,
   getUnratedQueue,
   mergePreferences,
@@ -254,5 +255,64 @@ describe("Quick Rate staging helpers", () => {
       new Set(["10316"]),
     );
     expect(queue.map((s) => s.setNum)).toEqual(["10294"]);
+  });
+
+  it("filters on rating and Last Chance to Buy at the same time", () => {
+    const mk = (setNum: string, retiringSoon: boolean): LegoSet => ({
+      setNum,
+      rebrickableSetNum: `${setNum}-1`,
+      name: `Set ${setNum}`,
+      year: 2025,
+      theme: "Icons",
+      pieces: 2000,
+      imageUrl: null,
+      rebrickableUrl: `https://rebrickable.com/sets/${setNum}-1/`,
+      legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
+      pricerunnerUrl: `https://www.pricerunner.dk/sp/lego-${setNum}.html`,
+      retiringSoon,
+      retired: false,
+      availability: null,
+      exitDate: null,
+      legoPriceDkk: null,
+      latestMinPriceDkk: null,
+      latestShopsInStock: null,
+      latestCheapestShop: null,
+      lastCheckedAt: null,
+    });
+    const sets = [
+      mk("10316", true),
+      mk("10307", false),
+      mk("76417", true),
+      mk("10333", true),
+    ];
+    const interests: Record<string, "yes" | "maybe" | "no"> = {
+      "10316": "yes",
+      "10307": "yes",
+      "76417": "maybe",
+      "10333": "no",
+    };
+    const getInterest = (num: string) => interests[num] ?? null;
+
+    expect(
+      filterSets({
+        sets,
+        getInterest,
+        ratingFilter: "yes",
+        retiringOnly: true,
+        minPieces: 0,
+        searchQuery: "",
+      }).map((s) => s.setNum),
+    ).toEqual(["10316"]);
+
+    expect(
+      filterSets({
+        sets,
+        getInterest,
+        ratingFilter: "all",
+        retiringOnly: true,
+        minPieces: 0,
+        searchQuery: "",
+      }).map((s) => s.setNum),
+    ).toEqual(["10316", "76417", "10333"]);
   });
 });
