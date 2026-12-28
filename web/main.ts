@@ -676,20 +676,24 @@ async function openDetail(set: LegoSet): Promise<void> {
         spanGaps: true,
       },
     ];
-    if (legoPrices.some((p) => p !== null)) {
+    const rrpSeries = legoPrices.map((p) =>
+      typeof p === "number" ? p : set.legoPriceDkk,
+    );
+    if (rrpSeries.some((p) => typeof p === "number")) {
       datasets.push({
         label: "LEGO.com DK RRP",
-        data: legoPrices,
-        borderColor: "#94a3b8",
+        data: rrpSeries,
+        borderColor: "#ef4444",
         backgroundColor: "transparent",
         borderWidth: 1.5,
+        borderDash: [6, 4],
         pointRadius: 0,
         pointHoverRadius: 4,
         pointHitRadius: 12,
         fill: false,
         tension: 0,
         spanGaps: true,
-      });
+      } as (typeof datasets)[number]);
     }
     priceChart = new Chart(priceCanvas, {
       type: "line",
@@ -702,7 +706,10 @@ async function openDetail(set: LegoSet): Promise<void> {
           intersect: false,
         },
         scales: {
-          y: { beginAtZero: false },
+          y: {
+            beginAtZero: false,
+            grace: "5%",
+          },
         },
       },
     });
