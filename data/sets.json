@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:02:48.187Z",
+  "updatedAt": "2026-12-28T13:10:57.409Z",
   "sets": [
     {
       "setNum": "21065",
@@ -20,7 +20,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31203",
@@ -32,16 +32,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31203-1/88510.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31203-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31203",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200217901/Legetoej/LEGO-Art-World-Map-31203-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 8547,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10307",
@@ -53,16 +53,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10307-1/112417.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10307-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10307",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4775,
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "Toysstore",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10294",
@@ -74,16 +74,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10294-1/93446.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10294-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10294",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200491190/Legetoej/Lego-Creator-Expert-Titanic-10294-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 5300,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "LEGO",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75419",
@@ -95,16 +95,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75419-1/160973.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75419-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75419",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 6494,
+      "latestShopsInStock": 7,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "11377",
@@ -116,16 +116,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11377-1/173837.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11377-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11377",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 4909,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4239,
+      "latestShopsInStock": 10,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "72153",
@@ -158,16 +158,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75313-1/94568.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75313-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75313",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200864012/Legetoej/Lego-Star-Wars-AT-AT-75313-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 10999,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 9999,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75331",
@@ -207,9 +207,9 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 3399,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 10,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71799",
@@ -221,16 +221,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71799-1/122193.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71799-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71799",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207252461/Legetoej/Lego-Ninjago-City-Markets-71799-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3429,
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75457",
@@ -284,16 +284,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71741-1/80116.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71741-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71741",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2869,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "GoBlue.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "11388",
@@ -431,16 +431,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76405-1/107122.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76405-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76405",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3202508395/Legetoej/LEGO-Harry-Potter-Hogwarts-Express-Collectors-Edition-76405-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 6495,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71861",
@@ -452,16 +452,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71861-1/165505.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71861-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71861",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2500,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "LEGO",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43222",
@@ -500,10 +500,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 8099,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Boligcenter",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21373",
@@ -536,16 +536,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10305-1/152495.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10305-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10305",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3201805308/Legetoej/LEGO-Icons-Loeveridderens-borg-10305-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4650,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Street Bill",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21061",
@@ -564,9 +564,9 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1383,
-      "latestShopsInStock": 9,
-      "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "CS MEGASTORE",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31201",
@@ -578,16 +578,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31201-1/76225.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31201-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31201",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200041619/Legetoej/LEGO-Harry-Potter-Hogwarts-Crests-31201-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1421,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76271",
@@ -683,16 +683,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42232-1/175981.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42232-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42232",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3585015411/Legetoej/LEGO-Koenigsegg-Sadair-s-Spear-Megabil-42232-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2747,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2699,
+      "latestShopsInStock": 13,
+      "latestCheapestShop": "MID Hobby",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910059",
@@ -704,16 +704,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910059-1/166414.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910059-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910059",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3547228423/Legetoej/LEGO-Frigate-Fortuna-910059-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21356",
@@ -725,16 +725,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21356-1/153009.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21356-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21356",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2495,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910002",
@@ -746,16 +746,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910002-1/120712.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910002-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910002",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3444631976/Legetoej/LEGO-Noppenheimer-Bahnhof-Studgate-Train-Station-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4495,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910049",
@@ -776,7 +776,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76210",
@@ -872,16 +872,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910029-1/137266.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910029-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910029",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3319180692/Legetoej/LEGO-Bricklink-Mountain-Fortress-910029-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3995,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76252",
@@ -893,16 +893,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76252-1/122616.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76252-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76252",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3433422711/Legetoej/Light-My-Bricks-LMB-2.0-LED-Lyskit-til-LEGO-Batman-Batcave-Shadow-Box-76252-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1124,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910068",
@@ -944,7 +944,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21330",
@@ -963,9 +963,9 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1999,
-      "latestShopsInStock": 2,
+      "latestShopsInStock": 0,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75397",
@@ -1025,10 +1025,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 3499,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2550,
+      "latestShopsInStock": 11,
+      "latestCheapestShop": "Bog & idé",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910027",
@@ -1070,7 +1070,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76178",
@@ -1124,16 +1124,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42143-1/103001.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42143-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42143",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3201564681/Legetoej/Lego-Technic-Ferrari-Daytona-SP3-42143-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 3499,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3849,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10303",
@@ -1145,16 +1145,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10303-1/141978.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10303-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10303",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3202094649/Legetoej/LEGO-Icons-Loop-Coaster-10303-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 6658,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21348",
@@ -1229,16 +1229,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10341-1/139647.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10341-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10341",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2295,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "Magnibrique",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10356",
@@ -1322,7 +1322,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71814",
@@ -1397,16 +1397,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21063-1/158219.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21063-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21063",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2099,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1570,
+      "latestShopsInStock": 12,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31204",
@@ -1460,16 +1460,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910043-1/145373.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910043-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910043",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3398325949/Legetoej/LEGO-BrickLink-Skovfaestning-910043-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910055",
@@ -1481,16 +1481,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910055-1/160885.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910055-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910055",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3538491387/Legetoej/LEGO-BrickLink-910055-Gold-Mine-Expedition-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 6013,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910008",
@@ -1616,7 +1616,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76457",
@@ -1628,16 +1628,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76457-1/160018.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76457-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76457",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3429635244/Legetoej/LEGO-Hogsmeade-landsbyen-Samlerudgave-76457-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2971,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2879,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Geekd",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910044",
@@ -1649,16 +1649,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910044-1/151194.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910044-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910044",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3798410581/Legetoej/LEGO-BrickLink-Designer-Program-Wild-West-Train-910044-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3495,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Toysstore",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910058",
@@ -1733,16 +1733,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76968-1/152803.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76968-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76968",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1939,
+      "latestShopsInStock": 7,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76262",
@@ -1868,7 +1868,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10335",
@@ -1880,16 +1880,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10335-1/147505.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10335-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10335",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3368903060/Legetoej/LEGO-Icons-the-Endurance-10335-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3249,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76391",
@@ -1901,16 +1901,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76391-1/90909.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76391-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76391",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3289,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "GoBlue.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75409",
@@ -2078,7 +2078,7 @@
       "latestMinPriceDkk": 1900,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Bog & idé",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42146",
@@ -2090,16 +2090,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42146-1/125275.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42146-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42146",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207492174/Legetoej/Lego-Technic-Liebherr-Crawler-Crane-LR-13000-42146-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 5449,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31207",
@@ -2132,16 +2132,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10365-1/160290.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10365-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10365",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3429437935/Legetoej/LEGO-Kaptajn-Jack-Sparrows-Piratskib-10365-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2499,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43020",
@@ -2195,16 +2195,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71411-1/104617.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71411-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71411",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3202477373/Legetoej/LEGO-Super-Mario-Den-maegtige-Bowser-71411-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910013",
@@ -2264,10 +2264,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1159,
-      "latestShopsInStock": 10,
-      "latestCheapestShop": "avXperten",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1179,
+      "latestShopsInStock": 6,
+      "latestCheapestShop": "Komplett.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910035",
@@ -2279,16 +2279,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910035-1/141474.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910035-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910035",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3362289871/Legetoej/LEGO-Toemmerjernbane-%28910035%29-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1995,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76218",
@@ -2384,16 +2384,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10323-1/132286.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10323-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10323",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3454776210/Legetoej/LEGO-Icons-Pac-Man-Arcade-10323-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2199,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2088,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910057",
@@ -2510,16 +2510,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21332-1/97549.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21332-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21332",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3201056748/Legetoej/LEGO-Ideas-The-Globe-21332-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2349,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910054",
@@ -2561,7 +2561,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21344",
@@ -2573,16 +2573,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21344-1/129569.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21344-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21344",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3216438239/Legetoej/Lego-Ideas-The-Orient-Express-Train-21344-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 3995,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10306",
@@ -2615,16 +2615,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10320-1/127861.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10320-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10320",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207960032/Legetoej/LEGO-Icons-Eldorado-Fortress-10320-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2999,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2221,
+      "latestShopsInStock": 6,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "77078",
@@ -2762,16 +2762,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76437-1/144660.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76437-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76437",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3330455810/Legetoej/LEGO-Harry-Potter-Vindelhuset-%E2%80%93-samlerudgave-76437-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1999,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2899,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Boligcenter",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910065",
@@ -2867,16 +2867,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42215-1/155221.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42215-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42215",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3454791315/Legetoej/LEGO-Technic-Volvo-EC500-Hybrid-Gravemaskine-42215-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 3149,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2531,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10283",
@@ -2888,16 +2888,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10283-1/85093.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10283-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10283",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2499,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1913,
+      "latestShopsInStock": 7,
+      "latestCheapestShop": "GoBlue.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10317",
@@ -2909,16 +2909,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10317-1/118876.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10317-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10317",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3205724629/Legetoej/Lego-Icons-Land-Rover-Classic-Defender-90-10317-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4158,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "910033",
@@ -2930,16 +2930,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910033-1/160273.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910033-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910033",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3318965361/Legetoej/LEGO-Bricklink-Old-Train-Engine-Shed-910033-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2395,
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "Magnibrique",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21337",
@@ -3140,16 +3140,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42175-1/146250.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42175-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42175",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3321366664/Legetoej/Lego-Technic-Volvo-FMX-Truck-EC230-Electric-Excavator-42175-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76355",
@@ -3170,7 +3170,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "72050",
@@ -3371,16 +3371,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76473-1/172204.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76473-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76473",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1627,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1489,
+      "latestShopsInStock": 10,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21325",
@@ -3413,16 +3413,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76454-1/155297.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76454-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76454",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3692322635/Legetoej/LEGO-Harry-Potter-Hogwarts-Castle-the-Main-76454-Tower-Set-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1588,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1462,
+      "latestShopsInStock": 17,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42129",
@@ -3623,16 +3623,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10318-1/132335.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10318-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10318",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3209580142/Legetoej/Lego-Icons-Airbus-Concorde-10318-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1549,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1375,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21338",
@@ -3665,16 +3665,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/72152-1/168675.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/72152-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/72152",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3450373924/Legetoej/LEGO-Pokemon-Pikachu-and-Poke-Ball-72152-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1216,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 899,
+      "latestShopsInStock": 35,
+      "latestCheapestShop": "Elgiganten",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42670",
@@ -3812,16 +3812,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/72037-1/153296.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/72037-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/72037",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3585007930/Legetoej/LEGO-Super-Mario-Og-Standard-Kart-72037-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1131,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 997,
+      "latestShopsInStock": 13,
+      "latestCheapestShop": "HOME-TEX",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "77082",
@@ -3945,9 +3945,9 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1379,
-      "latestShopsInStock": 3,
+      "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "72306",
@@ -4064,16 +4064,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76328-1/145198.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76328-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76328",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3331548059/Legetoej/LEGO-DC-Batman-The-Classic-TV-Series-Batmobile-Set-and-DC-Collectibles-76328-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2251,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31208",
@@ -4196,10 +4196,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1349,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31216",
@@ -4343,10 +4343,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 4524,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43269",
@@ -4547,16 +4547,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11381-1/177508.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11381-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11381",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3782073033/Legetoej/LEGO-Icons-Jaguar-E-Type-11381-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1199,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 839,
+      "latestShopsInStock": 11,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42228",
@@ -4568,16 +4568,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42228-1/168806.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42228-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42228",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1547,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 998,
+      "latestShopsInStock": 24,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71847",
@@ -4640,7 +4640,7 @@
       "latestMinPriceDkk": 1320,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42206",
@@ -4652,16 +4652,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42206-1/148445.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42206-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42206",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3381624413/Legetoej/LEGO-Technic-Oracle-Red-Bull-Racing-RB20-F1-Car-42206-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1413,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1247,
+      "latestShopsInStock": 17,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10352",
@@ -4715,16 +4715,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42202-1/148354.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42202-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42202",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1244,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 13,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76453",
@@ -4763,10 +4763,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1088,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "80044",
@@ -4820,16 +4820,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76466-1/164115.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76466-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76466",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1075,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 966,
+      "latestShopsInStock": 15,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43245",
@@ -4913,7 +4913,7 @@
       "latestMinPriceDkk": 1471,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "77015",
@@ -5051,16 +5051,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60470-1/155299.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60470-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60470",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3459411682/Legetoej/LEGO-City-Polarforskernes-Arktiske-Eksprestog-60470-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1049,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75685",
@@ -5123,7 +5123,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42231",
@@ -5135,16 +5135,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42231-1/172382.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42231-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42231",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3489573915/Legetoej/LEGO-Technic-42231-Fast-and-Furious-Dodge-Charger-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1030,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 991,
+      "latestShopsInStock": 15,
+      "latestCheapestShop": "CS MEGASTORE",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75417",
@@ -5198,16 +5198,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10337-1/141579.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10337-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10337",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1399,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1266,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10358",
@@ -5366,16 +5366,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42159-1/125466.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42159-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42159",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207770384/Legetoej/LEGO-Technic-Yamaha-MT-10-SP-42159-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42154",
@@ -5396,7 +5396,7 @@
       "latestMinPriceDkk": 787,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21066",
@@ -5540,10 +5540,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1449,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43018",
@@ -5681,16 +5681,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42210-1/154994.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42210-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42210",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 998,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 842,
+      "latestShopsInStock": 11,
+      "latestCheapestShop": "Tullitoys",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "40507",
@@ -5771,10 +5771,10 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 888,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75357",
@@ -5954,16 +5954,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42207-1/148295.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42207-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42207",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3381617580/Legetoej/LEGO-Technic-F1-Ferrari-SF-24-42207-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1397,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1198,
+      "latestShopsInStock": 15,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10351",
@@ -6005,7 +6005,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41737",
@@ -6152,7 +6152,7 @@
       "latestMinPriceDkk": 961,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "60508",
@@ -6164,16 +6164,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60508-1/163908.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60508-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60508",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3444359801/Legetoej/LEGO-Roeveri-Mod-Polititoget-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1287,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 899,
+      "latestShopsInStock": 23,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43301",
@@ -6311,16 +6311,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21367-1/169930.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21367-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21367",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3457633008/Legetoej/LEGO-Ideas-21367-Maaneraketten-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1011,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 748,
+      "latestShopsInStock": 20,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71858",
@@ -6425,7 +6425,7 @@
       "latestMinPriceDkk": 1103,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42604",
@@ -6647,16 +6647,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71438-1/143271.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71438-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71438",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3321323657/Legetoej/Lego-Super-Mario-World-Mario-Yoshi-71438-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
+      "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43025",
@@ -6752,16 +6752,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10321-1/125166.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10321-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10321",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2659,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71478",
@@ -6983,16 +6983,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76478-1/172242.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76478-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76478",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 818,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43008",
@@ -7055,7 +7055,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41806",
@@ -7193,16 +7193,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10355-1/150081.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10355-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10355",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3393234855/Legetoej/LEGO-Blacktron-Renegade-10355-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 699,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42673",
@@ -7277,16 +7277,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42214-1/155163.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42214-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42214",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3695361262/Legetoej/LEGO-Technic-Lamborghini-Revuelto-Supersportsvogn-42214-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1399,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1120,
+      "latestShopsInStock": 9,
+      "latestCheapestShop": "Klovnen Tulles Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42152",
@@ -7802,16 +7802,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76423-1/123240.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76423-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76423",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3206970409/Legetoej/LEGO-Harry-Potter-Hogwarts-Express-Train-Set-with-Hogsmeade-Station-76423-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2359,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31387",
@@ -7823,16 +7823,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31387-1/172302.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31387-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31387",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3490516146/Legetoej/LEGO-Creator-3-in-1-Ikonisk-Piratskib-%2831109%29-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 899,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 549,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Elgiganten",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41757",
@@ -7865,16 +7865,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60440-1/141025.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60440-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60440",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3305847448/Legetoej/Lego-City-Yellow-Delivery-Truck-60440-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1541,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "72039",
@@ -7991,16 +7991,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11376-1/168267.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11376-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11376",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3454426104/Legetoej/LEGO-Icons-11376-Ford-Model-T-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 886,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 711,
+      "latestShopsInStock": 21,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75364",
@@ -8159,16 +8159,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40504-1/118141.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40504-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40504",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3364392897/Legetoej/LEGO-Promotional-40504-Hommage-an-Eine-Minifigur-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1095,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21346",
@@ -8327,16 +8327,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75461-1/173364.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75461-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75461",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 899,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 704,
+      "latestShopsInStock": 4,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "40506",
@@ -8453,16 +8453,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11380-1/173527.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11380-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11380",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3734560251/Legetoej/LEGO-Icons-11380-Road-Bike-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 762,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 649,
+      "latestShopsInStock": 19,
+      "latestCheapestShop": "Bilka",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75430",
@@ -8705,16 +8705,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60421-1/140645.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60421-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60421",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3306091748/Legetoej/LEGO-City-Robot-World-Rutsjebanepark-60421-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1449,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41731",
@@ -9104,16 +9104,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10361-1/161069.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10361-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10361",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 799,
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "BR-Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76352",
@@ -9239,7 +9239,7 @@
       "latestMinPriceDkk": 529,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31153",
@@ -9545,16 +9545,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76463-1/164119.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76463-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76463",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3689000863/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-Hospitalsfloejen-76463-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 899,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 528,
+      "latestShopsInStock": 12,
+      "latestCheapestShop": "Bilka",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76304",
@@ -10196,16 +10196,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40874-1/180574.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40874-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40874",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3671936038/Legetoej/LEGO-Julemandens-Julenedtaelling-40874-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 530,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "LEGO",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71836",
@@ -10259,16 +10259,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76470-1/164132.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76470-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76470",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3444494402/Legetoej/LEGO-Harry-Potter-76470-Fortryllet-Flyvende-Ford-Anglia-Sammenlign-Priser",
       "retiringSoon": true,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 699,
-      "latestMinPriceDkk": 561,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 403,
+      "latestShopsInStock": 13,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75583",
@@ -10700,16 +10700,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76422-1/121826.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76422-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76422",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3207276346/Legetoej/LEGO-Harry-Potter-Diagon-Alley-Weasleys-Wizard-Wheezes-76422-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 2826,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43268",
@@ -10784,16 +10784,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76450-1/155320.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76450-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76450",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3547199924/Legetoej/LEGO-Harry-Potter-Book-Nook-76450-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 899,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 720,
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "Klovnen Tulles Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41744",
@@ -11570,7 +11570,7 @@
       "latestMinPriceDkk": 860,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76994",
@@ -11822,7 +11822,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "42223",
@@ -12527,16 +12527,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60469-1/155549.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60469-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60469",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 519,
+      "latestShopsInStock": 9,
+      "latestCheapestShop": "CS MEGASTORE",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "72167",
@@ -13229,7 +13229,7 @@
       "latestMinPriceDkk": 527,
       "latestShopsInStock": 4,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "77000",
@@ -13682,16 +13682,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40975-1/179064.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40975-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40975",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3707479096/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-i-miniudgave-40975-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 350,
+      "latestShopsInStock": 0,
+      "latestCheapestShop": "LEGO",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75407",
@@ -13808,16 +13808,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60506-1/172390.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60506-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60506",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3689001114/Legetoej/LEGO-City-Klassisk-Sporvogn-Med-Strandstop-60506-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 480,
-      "latestShopsInStock": 1,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 379,
+      "latestShopsInStock": 20,
+      "latestCheapestShop": "Elgiganten",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "10330",
@@ -15215,16 +15215,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76443-1/148686.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76443-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76443",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 341,
-      "latestShopsInStock": 0,
-      "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 360,
+      "latestShopsInStock": 6,
+      "latestCheapestShop": "Klovnen Tulles Legetøj",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "41727",
@@ -15329,7 +15329,7 @@
       "latestMinPriceDkk": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21357",
@@ -15677,16 +15677,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76416-1/123228.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76416-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76416",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3206863896/Legetoej/LEGO-Harry-Potter-Quidditch-Trunk-76416-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 1486,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "71434",
@@ -15908,16 +15908,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/72151-1/168659.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/72151-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/72151",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 355,
+      "latestShopsInStock": 17,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76413",
@@ -15929,16 +15929,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76413-1/129957.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76413-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76413",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3205084700/Legetoej/Lego-Hogwarts-Room-of-Requirement-76413-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 945,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76918",
@@ -16139,16 +16139,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60511-1/172392.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60511-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60511",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3489598377/Legetoej/LEGO-City-60511-Vintage-Damptog-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 429,
+      "latestShopsInStock": 24,
+      "latestCheapestShop": "Elgiganten",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "43258",
@@ -16538,16 +16538,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76429-1/136950.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76429-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76429",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3585004161/Legetoej/LEGO-Harry-Potter-Talende-Fordelingshat-76429-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 788,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "60439",
@@ -18092,16 +18092,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40809-1/160750.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40809-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40809",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 345,
+      "latestShopsInStock": 5,
+      "latestCheapestShop": "Klodshelten",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "21588",
@@ -18113,16 +18113,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21588-1/162591.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21588-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21588",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3689000763/Legetoej/LEGO-Minecraft-Raeven-21588-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 234,
+      "latestShopsInStock": 17,
+      "latestCheapestShop": "Bilka",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "75402",
@@ -18890,16 +18890,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75421-1/166579.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75421-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75421",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3449457532/Legetoej/LEGO-Star-Wars-SMART-Play-Darth-Vader-s-TIE-Fighter-75421-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 749,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Klodsbiksen",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "76284",
@@ -20045,16 +20045,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/72046-1/159075.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/72046-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/72046",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser",
       "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
+      "latestMinPriceDkk": 363,
+      "latestShopsInStock": 14,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "31158",
@@ -21200,16 +21200,16 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31174-1/155105.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31174-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31174",
-      "pricerunnerUrl": null,
+      "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser",
       "retiringSoon": true,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 269,
-      "latestMinPriceDkk": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-28T11:02:48.187Z"
+      "latestMinPriceDkk": 176,
+      "latestShopsInStock": 14,
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-28T13:10:57.409Z"
     },
     {
       "setNum": "40755",
@@ -36111,7 +36111,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/10451-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10451",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,

@@ -2985,16 +2985,10 @@
     "date": "2026-12-28",
     "minPriceDkk": 1383,
     "legoPriceDkk": null,
-    "shopsInStock": 9,
+    "shopsInStock": 5,
     "retiringSoon": false,
-    "cheapestShop": "Toyspace",
+    "cheapestShop": "CS MEGASTORE",
     "offers": [
-      {
-        "shop": "Toyspace",
-        "priceDkk": 1383,
-        "inStock": true,
-        "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
-      },
       {
         "shop": "CS MEGASTORE",
         "priceDkk": 1383,
@@ -3002,9 +2996,15 @@
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
-        "shop": "Proshop.dk",
+        "shop": "Toyspace",
         "priceDkk": 1383,
         "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1383,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
@@ -3016,7 +3016,7 @@
       {
         "shop": "Geekd",
         "priceDkk": 1599,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
@@ -3028,7 +3028,7 @@
       {
         "shop": "LEGO",
         "priceDkk": 1800,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
@@ -3038,13 +3038,13 @@
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
-        "shop": "Elgiganten",
+        "shop": "Komplett.dk",
         "priceDkk": 1899,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"
       },
       {
-        "shop": "Komplett.dk",
+        "shop": "Elgiganten",
         "priceDkk": 1899,
         "inStock": true,
         "url": "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser"

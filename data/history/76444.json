@@ -2929,28 +2929,28 @@
   },
   {
     "date": "2026-12-28",
-    "minPriceDkk": 1159,
+    "minPriceDkk": 1179,
     "legoPriceDkk": null,
-    "shopsInStock": 10,
+    "shopsInStock": 6,
     "retiringSoon": false,
-    "cheapestShop": "avXperten",
+    "cheapestShop": "Komplett.dk",
     "offers": [
       {
         "shop": "avXperten",
         "priceDkk": 1159,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3378341124/Legetoej/LEGO-Harry-Potter-Die-Zauberlaeden-Der-Winkelgasse-76444-Sammenlign-Priser"
       },
       {
         "shop": "CS MEGASTORE",
         "priceDkk": 1171,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3378341124/Legetoej/LEGO-Harry-Potter-Die-Zauberlaeden-Der-Winkelgasse-76444-Sammenlign-Priser"
       },
       {
         "shop": "Proshop.dk",
         "priceDkk": 1171,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3378341124/Legetoej/LEGO-Harry-Potter-Die-Zauberlaeden-Der-Winkelgasse-76444-Sammenlign-Priser"
       },
       {
@@ -2968,7 +2968,7 @@
       {
         "shop": "Geekd",
         "priceDkk": 1299,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3378341124/Legetoej/LEGO-Harry-Potter-Die-Zauberlaeden-Der-Winkelgasse-76444-Sammenlign-Priser"
       },
       {

@@ -2923,7 +2923,7 @@
     "date": "2026-12-28",
     "minPriceDkk": 1379,
     "legoPriceDkk": null,
-    "shopsInStock": 3,
+    "shopsInStock": 2,
     "retiringSoon": false,
     "cheapestShop": "Toyspace",
     "offers": [
@@ -2936,7 +2936,7 @@
       {
         "shop": "CS MEGASTORE",
         "priceDkk": 1379,
-        "inStock": true,
+        "inStock": false,
         "url": "https://www.pricerunner.dk/pl/72-3533812469/Legetoej/LEGO-Technic-NASA-Apollo-maanebil-%E2%80%93-LRV-42182-Sammenlign-Priser"
       },
       {

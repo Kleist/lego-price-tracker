@@ -1,0 +1,402 @@
+[
+  {
+    "date": "2026-02-20",
+    "minPriceDkk": 3347,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE"
+  },
+  {
+    "date": "2026-02-21",
+    "minPriceDkk": 3347,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE"
+  },
+  {
+    "date": "2026-05-29",
+    "minPriceDkk": 4743,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-07-31",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-08-01",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-08-02",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-09-17",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-04",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-17",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-18",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-19",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-20",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-21",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-22",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-23",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-24",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-25",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-26",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-27",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-28",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-29",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-11-30",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-12-01",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-12-02",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-12-03",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-12-04",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2026-12-06",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-07",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-08",
+    "minPriceDkk": 6602,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-09",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-10",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-11",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-12",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-13",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-14",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-15",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-16",
+    "minPriceDkk": 6602,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-17",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-18",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-19",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-20",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-21",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-22",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-23",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-24",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-25",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-26",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-27",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 6658,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3202094649/Legetoej/LEGO-Icons-Loop-Coaster-10303-Sammenlign-Priser"
+      }
+    ]
+  }
+]

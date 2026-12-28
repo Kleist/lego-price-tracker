@@ -1,0 +1,194 @@
+[
+  {
+    "date": "2026-12-06",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-07",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-08",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-09",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-10",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-11",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-12",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-13",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-14",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-15",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-16",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-17",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-18",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-19",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-20",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-21",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-22",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-23",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-24",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-25",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-26",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-27",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore"
+  },
+  {
+    "date": "2026-12-28",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore",
+    "offers": [
+      {
+        "shop": "Toysstore",
+        "priceDkk": 3495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3798410581/Legetoej/LEGO-BrickLink-Designer-Program-Wild-West-Train-910044-Sammenlign-Priser"
+      }
+    ]
+  }
+]
