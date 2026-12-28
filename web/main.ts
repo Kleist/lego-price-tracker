@@ -453,11 +453,11 @@ function renderRateModal(): void {
 
   if (linksEl) {
     linksEl.innerHTML = "";
-    const links: [string, string][] = [
-      ["LEGO.com DK", set.legoDkUrl],
-      ["PriceRunner DK", set.pricerunnerUrl],
-      ["Rebrickable", set.rebrickableUrl],
-    ];
+    const links: [string, string][] = [["LEGO.com DK", set.legoDkUrl]];
+    if (set.pricerunnerUrl) {
+      links.push(["PriceRunner DK", set.pricerunnerUrl]);
+    }
+    links.push(["Rebrickable", set.rebrickableUrl]);
     for (const [label, href] of links) {
       const a = document.createElement("a");
       a.href = href;
@@ -587,11 +587,11 @@ async function openDetail(set: LegoSet): Promise<void> {
 
   if (linksEl) {
     linksEl.innerHTML = "";
-    const links: [string, string][] = [
-      ["LEGO.com DK", set.legoDkUrl],
-      ["PriceRunner DK", set.pricerunnerUrl],
-      ["Rebrickable", set.rebrickableUrl],
-    ];
+    const links: [string, string][] = [["LEGO.com DK", set.legoDkUrl]];
+    if (set.pricerunnerUrl) {
+      links.push(["PriceRunner DK", set.pricerunnerUrl]);
+    }
+    links.push(["Rebrickable", set.rebrickableUrl]);
     for (const [label, href] of links) {
       const a = document.createElement("a");
       a.href = href;

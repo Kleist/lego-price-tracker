@@ -61,7 +61,7 @@ export const LegoSetSchema = z.object({
   imageUrl: z.string().nullable(),
   rebrickableUrl: z.string().url(),
   legoDkUrl: z.string().url(),
-  pricerunnerUrl: z.string().url(),
+  pricerunnerUrl: z.string().url().nullable().default(null),
   retiringSoon: z.boolean().default(false),
   retired: z.boolean().default(false),
   availability: z.string().nullable().default(null),
@@ -100,7 +100,7 @@ export const AlertEventSchema = z.object({
   shopsInStock: z.number().int().min(0).nullable(),
   cheapestShop: z.string().nullable(),
   legoDkUrl: z.string().url(),
-  pricerunnerUrl: z.string().url(),
+  pricerunnerUrl: z.string().url().nullable(),
 });
 export type AlertEvent = z.infer<typeof AlertEventSchema>;
 

@@ -55,13 +55,16 @@ export function formatAlertEmail(events: AlertEvent[]): {
     const price = ev.minPriceDkk !== null ? `${ev.minPriceDkk} kr` : "N/A";
     const shops =
       ev.shopsInStock !== null ? `${ev.shopsInStock} DK shops` : "N/A";
-    return [
+    const lines = [
       `[${ev.interest.toUpperCase()}] ${ev.setNum} ${ev.name} (${ev.pieces} pcs)`,
       `  ${ev.summary}`,
       `  Lowest DK price: ${price} | In stock: ${shops}`,
       `  LEGO DK: ${ev.legoDkUrl}`,
-      `  PriceRunner: ${ev.pricerunnerUrl}`,
-    ].join("\n");
+    ];
+    if (ev.pricerunnerUrl) {
+      lines.push(`  PriceRunner: ${ev.pricerunnerUrl}`);
+    }
+    return lines.join("\n");
   });
 
   const rowsHtml = events
@@ -74,6 +77,9 @@ export function formatAlertEmail(events: AlertEvent[]): {
           : ev.kind === "low_stock"
             ? "#d97706"
             : "#16a34a";
+      const prLinkHtml = ev.pricerunnerUrl
+        ? ` · <a href="${escapeHtml(ev.pricerunnerUrl)}">PriceRunner DK</a>`
+        : "";
       return `
         <tr>
           <td style="padding:10px;border-bottom:1px solid #e5e7eb;">
@@ -82,8 +88,7 @@ export function formatAlertEmail(events: AlertEvent[]): {
             <div style="font-weight:600;margin-top:4px;">${escapeHtml(ev.setNum)} — ${escapeHtml(ev.name)} (${ev.pieces.toLocaleString("en-US")} pcs)</div>
             <div style="color:#4b5563;font-size:13px;margin-top:2px;">${escapeHtml(ev.summary)}</div>
             <div style="font-size:12px;margin-top:4px;">
-              <a href="${escapeHtml(ev.legoDkUrl)}">LEGO.com DK</a> ·
-              <a href="${escapeHtml(ev.pricerunnerUrl)}">PriceRunner DK</a>
+              <a href="${escapeHtml(ev.legoDkUrl)}">LEGO.com DK</a>${prLinkHtml}
             </div>
           </td>
           <td style="padding:10px;border-bottom:1px solid #e5e7eb;text-align:right;white-space:nowrap;font-weight:600;">${escapeHtml(price)}</td>

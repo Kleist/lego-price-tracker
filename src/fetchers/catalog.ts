@@ -177,7 +177,10 @@ export function buildCatalogSets(
       imageUrl: imgUrl,
       rebrickableUrl: `https://rebrickable.com/sets/${rebrickableSetNum}/`,
       legoDkUrl: `https://www.lego.com/da-dk/product/${setNum}`,
-      pricerunnerUrl: `https://www.pricerunner.dk/sp/lego-${setNum}.html`,
+      pricerunnerUrl:
+        prev?.pricerunnerUrl && prev.pricerunnerUrl.includes("/pl/")
+          ? prev.pricerunnerUrl
+          : null,
       retiringSoon: prev?.retiringSoon ?? false,
       retired: prev?.retired ?? false,
       availability: prev?.availability ?? null,

@@ -16,7 +16,7 @@ export interface PriceRunnerResult {
 
 export interface PriceRunnerFetchOptions {
   includeHistory?: boolean;
-  knownProductUrl?: string;
+  knownProductUrl?: string | null;
 }
 
 export function extractPriceRunnerProductId(url: string): string | null {
@@ -92,50 +92,70 @@ export async function fetchPriceRunnerDk(
         : null;
 
     if (!productUrl) {
-      const searchUrl = `https://www.pricerunner.dk/sp/lego-${encodeURIComponent(setNum)}.html`;
-      const res = await page.goto(searchUrl, {
-        waitUntil: "domcontentloaded",
-        timeout: 20_000,
-      });
+      const searchCandidates = [
+        `https://www.pricerunner.dk/results?q=LEGO+${encodeURIComponent(setNum)}`,
+        `https://www.pricerunner.dk/sp/lego-${encodeURIComponent(setNum)}.html`,
+      ];
 
-      if (!res || res.status() >= 400) {
-        return null;
-      }
+      for (const searchUrl of searchCandidates) {
+        const res = await page.goto(searchUrl, {
+          waitUntil: "domcontentloaded",
+          timeout: 20_000,
+        });
 
-      await page.waitForTimeout(1500);
-
-      // Bail out immediately if a CAPTCHA or challenge page is shown
-      const pageTitle = await page.title();
-      if (/captcha|verify|robot|challenge/i.test(pageTitle)) {
-        console.warn(
-          `[pricerunner] Challenge page encountered for ${setNum} — skipping.`,
-        );
-        return null;
-      }
-
-      // Find matching product page link containing the set number
-      const productHref = await page.evaluate((targetSetNum) => {
-        const re = new RegExp(`(?:^|\\D)${targetSetNum}(?:\\D|$)`);
-        const links = Array.from(
-          document.querySelectorAll<HTMLAnchorElement>('a[href*="/pl/"]'),
-        );
-        for (const link of links) {
-          const text = `${link.textContent ?? ""} ${link.getAttribute("href") ?? ""}`;
-          if (/lego/i.test(text) && re.test(text)) {
-            return link.getAttribute("href");
-          }
+        if (!res || res.status() >= 400) {
+          continue;
         }
-        return null;
-      }, setNum);
 
-      if (!productHref) {
-        return null;
+        // Wait briefly for client-side results or redirect
+        await page
+          .waitForSelector('a[href*="/pl/"]', { timeout: 5_000 })
+          .catch(() => null);
+
+        // Bail out immediately if a CAPTCHA or challenge page is shown
+        const pageTitle = await page.title().catch(() => "");
+        if (/captcha|verify|robot|challenge/i.test(pageTitle)) {
+          console.warn(
+            `[pricerunner] Challenge page encountered for ${setNum} — skipping.`,
+          );
+          return null;
+        }
+
+        // If PriceRunner redirected straight to a /pl/ product page, use it
+        if (extractPriceRunnerProductId(page.url())) {
+          productUrl = page.url();
+          break;
+        }
+
+        // Find matching product page link containing the set number
+        const productHref = await page
+          .evaluate((targetSetNum) => {
+            const re = new RegExp(`(?:^|\\D)${targetSetNum}(?:\\D|$)`);
+            const links = Array.from(
+              document.querySelectorAll<HTMLAnchorElement>('a[href*="/pl/"]'),
+            );
+            for (const link of links) {
+              const text = `${link.textContent ?? ""} ${link.getAttribute("href") ?? ""}`;
+              if (/lego/i.test(text) && re.test(text)) {
+                return link.getAttribute("href");
+              }
+            }
+            return null;
+          }, setNum)
+          .catch(() => null);
+
+        if (productHref) {
+          productUrl = new URL(
+            productHref,
+            "https://www.pricerunner.dk",
+          ).toString();
+          break;
+        }
       }
 
-      productUrl = new URL(
-        productHref,
-        "https://www.pricerunner.dk",
-      ).toString();
+      if (!productUrl) {
+        return null;
+      }
     }
 
     const prodRes = await page.goto(productUrl, {
