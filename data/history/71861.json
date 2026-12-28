@@ -2291,7 +2291,7 @@
     "date": "2026-12-28",
     "minPriceDkk": 2500,
     "legoPriceDkk": null,
-    "shopsInStock": 1,
+    "shopsInStock": 2,
     "retiringSoon": false,
     "cheapestShop": "LEGO",
     "offers": [
@@ -2311,6 +2311,12 @@
         "shop": "CS MEGASTORE",
         "priceDkk": 2699,
         "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 3102,
+        "inStock": true,
         "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
       }
     ]

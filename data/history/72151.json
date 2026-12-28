@@ -2795,16 +2795,10 @@
     "date": "2026-12-28",
     "minPriceDkk": 355,
     "legoPriceDkk": null,
-    "shopsInStock": 17,
+    "shopsInStock": 18,
     "retiringSoon": false,
-    "cheapestShop": "Proshop.dk",
+    "cheapestShop": "Komplett.dk",
     "offers": [
-      {
-        "shop": "Proshop.dk",
-        "priceDkk": 355,
-        "inStock": true,
-        "url": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser"
-      },
       {
         "shop": "Komplett.dk",
         "priceDkk": 355,
@@ -2814,6 +2808,12 @@
       {
         "shop": "CS MEGASTORE",
         "priceDkk": 359,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 361,
         "inStock": true,
         "url": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser"
       },
@@ -2885,6 +2885,12 @@
       },
       {
         "shop": "Rogerz",
+        "priceDkk": 529,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser"
+      },
+      {
+        "shop": "Børnenes Kartel",
         "priceDkk": 529,
         "inStock": true,
         "url": "https://www.pricerunner.dk/pl/72-3463350028/Legetoej/LEGO-Eevee-Pokemon-72151-Sammenlign-Priser"

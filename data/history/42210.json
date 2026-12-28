@@ -4851,7 +4851,7 @@
     "date": "2026-12-28",
     "minPriceDkk": 842,
     "legoPriceDkk": null,
-    "shopsInStock": 11,
+    "shopsInStock": 12,
     "retiringSoon": false,
     "cheapestShop": "Tullitoys",
     "offers": [
@@ -4864,7 +4864,7 @@
       {
         "shop": "Proshop.dk",
         "priceDkk": 852,
-        "inStock": false,
+        "inStock": true,
         "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
       },
       {
