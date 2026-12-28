@@ -619,17 +619,23 @@ async function openDetail(set: LegoSet): Promise<void> {
     "shops-chart",
   ) as HTMLCanvasElement | null;
 
-  const hasPrices = prices.some((p) => p !== null);
+  const nonNullPriceCount = prices.filter((p) => p !== null).length;
+  const hasPrices = nonNullPriceCount > 0;
   if (priceEmpty) priceEmpty.hidden = hasPrices;
   if (priceCanvas && hasPrices) {
+    const pointRadius = nonNullPriceCount === 1 ? 3 : 0;
     const datasets = [
       {
         label: "Lowest DK Price (DKK)",
         data: prices,
         borderColor: "#2563eb",
         backgroundColor: "rgba(37, 99, 235, 0.12)",
+        borderWidth: 2,
+        pointRadius,
+        pointHoverRadius: 4,
+        pointHitRadius: 12,
         fill: true,
-        tension: 0.25,
+        tension: 0.1,
         spanGaps: true,
       },
     ];
@@ -639,6 +645,10 @@ async function openDetail(set: LegoSet): Promise<void> {
         data: legoPrices,
         borderColor: "#94a3b8",
         backgroundColor: "transparent",
+        borderWidth: 1.5,
+        pointRadius: 0,
+        pointHoverRadius: 4,
+        pointHitRadius: 12,
         fill: false,
         tension: 0,
         spanGaps: true,
@@ -650,6 +660,10 @@ async function openDetail(set: LegoSet): Promise<void> {
       options: {
         responsive: true,
         maintainAspectRatio: false,
+        interaction: {
+          mode: "index",
+          intersect: false,
+        },
         scales: {
           y: { beginAtZero: false },
         },
