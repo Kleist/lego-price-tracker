@@ -4,7 +4,9 @@ import { fetchDanishMarketForSet } from "../fetchers/shops/index.ts";
 import {
   loadCatalog,
   loadConfig,
+  loadHistory,
   loadPreferences,
+  mergeHistoricPrices,
   saveCatalog,
   upsertHistoryEntry,
 } from "../storage.ts";
@@ -101,7 +103,11 @@ export async function runSyncPrices(): Promise<void> {
     for (let i = 0; i < targets.length; i++) {
       const set = targets[i];
       if (!set) continue;
-      const market = await fetchDanishMarketForSet(set.setNum, browser);
+      const existingHistory = loadHistory(set.setNum);
+      const market = await fetchDanishMarketForSet(set.setNum, browser, {
+        includeHistory: existingHistory.length <= 2,
+        knownProductUrl: set.pricerunnerUrl,
+      });
 
       if (market.pricerunnerUrl) {
         set.pricerunnerUrl = market.pricerunnerUrl;
@@ -116,6 +122,13 @@ export async function runSyncPrices(): Promise<void> {
         set.latestCheapestShop = market.cheapestShop;
       }
       set.lastCheckedAt = nowIso;
+
+      if (market.priceHistory.length > 0) {
+        mergeHistoricPrices(set.setNum, market.priceHistory);
+        console.log(
+          `[pricerunner] Backfilled ${market.priceHistory.length} historic price points for ${set.setNum}.`,
+        );
+      }
 
       if (
         market.minPriceDkk !== null ||

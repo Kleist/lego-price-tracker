@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { evaluateAlerts, markAlertsSent } from "../src/alerts.ts";
 import {
@@ -12,7 +15,12 @@ import {
 } from "../src/fetchers/lego-dk.ts";
 import { parseCoolshopHtml } from "../src/fetchers/shops/coolshop.ts";
 import { mergeShopOffers } from "../src/fetchers/shops/index.ts";
+import {
+  extractPriceRunnerProductId,
+  parsePriceRunnerHistoryPayload,
+} from "../src/fetchers/shops/pricerunner.ts";
 import { formatAlertEmail } from "../src/notify/email.ts";
+import { mergeHistoricPrices, upsertHistoryEntry } from "../src/storage.ts";
 import { ConfigSchema, type LegoSet } from "../src/types.ts";
 import {
   filterSets,
@@ -314,5 +322,78 @@ describe("Quick Rate staging helpers", () => {
         searchQuery: "",
       }).map((s) => s.setNum),
     ).toEqual(["10316", "76417", "10333"]);
+  });
+});
+
+describe("PriceRunner historic price backfill", () => {
+  it("extracts product ID from PriceRunner product URLs", () => {
+    expect(
+      extractPriceRunnerProductId(
+        "https://www.pricerunner.dk/pl/72-3457468854/Legetoej/LEGO-Architecture-21061-Notre-Dame-De-Paris-Sammenlign-Priser",
+      ),
+    ).toBe("3457468854");
+    expect(
+      extractPriceRunnerProductId(
+        "https://www.pricerunner.dk/sp/lego-21061.html",
+      ),
+    ).toBeNull();
+  });
+
+  it("parses and deduplicates PriceRunner history JSON payloads", () => {
+    const points = parsePriceRunnerHistoryPayload({
+      currencyCode: "DKK",
+      history: [
+        { timestamp: "2026-10-02T00:00:00Z", price: 1499.4, merchantName: "Proshop.dk" },
+        { timestamp: "2026-10-01T00:00:00Z", price: 1599, merchantName: "Bilka" },
+        { timestamp: "2026-10-01T12:00:00Z", price: 1549, merchantName: "Coolshop.dk" },
+      ],
+    });
+    expect(points).toEqual([
+      { date: "2026-10-01", minPriceDkk: 1549, cheapestShop: "Coolshop.dk" },
+      { date: "2026-10-02", minPriceDkk: 1499, cheapestShop: "Proshop.dk" },
+    ]);
+  });
+
+  it("merges historic prices without overwriting existing daily snapshots", () => {
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "lego-hist-"));
+    try {
+      upsertHistoryEntry(
+        "21061",
+        {
+          date: "2026-12-27",
+          minPriceDkk: 1383,
+          legoPriceDkk: 1800,
+          shopsInStock: 9,
+          retiringSoon: false,
+          cheapestShop: "Toyspace",
+        },
+        tmpDir,
+      );
+
+      const merged = mergeHistoricPrices(
+        "21061",
+        [
+          { date: "2026-11-01", minPriceDkk: 1499, cheapestShop: "Proshop.dk" },
+          { date: "2026-12-27", minPriceDkk: 1450, cheapestShop: "OtherShop" },
+        ],
+        tmpDir,
+      );
+
+      expect(merged).toHaveLength(2);
+      expect(merged[0]).toEqual({
+        date: "2026-11-01",
+        minPriceDkk: 1499,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: "Proshop.dk",
+      });
+      // Existing daily snapshot on 2026-12-27 must remain untouched
+      expect(merged[1]?.shopsInStock).toBe(9);
+      expect(merged[1]?.minPriceDkk).toBe(1383);
+      expect(merged[1]?.cheapestShop).toBe("Toyspace");
+    } finally {
+      fs.rmSync(tmpDir, { recursive: true, force: true });
+    }
   });
 });

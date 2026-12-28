@@ -79,6 +79,40 @@ export function upsertHistoryEntry(
   return existing;
 }
 
+export function mergeHistoricPrices(
+  setNum: string,
+  points: { date: string; minPriceDkk: number; cheapestShop: string | null }[],
+  dataDir = DATA_DIR,
+): HistoryEntry[] {
+  if (points.length === 0) return loadHistory(setNum, dataDir);
+  const existing = loadHistory(setNum, dataDir);
+  const existingDates = new Set(existing.map((e) => e.date));
+  let added = 0;
+
+  for (const pt of points) {
+    if (existingDates.has(pt.date)) continue;
+    existing.push(
+      HistoryEntrySchema.parse({
+        date: pt.date,
+        minPriceDkk: pt.minPriceDkk,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: pt.cheapestShop,
+      }),
+    );
+    existingDates.add(pt.date);
+    added++;
+  }
+
+  if (added > 0) {
+    existing.sort((a, b) => a.date.localeCompare(b.date));
+    const filePath = path.join(dataDir, "history", `${setNum}.json`);
+    writeJson(filePath, existing);
+  }
+  return existing;
+}
+
 export function loadAlertsSent(dataDir = DATA_DIR): AlertsSentFile {
   const filePath = path.join(dataDir, "alerts-sent.json");
   if (!fs.existsSync(filePath)) {

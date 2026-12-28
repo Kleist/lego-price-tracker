@@ -603,7 +603,6 @@ async function openDetail(set: LegoSet): Promise<void> {
   const labels = history.map((h) => h.date);
   const prices = history.map((h) => h.minPriceDkk);
   const legoPrices = history.map((h) => h.legoPriceDkk);
-  const shopCounts = history.map((h) => h.shopsInStock);
 
   priceChart?.destroy();
   shopsChart?.destroy();
@@ -653,17 +652,18 @@ async function openDetail(set: LegoSet): Promise<void> {
     });
   }
 
-  const hasShops = shopCounts.some((c) => c !== null);
+  const shopEntries = history.filter((h) => h.shopsInStock !== null);
+  const hasShops = shopEntries.length > 0;
   if (shopsEmpty) shopsEmpty.hidden = hasShops;
   if (shopsCanvas && hasShops) {
     shopsChart = new Chart(shopsCanvas, {
       type: "bar",
       data: {
-        labels,
+        labels: shopEntries.map((h) => h.date),
         datasets: [
           {
             label: "Danish Shops In Stock",
-            data: shopCounts,
+            data: shopEntries.map((h) => h.shopsInStock),
             backgroundColor: "rgba(16, 185, 129, 0.7)",
             borderColor: "#059669",
             borderWidth: 1,

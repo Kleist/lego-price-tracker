@@ -1,7 +1,11 @@
 import type { Browser } from "playwright";
 import type { ShopOffer } from "../../types.ts";
 import { fetchCoolshopOffer } from "./coolshop.ts";
-import { fetchPriceRunnerDk } from "./pricerunner.ts";
+import {
+  fetchPriceRunnerDk,
+  type HistoricPricePoint,
+  type PriceRunnerFetchOptions,
+} from "./pricerunner.ts";
 
 export interface DanishMarketSnapshot {
   minPriceDkk: number | null;
@@ -9,6 +13,7 @@ export interface DanishMarketSnapshot {
   cheapestShop: string | null;
   offers: ShopOffer[];
   pricerunnerUrl?: string;
+  priceHistory: HistoricPricePoint[];
 }
 
 export function mergeShopOffers(
@@ -47,16 +52,18 @@ export function mergeShopOffers(
     shopsInStock,
     cheapestShop: cheapest?.shop ?? null,
     offers: deduped,
+    priceHistory: [],
   };
 }
 
 export async function fetchDanishMarketForSet(
   setNum: string,
   browser: Browser | null,
+  prOptions: PriceRunnerFetchOptions = {},
 ): Promise<DanishMarketSnapshot> {
   const [coolshopOffer, prResult] = await Promise.all([
     fetchCoolshopOffer(setNum),
-    fetchPriceRunnerDk(browser, setNum),
+    fetchPriceRunnerDk(browser, setNum, prOptions),
   ]);
 
   const allOffers: ShopOffer[] = [];
@@ -69,6 +76,9 @@ export async function fetchDanishMarketForSet(
   );
   if (prResult?.productUrl) {
     merged.pricerunnerUrl = prResult.productUrl;
+  }
+  if (prResult?.priceHistory) {
+    merged.priceHistory = prResult.priceHistory;
   }
   return merged;
 }

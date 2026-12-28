@@ -1,20 +1,79 @@
 import type { Browser } from "playwright";
 import type { ShopOffer } from "../../types.ts";
 
+export interface HistoricPricePoint {
+  date: string;
+  minPriceDkk: number;
+  cheapestShop: string | null;
+}
+
 export interface PriceRunnerResult {
   offers: ShopOffer[];
   shopsInStock: number;
   productUrl: string | null;
+  priceHistory: HistoricPricePoint[];
+}
+
+export interface PriceRunnerFetchOptions {
+  includeHistory?: boolean;
+  knownProductUrl?: string;
+}
+
+export function extractPriceRunnerProductId(url: string): string | null {
+  const match = /\/pl\/\d+-(\d+)(?:\/|$)/.exec(url);
+  return match?.[1] ?? null;
+}
+
+export function parsePriceRunnerHistoryPayload(
+  payload: unknown,
+): HistoricPricePoint[] {
+  if (!payload || typeof payload !== "object") return [];
+  const rawHistory = (payload as { history?: unknown }).history;
+  if (!Array.isArray(rawHistory)) return [];
+
+  const byDate = new Map<string, HistoricPricePoint>();
+  for (const item of rawHistory) {
+    if (!item || typeof item !== "object") continue;
+    const rec = item as Record<string, unknown>;
+    const timestamp =
+      typeof rec.timestamp === "string" ? rec.timestamp.trim() : "";
+    const dateMatch = /^(\d{4}-\d{2}-\d{2})/.exec(timestamp);
+    if (!dateMatch?.[1]) continue;
+
+    const priceNum = Number(rec.price);
+    if (!Number.isFinite(priceNum) || priceNum <= 0) continue;
+    const priceDkk = Math.round(priceNum);
+
+    const merchantName =
+      typeof rec.merchantName === "string" && rec.merchantName.trim().length > 0
+        ? rec.merchantName.trim()
+        : null;
+
+    const date = dateMatch[1];
+    const prev = byDate.get(date);
+    if (!prev || priceDkk < prev.minPriceDkk) {
+      byDate.set(date, {
+        date,
+        minPriceDkk: priceDkk,
+        cheapestShop: merchantName,
+      });
+    }
+  }
+
+  return Array.from(byDate.values()).sort((a, b) =>
+    a.date.localeCompare(b.date),
+  );
 }
 
 /**
- * Fetches Danish shop offers and total in-stock Danish shop count for a LEGO set
- * from PriceRunner.dk using Playwright.
+ * Fetches Danish shop offers, total in-stock Danish shop count, and optionally
+ * historic daily lowest Danish prices for a LEGO set from PriceRunner.dk using Playwright.
  * Never attempts to bypass CAPTCHAs or bot challenges; returns null if challenged.
  */
 export async function fetchPriceRunnerDk(
   browser: Browser | null,
   setNum: string,
+  options: PriceRunnerFetchOptions = {},
 ): Promise<PriceRunnerResult | null> {
   if (!browser) return null;
 
@@ -26,50 +85,59 @@ export async function fetchPriceRunnerDk(
 
   try {
     const page = await context.newPage();
-    const searchUrl = `https://www.pricerunner.dk/sp/lego-${encodeURIComponent(setNum)}.html`;
-    const res = await page.goto(searchUrl, {
-      waitUntil: "domcontentloaded",
-      timeout: 20_000,
-    });
+    let productUrl: string | null =
+      options.knownProductUrl &&
+      extractPriceRunnerProductId(options.knownProductUrl)
+        ? options.knownProductUrl
+        : null;
 
-    if (!res || res.status() >= 400) {
-      return null;
-    }
+    if (!productUrl) {
+      const searchUrl = `https://www.pricerunner.dk/sp/lego-${encodeURIComponent(setNum)}.html`;
+      const res = await page.goto(searchUrl, {
+        waitUntil: "domcontentloaded",
+        timeout: 20_000,
+      });
 
-    await page.waitForTimeout(1500);
-
-    // Bail out immediately if a CAPTCHA or challenge page is shown
-    const pageTitle = await page.title();
-    if (/captcha|verify|robot|challenge/i.test(pageTitle)) {
-      console.warn(
-        `[pricerunner] Challenge page encountered for ${setNum} — skipping.`,
-      );
-      return null;
-    }
-
-    // Find matching product page link containing the set number
-    const productHref = await page.evaluate((targetSetNum) => {
-      const re = new RegExp(`(?:^|\\D)${targetSetNum}(?:\\D|$)`);
-      const links = Array.from(
-        document.querySelectorAll<HTMLAnchorElement>('a[href*="/pl/"]'),
-      );
-      for (const link of links) {
-        const text = `${link.textContent ?? ""} ${link.getAttribute("href") ?? ""}`;
-        if (/lego/i.test(text) && re.test(text)) {
-          return link.getAttribute("href");
-        }
+      if (!res || res.status() >= 400) {
+        return null;
       }
-      return null;
-    }, setNum);
 
-    if (!productHref) {
-      return null;
+      await page.waitForTimeout(1500);
+
+      // Bail out immediately if a CAPTCHA or challenge page is shown
+      const pageTitle = await page.title();
+      if (/captcha|verify|robot|challenge/i.test(pageTitle)) {
+        console.warn(
+          `[pricerunner] Challenge page encountered for ${setNum} — skipping.`,
+        );
+        return null;
+      }
+
+      // Find matching product page link containing the set number
+      const productHref = await page.evaluate((targetSetNum) => {
+        const re = new RegExp(`(?:^|\\D)${targetSetNum}(?:\\D|$)`);
+        const links = Array.from(
+          document.querySelectorAll<HTMLAnchorElement>('a[href*="/pl/"]'),
+        );
+        for (const link of links) {
+          const text = `${link.textContent ?? ""} ${link.getAttribute("href") ?? ""}`;
+          if (/lego/i.test(text) && re.test(text)) {
+            return link.getAttribute("href");
+          }
+        }
+        return null;
+      }, setNum);
+
+      if (!productHref) {
+        return null;
+      }
+
+      productUrl = new URL(
+        productHref,
+        "https://www.pricerunner.dk",
+      ).toString();
     }
 
-    const productUrl = new URL(
-      productHref,
-      "https://www.pricerunner.dk",
-    ).toString();
     const prodRes = await page.goto(productUrl, {
       waitUntil: "domcontentloaded",
       timeout: 20_000,
@@ -79,6 +147,14 @@ export async function fetchPriceRunnerDk(
     }
     await page.waitForTimeout(1800);
 
+    const prodTitle = await page.title();
+    if (/captcha|verify|robot|challenge/i.test(prodTitle)) {
+      console.warn(
+        `[pricerunner] Challenge page encountered on product page for ${setNum} — skipping.`,
+      );
+      return null;
+    }
+
     const extracted = await page.evaluate(() => {
       const offers: {
         shop: string;
@@ -86,7 +162,6 @@ export async function fetchPriceRunnerDk(
         inStock: boolean;
       }[] = [];
 
-      // Try JSON-LD Product/AggregateOffer first for reliable structured data
       const ldScripts = Array.from(
         document.querySelectorAll('script[type="application/ld+json"]'),
       );
@@ -126,7 +201,8 @@ export async function fetchPriceRunnerDk(
                 const price = Number(o.price);
                 const availability = String(o.availability ?? "");
                 const inStock =
-                  !availability || /InStock|LimitedAvailability/i.test(availability);
+                  !availability ||
+                  /InStock|LimitedAvailability/i.test(availability);
                 if (shop && Number.isFinite(price) && price > 0) {
                   offers.push({
                     shop,
@@ -144,6 +220,34 @@ export async function fetchPriceRunnerDk(
 
       return { offers, aggregateOfferCount, aggregateLowPrice };
     });
+
+    // Optionally backfill historic daily lowest prices using PriceRunner's own frontend endpoint
+    let priceHistory: HistoricPricePoint[] = [];
+    const productId = extractPriceRunnerProductId(page.url() || productUrl);
+    if (options.includeHistory && productId) {
+      for (const interval of ["ALL", "ONE_YEAR", "THREE_MONTHS"] as const) {
+        const payload = await page.evaluate(
+          async ({ id, selectedInterval }) => {
+            try {
+              const apiUrl = `/dk/api/product-information-edge-rest/public/pricehistory/product/${encodeURIComponent(id)}/DK/DAY?selectedInterval=${selectedInterval}&filter=NATIONAL`;
+              const r = await fetch(apiUrl, {
+                headers: { accept: "application/json,text/plain,*/*" },
+              });
+              if (!r.ok) return null;
+              return (await r.json()) as unknown;
+            } catch {
+              return null;
+            }
+          },
+          { id: productId, selectedInterval: interval },
+        );
+        const parsed = parsePriceRunnerHistoryPayload(payload);
+        if (parsed.length > 0) {
+          priceHistory = parsed;
+          break;
+        }
+      }
+    }
 
     const inStockOffers = extracted.offers.filter((o) => o.inStock);
     const shopsInStock =
@@ -167,7 +271,7 @@ export async function fetchPriceRunnerDk(
       });
     }
 
-    return { offers, shopsInStock, productUrl };
+    return { offers, shopsInStock, productUrl, priceHistory };
   } catch (err) {
     console.warn(
       `[pricerunner] Failed for ${setNum}: ${err instanceof Error ? err.message : String(err)}`,
