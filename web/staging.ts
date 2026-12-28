@@ -121,13 +121,15 @@ export type SortMode =
   | "vs-median-desc";
 
 function compareNullableNumber(
-  a: number | null,
-  b: number | null,
+  a: number | null | undefined,
+  b: number | null | undefined,
   direction: "asc" | "desc",
 ): number {
-  if (a === null && b === null) return 0;
-  if (a === null) return 1;
-  if (b === null) return -1;
+  const aValid = typeof a === "number" && Number.isFinite(a);
+  const bValid = typeof b === "number" && Number.isFinite(b);
+  if (!aValid && !bValid) return 0;
+  if (!aValid) return 1;
+  if (!bValid) return -1;
   return direction === "asc" ? a - b : b - a;
 }
 

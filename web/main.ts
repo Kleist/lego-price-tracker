@@ -378,13 +378,15 @@ function renderGrid(): void {
     body.appendChild(quickRow);
     body.appendChild(metrics);
 
-    if (set.pctVsListPrice !== null || set.pctVsMedian1y !== null) {
+    const hasListPct = typeof set.pctVsListPrice === "number";
+    const hasMedPct = typeof set.pctVsMedian1y === "number";
+    if (hasListPct || hasMedPct) {
       const deltas = document.createElement("div");
       deltas.className = "card-deltas";
-      if (set.pctVsListPrice !== null) {
+      if (hasListPct && set.pctVsListPrice !== null) {
         deltas.appendChild(createDeltaPill(set.pctVsListPrice, "vs list"));
       }
-      if (set.pctVsMedian1y !== null) {
+      if (hasMedPct && set.pctVsMedian1y !== null) {
         deltas.appendChild(createDeltaPill(set.pctVsMedian1y, "vs 1y med"));
       }
       body.appendChild(deltas);
@@ -607,11 +609,11 @@ async function openDetail(set: LegoSet): Promise<void> {
   if (metaEl) {
     const parts = [
       `${set.theme} (${set.year})`,
-      set.legoPriceDkk !== null
-        ? `List: ${formatDkk(set.legoPriceDkk)}${set.pctVsListPrice !== null ? ` (${formatPct(set.pctVsListPrice)})` : ""}`
+      typeof set.legoPriceDkk === "number"
+        ? `List: ${formatDkk(set.legoPriceDkk)}${typeof set.pctVsListPrice === "number" ? ` (${formatPct(set.pctVsListPrice)})` : ""}`
         : null,
-      set.medianPrice1yDkk !== null
-        ? `1y median: ${formatDkk(set.medianPrice1yDkk)}${set.pctVsMedian1y !== null ? ` (${formatPct(set.pctVsMedian1y)})` : ""}`
+      typeof set.medianPrice1yDkk === "number"
+        ? `1y median: ${formatDkk(set.medianPrice1yDkk)}${typeof set.pctVsMedian1y === "number" ? ` (${formatPct(set.pctVsMedian1y)})` : ""}`
         : null,
       set.exitDate ? `Est. exit: ${set.exitDate}` : null,
       pref?.maxPriceDkk ? `Target: ${formatDkk(pref.maxPriceDkk)}` : null,
@@ -777,8 +779,8 @@ async function init(): Promise<void> {
   stagedRatings = loadStagedFromStorage();
 
   const [catalogRes, prefsRes] = await Promise.all([
-    fetch("./sets.json"),
-    fetch("./preferences.json"),
+    fetch("./sets.json", { cache: "no-cache" }),
+    fetch("./preferences.json", { cache: "no-cache" }),
   ]);
 
   if (catalogRes.ok) {
