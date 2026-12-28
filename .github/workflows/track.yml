@@ -5,6 +5,12 @@ on:
     # Daily at 06:00 UTC (07:00 CET / 08:00 CEST)
     - cron: "0 6 * * *"
   workflow_dispatch:
+    inputs:
+      backfill_history:
+        description: "Force all-time PriceRunner history backfill for all tracked sets"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -35,6 +41,7 @@ jobs:
 
       - name: Sync catalog, prices, stock, and send alerts
         env:
+          FORCE_HISTORY_BACKFILL: ${{ inputs.backfill_history == true && 'true' || 'false' }}
           BRICKSET_API_KEY: ${{ secrets.BRICKSET_API_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}

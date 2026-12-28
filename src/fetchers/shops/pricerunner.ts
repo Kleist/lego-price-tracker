@@ -196,6 +196,8 @@ export class PriceRunnerSession {
   private readonly context: BrowserContext;
   private readonly page: Page;
   private challenged = false;
+  private bestHistorySpec: { bucket: string; interval: string | null } | null =
+    null;
 
   private constructor(context: BrowserContext, page: Page) {
     this.context = context;
@@ -261,6 +263,93 @@ export class PriceRunnerSession {
         return { status: 0, data: null };
       }
     }, apiPath);
+  }
+
+  private buildHistoryPath(
+    productId: string,
+    bucket: string,
+    interval: string | null,
+  ): string {
+    const base = `/dk/api/product-information-edge-rest/public/pricehistory/product/${encodeURIComponent(productId)}/DK/${bucket}`;
+    const params = new URLSearchParams({ filter: "NATIONAL" });
+    if (interval !== null) {
+      params.set("selectedInterval", interval);
+    }
+    return `${base}?${params.toString()}`;
+  }
+
+  private async fetchAllTimeHistory(
+    productId: string,
+  ): Promise<HistoricPricePoint[]> {
+    // If we already discovered the widest working interval in this session, reuse it
+    if (this.bestHistorySpec) {
+      const path = this.buildHistoryPath(
+        productId,
+        this.bestHistorySpec.bucket,
+        this.bestHistorySpec.interval,
+      );
+      const res = await this.fetchJsonInPage(path);
+      if (res.status === 202 || res.status === 403 || res.status === 429) {
+        this.challenged = true;
+        return [];
+      }
+      const parsed = parsePriceRunnerHistoryPayload(res.data);
+      if (parsed.length > 0) return parsed;
+    }
+
+    // Probe candidate all-time / multi-year intervals once and pick the earliest date span
+    const candidates: { bucket: string; interval: string | null }[] = [
+      { bucket: "DAY", interval: "INFINITE" },
+      { bucket: "DAY", interval: "ALL_TIME" },
+      { bucket: "DAY", interval: "MAX" },
+      { bucket: "DAY", interval: "ALL" },
+      { bucket: "DAY", interval: null },
+      { bucket: "DAY", interval: "FIVE_YEARS" },
+      { bucket: "DAY", interval: "TWO_YEARS" },
+      { bucket: "WEEK", interval: "INFINITE" },
+      { bucket: "WEEK", interval: "ALL" },
+      { bucket: "WEEK", interval: null },
+      { bucket: "DAY", interval: "ONE_YEAR" },
+      { bucket: "DAY", interval: "THREE_MONTHS" },
+    ];
+
+    let bestPoints: HistoricPricePoint[] = [];
+    let bestSpec: { bucket: string; interval: string | null } | null = null;
+
+    for (const spec of candidates) {
+      const path = this.buildHistoryPath(productId, spec.bucket, spec.interval);
+      const res = await this.fetchJsonInPage(path);
+      if (res.status === 202 || res.status === 403 || res.status === 429) {
+        this.challenged = true;
+        break;
+      }
+      const parsed = parsePriceRunnerHistoryPayload(res.data);
+      if (parsed.length === 0) continue;
+
+      const earliest = parsed[0]?.date ?? "9999-99-99";
+      const bestEarliest = bestPoints[0]?.date ?? "9999-99-99";
+      if (
+        bestPoints.length === 0 ||
+        earliest < bestEarliest ||
+        (earliest === bestEarliest && parsed.length > bestPoints.length)
+      ) {
+        bestPoints = parsed;
+        bestSpec = spec;
+      }
+
+      // Stop probing once we found an interval returning > 400 days (more than 1 year)
+      if (parsed.length > 400) {
+        break;
+      }
+    }
+
+    if (bestSpec) {
+      this.bestHistorySpec = bestSpec;
+      console.log(
+        `[pricerunner] Using history spec ${bestSpec.bucket}/${bestSpec.interval ?? "(none)"} (sample: ${bestPoints.length} points from ${bestPoints[0]?.date ?? "?"}).`,
+      );
+    }
+    return bestPoints;
   }
 
   async lookupSet(
@@ -332,23 +421,7 @@ export class PriceRunnerSession {
     // 3. Optionally backfill historic daily lowest prices
     let priceHistory: HistoricPricePoint[] = [];
     if (options.includeHistory) {
-      for (const interval of ["ALL", "ONE_YEAR", "THREE_MONTHS"] as const) {
-        const histPath = `/dk/api/product-information-edge-rest/public/pricehistory/product/${encodeURIComponent(productId)}/DK/DAY?selectedInterval=${interval}&filter=NATIONAL`;
-        const histRes = await this.fetchJsonInPage(histPath);
-        if (
-          histRes.status === 202 ||
-          histRes.status === 403 ||
-          histRes.status === 429
-        ) {
-          this.challenged = true;
-          break;
-        }
-        const parsed = parsePriceRunnerHistoryPayload(histRes.data);
-        if (parsed.length > 0) {
-          priceHistory = parsed;
-          break;
-        }
-      }
+      priceHistory = await this.fetchAllTimeHistory(productId);
     }
 
     return {

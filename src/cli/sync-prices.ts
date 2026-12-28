@@ -107,13 +107,14 @@ export async function runSyncPrices(): Promise<void> {
       `[prices] Polling Danish prices & stock for ${targets.length} sets...`,
     );
 
+    const forceBackfill = process.env.FORCE_HISTORY_BACKFILL === "true";
     let matchedPriceRunner = 0;
     for (let i = 0; i < targets.length; i++) {
       const set = targets[i];
       if (!set) continue;
       const existingHistory = loadHistory(set.setNum);
       const market = await fetchDanishMarketForSet(set.setNum, prSession, {
-        includeHistory: existingHistory.length <= 2,
+        includeHistory: forceBackfill || existingHistory.length <= 2,
         knownProductUrl: set.pricerunnerUrl,
       });
 
