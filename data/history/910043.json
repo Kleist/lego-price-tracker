@@ -1,5 +1,1085 @@
 [
   {
+    "date": "2025-03-15",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-16",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-17",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-18",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-19",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-20",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-21",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-22",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-23",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-24",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-25",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-26",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-27",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-28",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-29",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-30",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-03-31",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-01",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-02",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-03",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-04",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-05",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-06",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-07",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-08",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-09",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-10",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-11",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-12",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-13",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-14",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-15",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-16",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-17",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-18",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-19",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-20",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-21",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-22",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-23",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-24",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-25",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-26",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-27",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-28",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-29",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-04-30",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-01",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-02",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-03",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-04",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-05",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-06",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-07",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-08",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-09",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-10",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-11",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-12",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-13",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-14",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-15",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-16",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-17",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-18",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-19",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-20",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-21",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-22",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-23",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-24",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-25",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-26",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-27",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-05-28",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-10-29",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-10-30",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-10-31",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-01",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-02",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-03",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-04",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-05",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-06",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-07",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-08",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-09",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-10",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-11",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-12",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-13",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-14",
+    "minPriceDkk": 2995,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-15",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-16",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-17",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-18",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-19",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-20",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-21",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-22",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-23",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-24",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-25",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-26",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2025-11-27",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-11-28",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-11-29",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-11-30",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-01",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-02",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-03",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-04",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-05",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-06",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-07",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-08",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-09",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-10",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-11",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-12",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-13",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-14",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-15",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-16",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-17",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-18",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-19",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-20",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-21",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-22",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-23",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-24",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-25",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-26",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
+    "date": "2025-12-27",
+    "minPriceDkk": 3295,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique"
+  },
+  {
     "date": "2025-12-28",
     "minPriceDkk": 3295,
     "legoPriceDkk": null,

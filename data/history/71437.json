@@ -1,5 +1,2925 @@
 [
   {
+    "date": "2024-12-28",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2024-12-29",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2024-12-30",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2024-12-31",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-01",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-02",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-03",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-04",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-05",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-06",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-07",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-08",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-09",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-10",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-11",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-12",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-13",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-14",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-01-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-01-31",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-02",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-03",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-04",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-05",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-06",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-07",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-08",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-09",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-10",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-11",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-12",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-13",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-14",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-15",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-16",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-17",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-18",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-19",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-20",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-21",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-22",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-02-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-02-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-06",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-03-31",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-06",
+    "minPriceDkk": 425,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE"
+  },
+  {
+    "date": "2025-04-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-04-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-06",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-05-31",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-06",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-06-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-06",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-27",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-28",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-29",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-30",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-07-31",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-01",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-02",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-03",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-04",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-05",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-06",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-07",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-26",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-08-27",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-08-28",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-08-29",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-08-30",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-08-31",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-01",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-02",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-03",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-04",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-05",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-06",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-07",
+    "minPriceDkk": 341,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-09-08",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-09",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-10",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-11",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-12",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-13",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-14",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-15",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-16",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-17",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-18",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-19",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-20",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-21",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-22",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-23",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-24",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-25",
+    "minPriceDkk": 435,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-26",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-27",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-28",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-29",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-09-30",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-01",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-02",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-03",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-04",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-05",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-06",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-07",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-08",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-09",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-10",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-11",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-12",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-13",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-14",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-15",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-16",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-17",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-18",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-19",
+    "minPriceDkk": 399,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Klodskassen.dk"
+  },
+  {
+    "date": "2025-10-20",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-21",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-22",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-23",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-24",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-25",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-26",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-27",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-10-28",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-10-29",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-10-30",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-10-31",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-11-01",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-11-02",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Jollyroom"
+  },
+  {
+    "date": "2025-11-03",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-04",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-05",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-06",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-07",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-08",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-09",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-10",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk"
+  },
+  {
+    "date": "2025-11-11",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE"
+  },
+  {
+    "date": "2025-11-12",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE"
+  },
+  {
+    "date": "2025-11-13",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-14",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-15",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-16",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-17",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-18",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-19",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-20",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-21",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-22",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-23",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-24",
+    "minPriceDkk": 449,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-11-25",
+    "minPriceDkk": 439,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "BR-Legetøj"
+  },
+  {
+    "date": "2025-11-26",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka"
+  },
+  {
+    "date": "2025-11-27",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Føtex"
+  },
+  {
+    "date": "2025-11-28",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka"
+  },
+  {
+    "date": "2025-11-29",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka"
+  },
+  {
+    "date": "2025-11-30",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka"
+  },
+  {
+    "date": "2025-12-01",
+    "minPriceDkk": 412,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka"
+  },
+  {
+    "date": "2025-12-02",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-03",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-04",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-05",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-06",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-07",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-08",
+    "minPriceDkk": 454,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-09",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-10",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "avXperten"
+  },
+  {
+    "date": "2025-12-11",
+    "minPriceDkk": 508,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Farmers-shop"
+  },
+  {
+    "date": "2025-12-12",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-13",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-14",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-15",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-16",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-17",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-18",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-19",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-20",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-21",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-22",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-23",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-24",
+    "minPriceDkk": 495,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace"
+  },
+  {
+    "date": "2025-12-25",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Elgiganten"
+  },
+  {
+    "date": "2025-12-26",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Elgiganten"
+  },
+  {
+    "date": "2025-12-27",
+    "minPriceDkk": 429,
+    "legoPriceDkk": null,
+    "shopsInStock": null,
+    "retiringSoon": false,
+    "cheapestShop": "Elgiganten"
+  },
+  {
     "date": "2025-12-28",
     "minPriceDkk": 429,
     "legoPriceDkk": null,
