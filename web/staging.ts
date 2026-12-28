@@ -76,12 +76,12 @@ export function getUnratedQueue(
   );
 }
 
-export type RatingFilter = "all" | "unrated" | "yes" | "maybe" | "no";
+export type RatingOption = "unrated" | "yes" | "maybe" | "no";
 
 export function filterSets(params: {
   sets: LegoSet[];
   getInterest: (setNum: string) => Interest | null;
-  ratingFilter: RatingFilter;
+  selectedRatings: ReadonlySet<RatingOption>;
   retiringOnly: boolean;
   minPieces: number;
   searchQuery: string;
@@ -89,7 +89,7 @@ export function filterSets(params: {
   const {
     sets,
     getInterest,
-    ratingFilter,
+    selectedRatings,
     retiringOnly,
     minPieces,
     searchQuery,
@@ -100,11 +100,10 @@ export function filterSets(params: {
     if (set.pieces < minPieces) return false;
     if (retiringOnly && !set.retiringSoon) return false;
 
-    const interest = getInterest(set.setNum);
-    if (ratingFilter === "unrated" && interest !== null) return false;
-    if (ratingFilter === "yes" && interest !== "yes") return false;
-    if (ratingFilter === "maybe" && interest !== "maybe") return false;
-    if (ratingFilter === "no" && interest !== "no") return false;
+    if (selectedRatings.size > 0) {
+      const rating: RatingOption = getInterest(set.setNum) ?? "unrated";
+      if (!selectedRatings.has(rating)) return false;
+    }
 
     if (q) {
       const hay = `${set.setNum} ${set.name} ${set.theme}`.toLowerCase();

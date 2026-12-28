@@ -24,7 +24,7 @@ import {
   formatCompactRatings,
   getUnratedQueue,
   mergePreferences,
-  type RatingFilter,
+  type RatingOption,
   type StagedRating,
 } from "./staging.ts";
 
@@ -52,7 +52,7 @@ let stagedRatings: Record<string, StagedRating> = {};
 let undoStack: { setNum: string; prev: StagedRating | undefined }[] = [];
 const skippedSetNums = new Set<string>();
 
-let activeFilter: RatingFilter = "all";
+const selectedRatings = new Set<RatingOption>();
 let retiringOnly = false;
 let searchQuery = "";
 let minPieces = 0;
@@ -167,7 +167,7 @@ function filteredSets(): LegoSet[] {
   return filterSets({
     sets: allSets,
     getInterest,
-    ratingFilter: activeFilter,
+    selectedRatings,
     retiringOnly,
     minPieces,
     searchQuery,
@@ -746,18 +746,42 @@ async function init(): Promise<void> {
     pruneAlreadyMergedStaged();
   }
 
-  // Filter tabs
+  // Filter tabs (multi-select OR for individual ratings; "all" clears selection)
+  const syncRatingTabs = (): void => {
+    document.querySelectorAll<HTMLButtonElement>(".tab").forEach((b) => {
+      const f = b.dataset.filter;
+      const isActive =
+        f === "all"
+          ? selectedRatings.size === 0
+          : selectedRatings.has(f as RatingOption);
+      b.classList.toggle("active", isActive);
+      b.setAttribute("aria-pressed", String(isActive));
+    });
+  };
+
   document.querySelectorAll<HTMLButtonElement>(".tab").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document
-        .querySelectorAll(".tab")
-        .forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      activeFilter = (btn.dataset.filter as RatingFilter) ?? "all";
+      const f = btn.dataset.filter;
+      if (f === "all") {
+        selectedRatings.clear();
+      } else if (
+        f === "unrated" ||
+        f === "yes" ||
+        f === "maybe" ||
+        f === "no"
+      ) {
+        if (selectedRatings.has(f)) {
+          selectedRatings.delete(f);
+        } else {
+          selectedRatings.add(f);
+        }
+      }
+      syncRatingTabs();
       visibleCount = PAGE_SIZE;
       renderGrid();
     });
   });
+  syncRatingTabs();
 
   const retiringBtn = document.getElementById(
     "retiring-only-btn",

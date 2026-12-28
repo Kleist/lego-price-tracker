@@ -305,7 +305,7 @@ describe("Quick Rate staging helpers", () => {
       filterSets({
         sets,
         getInterest,
-        ratingFilter: "yes",
+        selectedRatings: new Set(["yes"]),
         retiringOnly: true,
         minPieces: 0,
         searchQuery: "",
@@ -316,7 +316,29 @@ describe("Quick Rate staging helpers", () => {
       filterSets({
         sets,
         getInterest,
-        ratingFilter: "all",
+        selectedRatings: new Set(["yes", "maybe"]),
+        retiringOnly: false,
+        minPieces: 0,
+        searchQuery: "",
+      }).map((s) => s.setNum),
+    ).toEqual(["10316", "10307", "76417"]);
+
+    expect(
+      filterSets({
+        sets,
+        getInterest,
+        selectedRatings: new Set(["yes", "maybe"]),
+        retiringOnly: true,
+        minPieces: 0,
+        searchQuery: "",
+      }).map((s) => s.setNum),
+    ).toEqual(["10316", "76417"]);
+
+    expect(
+      filterSets({
+        sets,
+        getInterest,
+        selectedRatings: new Set(),
         retiringOnly: true,
         minPieces: 0,
         searchQuery: "",
