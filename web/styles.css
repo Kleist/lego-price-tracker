@@ -469,11 +469,16 @@ body {
 /* Quick Rate Dialog */
 .rate-dialog {
   width: min(760px, 95vw);
-  max-height: 92vh;
+  max-height: 92dvh;
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 0;
   overflow: hidden;
+}
+
+.rate-dialog[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .rate-dialog::backdrop {
@@ -481,6 +486,7 @@ body {
 }
 
 .rate-header {
+  flex-shrink: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -502,10 +508,12 @@ body {
 }
 
 .rate-body {
+  flex: 1;
+  min-height: 0;
   padding: 20px;
   background: var(--bg);
   overflow-y: auto;
-  max-height: calc(92vh - 132px);
+  -webkit-overflow-scrolling: touch;
 }
 
 .rate-card {
@@ -637,6 +645,7 @@ body {
 }
 
 .rate-footer {
+  flex-shrink: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -650,11 +659,16 @@ body {
 /* Detail Dialog */
 .detail-dialog {
   width: min(920px, 94vw);
-  max-height: 90vh;
+  max-height: 90dvh;
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 0;
   overflow: hidden;
+}
+
+.detail-dialog[open] {
+  display: flex;
+  flex-direction: column;
 }
 
 .detail-dialog::backdrop {
@@ -662,6 +676,7 @@ body {
 }
 
 .dialog-header {
+  flex-shrink: 0;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -692,9 +707,11 @@ body {
 }
 
 .dialog-body {
-  padding: 18px 20px 24px;
+  flex: 1;
+  min-height: 0;
+  padding: 18px 20px 28px;
   overflow-y: auto;
-  max-height: calc(90vh - 96px);
+  -webkit-overflow-scrolling: touch;
   background: var(--bg);
 }
 
