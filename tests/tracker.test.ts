@@ -18,6 +18,8 @@ import { mergeShopOffers } from "../src/fetchers/shops/index.ts";
 import {
   extractPriceRunnerProductId,
   parsePriceRunnerHistoryPayload,
+  parsePriceRunnerOffersPayload,
+  selectMatchingPriceRunnerProduct,
 } from "../src/fetchers/shops/pricerunner.ts";
 import { formatAlertEmail } from "../src/notify/email.ts";
 import { mergeHistoricPrices, upsertHistoryEntry } from "../src/storage.ts";
@@ -359,6 +361,67 @@ describe("PriceRunner historic price backfill", () => {
         "https://www.pricerunner.dk/sp/lego-21061.html",
       ),
     ).toBeNull();
+  });
+
+  it("matches the actual LEGO set and ignores light kits / display cases", () => {
+    const matched = selectMatchingPriceRunnerProduct(
+      {
+        products: [
+          {
+            id: "111",
+            name: "Lightailing LED Light Kit for LEGO 10307 Eiffel Tower",
+            url: "/pl/72-111/Legetoej/Lightailing-10307-Sammenlign-Priser",
+            brand: { name: "Lightailing" },
+          },
+          {
+            id: "222",
+            name: "LEGO Icons 10307 Eiffeltårnet",
+            url: "/pl/72-222/Legetoej/LEGO-Icons-10307-Sammenlign-Priser",
+            brand: { name: "LEGO" },
+          },
+        ],
+      },
+      "10307",
+    );
+    expect(matched).toEqual({
+      id: "222",
+      url: "https://www.pricerunner.dk/pl/72-222/Legetoej/LEGO-Icons-10307-Sammenlign-Priser",
+      name: "LEGO Icons 10307 Eiffeltårnet",
+    });
+  });
+
+  it("parses PriceRunner offers/v0 JSON into Danish shop offers and in-stock count", () => {
+    const parsed = parsePriceRunnerOffersPayload(
+      {
+        merchants: {
+          m1: { name: "Proshop.dk" },
+          m2: { name: "Bilka" },
+          m3: { name: "Coolshop.dk" },
+        },
+        offers: [
+          {
+            merchantId: "m1",
+            price: { amount: "4199.00", currency: "DKK" },
+            stockStatus: "IN_STOCK",
+          },
+          {
+            merchantId: "m2",
+            price: { amount: "4299", currency: "DKK" },
+            stockStatus: "COLLECT_IN_STORE",
+          },
+          {
+            merchantId: "m3",
+            price: { amount: "4499", currency: "DKK" },
+            stockStatus: "OUT_OF_STOCK",
+          },
+        ],
+      },
+      "https://www.pricerunner.dk/pl/72-222/Legetoej/LEGO-Icons-10307-Sammenlign-Priser",
+    );
+    expect(parsed.shopsInStock).toBe(2);
+    expect(parsed.offers).toHaveLength(3);
+    expect(parsed.offers[0]?.shop).toBe("Proshop.dk");
+    expect(parsed.offers[0]?.priceDkk).toBe(4199);
   });
 
   it("parses and deduplicates PriceRunner history JSON payloads", () => {

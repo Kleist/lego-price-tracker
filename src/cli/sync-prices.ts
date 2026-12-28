@@ -1,6 +1,7 @@
 import type { Browser } from "playwright";
 import { fetchLegoDkLastChance } from "../fetchers/lego-dk.ts";
 import { fetchDanishMarketForSet } from "../fetchers/shops/index.ts";
+import { PriceRunnerSession } from "../fetchers/shops/pricerunner.ts";
 import {
   loadCatalog,
   loadConfig,
@@ -73,6 +74,7 @@ export async function runSyncPrices(): Promise<void> {
   const todayDate = new Date().toISOString().slice(0, 10);
   const nowIso = new Date().toISOString();
   const browser = await launchBrowserIfEnabled(config);
+  let prSession: PriceRunnerSession | null = null;
 
   try {
     // 1. Check official LEGO.com DK "Last Chance to Buy"
@@ -94,23 +96,30 @@ export async function runSyncPrices(): Promise<void> {
       );
     }
 
-    // 2. Poll Danish shop prices & stock counts for tracked sets
+    // 2. Open one shared PriceRunner DK session for all tracked sets
+    if (browser) {
+      prSession = await PriceRunnerSession.create(browser);
+    }
+
+    // 3. Poll Danish shop prices & stock counts for tracked sets
     const targets = selectSetsToTrackPrices(catalog.sets, preferences, config);
     console.log(
       `[prices] Polling Danish prices & stock for ${targets.length} sets...`,
     );
 
+    let matchedPriceRunner = 0;
     for (let i = 0; i < targets.length; i++) {
       const set = targets[i];
       if (!set) continue;
       const existingHistory = loadHistory(set.setNum);
-      const market = await fetchDanishMarketForSet(set.setNum, browser, {
+      const market = await fetchDanishMarketForSet(set.setNum, prSession, {
         includeHistory: existingHistory.length <= 2,
         knownProductUrl: set.pricerunnerUrl,
       });
 
       if (market.pricerunnerUrl) {
         set.pricerunnerUrl = market.pricerunnerUrl;
+        matchedPriceRunner++;
       }
       if (market.minPriceDkk !== null) {
         set.latestMinPriceDkk = market.minPriceDkk;
@@ -153,8 +162,11 @@ export async function runSyncPrices(): Promise<void> {
 
     catalog.updatedAt = nowIso;
     saveCatalog(catalog);
-    console.log("[prices] Updated data/sets.json and data/history/*.json.");
+    console.log(
+      `[prices] Done. Matched ${matchedPriceRunner}/${targets.length} sets on PriceRunner DK.`,
+    );
   } finally {
+    await prSession?.close();
     await browser?.close();
   }
 }
