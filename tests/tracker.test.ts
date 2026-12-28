@@ -388,6 +388,27 @@ describe("PriceRunner historic price backfill", () => {
       url: "https://www.pricerunner.dk/pl/72-222/Legetoej/LEGO-Icons-10307-Sammenlign-Priser",
       name: "LEGO Icons 10307 Eiffeltårnet",
     });
+
+    // Fallback when PriceRunner omits the set number (e.g. Sagrada Família 21065)
+    const matchedByName = selectMatchingPriceRunnerProduct(
+      {
+        products: [
+          {
+            id: "3539718556",
+            name: "LEGO Sagrada Familia",
+            url: "/pl/72-3539718556/Legetoej/LEGO-Sagrada-Familia-Sammenlign-Priser",
+            brand: { name: "LEGO" },
+          },
+        ],
+      },
+      "21065",
+      "Sagrada Família",
+    );
+    expect(matchedByName).toEqual({
+      id: "3539718556",
+      url: "https://www.pricerunner.dk/pl/72-3539718556/Legetoej/LEGO-Sagrada-Familia-Sammenlign-Priser",
+      name: "LEGO Sagrada Familia",
+    });
   });
 
   it("parses PriceRunner offers/v0 JSON into Danish shop offers and in-stock count", () => {

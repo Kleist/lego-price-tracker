@@ -116,6 +116,7 @@ export async function runSyncPrices(): Promise<void> {
       const market = await fetchDanishMarketForSet(set.setNum, prSession, {
         includeHistory: forceBackfill || existingHistory.length <= 2,
         knownProductUrl: set.pricerunnerUrl,
+        setName: set.name,
       });
 
       if (market.pricerunnerUrl) {

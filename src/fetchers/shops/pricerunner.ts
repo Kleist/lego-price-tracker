@@ -17,6 +17,7 @@ export interface PriceRunnerResult {
 export interface PriceRunnerFetchOptions {
   includeHistory?: boolean;
   knownProductUrl?: string | null;
+  setName?: string;
 }
 
 export interface MatchedPriceRunnerProduct {
@@ -28,6 +29,31 @@ export interface MatchedPriceRunnerProduct {
 const ACCESSORY_PATTERN =
   /light\s*kit|lyssæt|led\s*light|led\s*kit|display\s*case|display\s*box|vitrine|akryl|acrylic|montre|wall\s*mount|vægbeslag|belysning|lightailing|briksmax|yeabricks|vonado/i;
 
+const STOP_WORDS = new Set([
+  "lego",
+  "the",
+  "and",
+  "of",
+  "for",
+  "with",
+  "set",
+  "edition",
+  "collectors",
+  "collector",
+  "ucs",
+]);
+
+function normalizeTokens(text: string): string[] {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .split(/\s+/)
+    .filter((t) => t.length >= 2 && !STOP_WORDS.has(t));
+}
+
 export function extractPriceRunnerProductId(url: string): string | null {
   const match = /\/p[lir]\/\d+-(\d+)(?:\/|$)/.exec(url);
   return match?.[1] ?? null;
@@ -36,13 +62,20 @@ export function extractPriceRunnerProductId(url: string): string | null {
 export function selectMatchingPriceRunnerProduct(
   payload: unknown,
   setNum: string,
+  setName?: string,
 ): MatchedPriceRunnerProduct | null {
   if (!payload || typeof payload !== "object") return null;
   const products = (payload as { products?: unknown }).products;
   if (!Array.isArray(products)) return null;
 
   const setRe = new RegExp(`(?:^|\\D)${setNum}(?:\\D|$)`);
-  let best: { score: number; product: MatchedPriceRunnerProduct } | null = null;
+  const otherSetNumRe = /\b(\d{4,6})\b/g;
+  const targetTokens = setName ? normalizeTokens(setName) : [];
+
+  let bestByNum: { score: number; product: MatchedPriceRunnerProduct } | null =
+    null;
+  let bestByName: { score: number; product: MatchedPriceRunnerProduct } | null =
+    null;
 
   for (const item of products) {
     if (!item || typeof item !== "object") continue;
@@ -54,11 +87,9 @@ export function selectMatchingPriceRunnerProduct(
       extractPriceRunnerProductId(rawUrl) ||
       "";
     if (!id || !rawUrl || !rawUrl.includes("/pl/")) continue;
-
-    const fullText = `${name} ${rawUrl}`;
-    if (!setRe.test(fullText)) continue;
     if (ACCESSORY_PATTERN.test(name)) continue;
 
+    const fullText = `${name} ${rawUrl}`;
     const brand = rec.brand as { name?: unknown } | null | undefined;
     const brandName = typeof brand?.name === "string" ? brand.name : "";
     const isLegoBrand = /^lego$/i.test(brandName.trim());
@@ -67,19 +98,47 @@ export function selectMatchingPriceRunnerProduct(
 
     if (!isLegoBrand && !mentionsLego && !isToysCategory) continue;
 
-    let score = 0;
-    if (isLegoBrand) score += 10;
-    if (mentionsLego) score += 5;
-    if (isToysCategory) score += 4;
-    if (setRe.test(name)) score += 6;
-
     const fullUrl = new URL(rawUrl, "https://www.pricerunner.dk").toString();
-    if (!best || score > best.score) {
-      best = { score, product: { id, url: fullUrl, name } };
+
+    // 1. Exact set-number match (highest confidence)
+    if (setRe.test(fullText)) {
+      let score = 0;
+      if (isLegoBrand) score += 10;
+      if (mentionsLego) score += 5;
+      if (isToysCategory) score += 4;
+      if (setRe.test(name)) score += 6;
+      if (!bestByNum || score > bestByNum.score) {
+        bestByNum = { score, product: { id, url: fullUrl, name } };
+      }
+      continue;
+    }
+
+    // 2. Fallback: normalized set-name match when PriceRunner omits the set number
+    if (targetTokens.length >= 2 && (isLegoBrand || mentionsLego)) {
+      // Reject if the candidate explicitly names a DIFFERENT 4-6 digit LEGO set number
+      const mentionedNums = [...name.matchAll(otherSetNumRe)].map((m) => m[1]);
+      if (mentionedNums.some((n) => n && n !== setNum && !/^20\d{2}$/.test(n))) {
+        continue;
+      }
+
+      const candidateTokens = new Set(normalizeTokens(name));
+      const matchedCount = targetTokens.filter((t) =>
+        candidateTokens.has(t),
+      ).length;
+      const ratio = matchedCount / targetTokens.length;
+      if (matchedCount >= 2 && ratio >= 0.8) {
+        const score =
+          matchedCount * 5 +
+          (isLegoBrand ? 10 : 0) +
+          (isToysCategory ? 4 : 0);
+        if (!bestByName || score > bestByName.score) {
+          bestByName = { score, product: { id, url: fullUrl, name } };
+        }
+      }
     }
   }
 
-  return best?.product ?? null;
+  return bestByNum?.product ?? bestByName?.product ?? null;
 }
 
 export function parsePriceRunnerOffersPayload(
@@ -369,27 +428,38 @@ export class PriceRunnerSession {
 
     // 1. Resolve actual /pl/ product page via PriceRunner's search JSON API
     if (!productId || !productUrl) {
-      const q = encodeURIComponent(`LEGO ${setNum}`);
-      const searchPaths = [
-        `/dk/api/search-edge-rest/public/search/v5/DK?q=${q}&suggestionsActive=true&suggestionClicked=false&suggestionReverted=false`,
-        `/dk/api/search-compare-gateway/public/search/v5/DK?q=${q}&suggestionsActive=true&suggestionClicked=false&suggestionReverted=false`,
-        `/dk/api/instant-search-edge-rest/public/search/suggest/DK?q=${q}`,
-      ];
+      const queries = [`LEGO ${setNum}`];
+      if (options.setName && options.setName.trim().length > 0) {
+        queries.push(`LEGO ${options.setName.trim()}`);
+      }
 
-      for (const path of searchPaths) {
-        const res = await this.fetchJsonInPage(path);
-        if (res.status === 202 || res.status === 403 || res.status === 429) {
-          console.warn(
-            `[pricerunner] Rate-limited/challenged (HTTP ${res.status}) during search for ${setNum} — pausing PriceRunner for rest of run.`,
+      outer: for (const rawQuery of queries) {
+        const q = encodeURIComponent(rawQuery);
+        const searchPaths = [
+          `/dk/api/search-edge-rest/public/search/v5/DK?q=${q}&suggestionsActive=true&suggestionClicked=false&suggestionReverted=false`,
+          `/dk/api/search-compare-gateway/public/search/v5/DK?q=${q}&suggestionsActive=true&suggestionClicked=false&suggestionReverted=false`,
+          `/dk/api/instant-search-edge-rest/public/search/suggest/DK?q=${q}`,
+        ];
+
+        for (const path of searchPaths) {
+          const res = await this.fetchJsonInPage(path);
+          if (res.status === 202 || res.status === 403 || res.status === 429) {
+            console.warn(
+              `[pricerunner] Rate-limited/challenged (HTTP ${res.status}) during search for ${setNum} — pausing PriceRunner for rest of run.`,
+            );
+            this.challenged = true;
+            return null;
+          }
+          const matched = selectMatchingPriceRunnerProduct(
+            res.data,
+            setNum,
+            options.setName,
           );
-          this.challenged = true;
-          return null;
-        }
-        const matched = selectMatchingPriceRunnerProduct(res.data, setNum);
-        if (matched) {
-          productId = matched.id;
-          productUrl = matched.url;
-          break;
+          if (matched) {
+            productId = matched.id;
+            productUrl = matched.url;
+            break outer;
+          }
         }
       }
     }
