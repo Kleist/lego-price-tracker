@@ -2289,12 +2289,18 @@
   },
   {
     "date": "2026-12-28",
-    "minPriceDkk": 2500,
-    "legoPriceDkk": null,
-    "shopsInStock": 2,
+    "minPriceDkk": 2144,
+    "legoPriceDkk": 2500,
+    "shopsInStock": 3,
     "retiringSoon": false,
-    "cheapestShop": "LEGO",
+    "cheapestShop": "Toyspace",
     "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 2144,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      },
       {
         "shop": "Proshop.dk",
         "priceDkk": 2149,

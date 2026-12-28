@@ -3674,7 +3674,7 @@
   {
     "date": "2026-12-28",
     "minPriceDkk": 345,
-    "legoPriceDkk": null,
+    "legoPriceDkk": 350,
     "shopsInStock": 5,
     "retiringSoon": false,
     "cheapestShop": "Klodshelten",

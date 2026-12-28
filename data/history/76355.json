@@ -234,7 +234,7 @@
   {
     "date": "2026-12-28",
     "minPriceDkk": 1700,
-    "legoPriceDkk": null,
+    "legoPriceDkk": 1700,
     "shopsInStock": 1,
     "retiringSoon": false,
     "cheapestShop": "LEGO",

@@ -3346,7 +3346,7 @@
   {
     "date": "2026-12-28",
     "minPriceDkk": 234,
-    "legoPriceDkk": null,
+    "legoPriceDkk": 400,
     "shopsInStock": 17,
     "retiringSoon": false,
     "cheapestShop": "Bilka",

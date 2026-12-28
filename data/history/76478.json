@@ -1890,7 +1890,7 @@
   {
     "date": "2026-12-28",
     "minPriceDkk": 818,
-    "legoPriceDkk": null,
+    "legoPriceDkk": 1000,
     "shopsInStock": 5,
     "retiringSoon": false,
     "cheapestShop": "Proshop.dk",

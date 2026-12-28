@@ -3730,7 +3730,7 @@
   {
     "date": "2026-12-28",
     "minPriceDkk": 799,
-    "legoPriceDkk": null,
+    "legoPriceDkk": 1000,
     "shopsInStock": 3,
     "retiringSoon": false,
     "cheapestShop": "BR-Legetøj",
