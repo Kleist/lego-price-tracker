@@ -5902,5 +5902,69 @@
         "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 1913,
+    "legoPriceDkk": null,
+    "shopsInStock": 7,
+    "retiringSoon": false,
+    "cheapestShop": "GoBlue.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1908,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "GoBlue.dk",
+        "priceDkk": 1913,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 1963,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1963,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 2159,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 2499,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-creator-nasa-rumfaergen-opdagelse-10283/238Q4U/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 2499,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 2799,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200144454/Legetoej/Lego-NASA-Space-Shuttle-Discovery-10283-Sammenlign-Priser"
+      }
+    ]
   }
 ]

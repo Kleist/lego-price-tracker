@@ -3784,5 +3784,63 @@
         "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 6494,
+    "legoPriceDkk": 7800,
+    "shopsInStock": 7,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 6494,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 6499,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 7219,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 7299,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 7331,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 7499,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 7800,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 9099,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535270643/Legetoej/LEGO-Star-Wars-Doedsstjernen-75419-Sammenlign-Priser"
+      }
+    ]
   }
 ]

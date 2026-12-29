@@ -5380,5 +5380,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3201056748/Legetoej/LEGO-Ideas-The-Globe-21332-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 2349,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2349,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3201056748/Legetoej/LEGO-Ideas-The-Globe-21332-Sammenlign-Priser"
+      }
+    ]
   }
 ]

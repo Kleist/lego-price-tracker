@@ -5850,5 +5850,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3207252461/Legetoej/Lego-Ninjago-City-Markets-71799-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 3429,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3429,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207252461/Legetoej/Lego-Ninjago-City-Markets-71799-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 4623,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207252461/Legetoej/Lego-Ninjago-City-Markets-71799-Sammenlign-Priser"
+      }
+    ]
   }
 ]

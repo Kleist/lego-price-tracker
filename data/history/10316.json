@@ -5916,5 +5916,75 @@
         "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 3399,
+    "legoPriceDkk": 3900,
+    "shopsInStock": 10,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 3399,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-ringenes-herre-kloevedal-10316/23FY4Z/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 3399,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 3466,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 3681,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 3719,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 3880,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 3900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 3913,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 4195,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 4599,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205855573/Legetoej/Lego-The-Lord-of-the-Rings-Rivendell-10316-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5850,5 +5850,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3201805308/Legetoej/LEGO-Icons-Loeveridderens-borg-10305-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 4849,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 4849,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3201805308/Legetoej/LEGO-Icons-Loeveridderens-borg-10305-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 5035,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3201805308/Legetoej/LEGO-Icons-Loeveridderens-borg-10305-Sammenlign-Priser"
+      },
+      {
+        "shop": "Street Bill",
+        "priceDkk": 5050,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3201805308/Legetoej/LEGO-Icons-Loeveridderens-borg-10305-Sammenlign-Priser"
+      }
+    ]
   }
 ]

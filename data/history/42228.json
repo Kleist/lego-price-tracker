@@ -2662,5 +2662,165 @@
         "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 998,
+    "legoPriceDkk": 1520,
+    "shopsInStock": 24,
+    "retiringSoon": false,
+    "cheapestShop": "BR-Legetøj",
+    "offers": [
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 998,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 998,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Lirum Larum Leg",
+        "priceDkk": 1200,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1339,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1340,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 1391,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1423,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 1424,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 1439,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 1449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1465,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Jollyroom",
+        "priceDkk": 1499,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 1500,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 1519,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1520,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1547,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-mclaren-mcl39-f1-r-bil-42228/23W56A/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 1547,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 1586,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Føtex",
+        "priceDkk": 1625,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Kids-world.dk",
+        "priceDkk": 1640,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 1699,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1718,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boozt",
+        "priceDkk": 1899,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magasin Onlineshop",
+        "priceDkk": 1900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      },
+      {
+        "shop": "HOME-TEX",
+        "priceDkk": 1900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3662443540/Legetoej/LEGO-Technic-42228-McLaren-MCL39-F1%C2%AE-bil-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5628,5 +5628,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3208394822/Legetoej/Lego-Harry-Potter-Gringotts-Wizarding-Bank-Collectors-Edition-76417-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 8099,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Boligcenter",
+    "offers": [
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 8099,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3208394822/Legetoej/Lego-Harry-Potter-Gringotts-Wizarding-Bank-Collectors-Edition-76417-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -4940,5 +4940,87 @@
         "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 842,
+    "legoPriceDkk": 1200,
+    "shopsInStock": 9,
+    "retiringSoon": false,
+    "cheapestShop": "Tullitoys",
+    "offers": [
+      {
+        "shop": "Tullitoys",
+        "priceDkk": 842,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 852,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 960,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 998,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-2-fast-2-furious-nissan-skyline-gt-r-r34-bil-42210/23RS7V/"
+      },
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 998,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 998,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 1106,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 1150,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 1199,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 1199,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1200,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1295,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408545254/Legetoej/LEGO-Technic-2-Fast-2-Furious-Nissan-Skyline-GT-R-%28R34%29-Car-42210-Sammenlign-Priser"
+      }
+    ]
   }
 ]

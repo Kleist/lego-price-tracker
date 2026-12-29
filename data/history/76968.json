@@ -5222,5 +5222,81 @@
         "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 1939,
+    "legoPriceDkk": 1950,
+    "shopsInStock": 10,
+    "retiringSoon": false,
+    "cheapestShop": "BR-Legetøj",
+    "offers": [
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 1939,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 1939,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Føtex",
+        "priceDkk": 1939,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1950,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toysstore",
+        "priceDkk": 1950,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1966,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 2057,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 2090,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2099,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 2195,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 2329,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3688999262/Legetoej/LEGO-Jurassic-World-76968-Dinosaurfossiler-Tyrannosaurus-rex-Sammenlign-Priser"
+      }
+    ]
   }
 ]

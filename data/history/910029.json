@@ -4582,5 +4582,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3319180692/Legetoej/LEGO-Bricklink-Mountain-Fortress-910029-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3995,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3319180692/Legetoej/LEGO-Bricklink-Mountain-Fortress-910029-Sammenlign-Priser"
+      }
+    ]
   }
 ]

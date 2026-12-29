@@ -252,5 +252,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3567761973/Legetoej/LEGO-La-Batmobile-De-Batman-Le-Defi-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 1700,
+    "legoPriceDkk": 1700,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "LEGO",
+    "offers": [
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 1699,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3567761973/Legetoej/LEGO-La-Batmobile-De-Batman-Le-Defi-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1700,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3567761973/Legetoej/LEGO-La-Batmobile-De-Batman-Le-Defi-Sammenlign-Priser"
+      }
+    ]
   }
 ]

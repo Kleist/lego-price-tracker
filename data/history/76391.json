@@ -5868,5 +5868,51 @@
         "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 3289,
+    "legoPriceDkk": null,
+    "shopsInStock": 5,
+    "retiringSoon": false,
+    "cheapestShop": "GoBlue.dk",
+    "offers": [
+      {
+        "shop": "GoBlue.dk",
+        "priceDkk": 3289,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3339,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 3392,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 3514,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 3539,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 4699,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200362169/Legetoej/Lego-Harry-Potter-Hogwarts%E2%84%A2-ikoner-%E2%80%93-samlerudgave-76391-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5826,5 +5826,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3216438239/Legetoej/Lego-Ideas-The-Orient-Express-Train-21344-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 3995,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Geekd",
+        "priceDkk": 3849,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3216438239/Legetoej/Lego-Ideas-The-Orient-Express-Train-21344-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3995,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3216438239/Legetoej/Lego-Ideas-The-Orient-Express-Train-21344-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 4799,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3216438239/Legetoej/Lego-Ideas-The-Orient-Express-Train-21344-Sammenlign-Priser"
+      }
+    ]
   }
 ]

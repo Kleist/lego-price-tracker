@@ -470,5 +470,13 @@
     "shopsInStock": 0,
     "retiringSoon": false,
     "cheapestShop": null
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": null,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": null
   }
 ]

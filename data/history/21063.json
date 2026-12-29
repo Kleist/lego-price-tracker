@@ -3698,5 +3698,105 @@
         "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "minPriceDkk": 1570,
+    "legoPriceDkk": 2100,
+    "shopsInStock": 12,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1570,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 1570,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 1636,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1655,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1664,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 1669,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 1680,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1695,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 1899,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 2080,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 2095,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 2099,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-architecture-neuschwanstein-slot-21063/23SF6Z/"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 2100,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 2250,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 2299,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3429588355/Legetoej/LEGO-Architecture-Newschwanstein-Slot-21063-Sammenlign-Priser"
+      }
+    ]
   }
 ]
