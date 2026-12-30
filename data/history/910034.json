@@ -650,5 +650,27 @@
         "url": "https://www.pricerunner.dk/pl/1196-3671954446/Tasker/LEGO-Small-Brick-Cross-Body-Taske-Sort-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 420,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 420,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/1196-3671954446/Tasker/LEGO-Small-Brick-Cross-Body-Taske-Sort-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 465,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/1196-3671954446/Tasker/LEGO-Small-Brick-Cross-Body-Taske-Sort-Sammenlign-Priser"
+      }
+    ]
   }
 ]

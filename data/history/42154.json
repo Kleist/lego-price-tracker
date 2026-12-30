@@ -5894,5 +5894,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3205013927/Legetoej/Lego-Technic-2022-Ford-GT-42154-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 787,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 787,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205013927/Legetoej/Lego-Technic-2022-Ford-GT-42154-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 999,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205013927/Legetoej/Lego-Technic-2022-Ford-GT-42154-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 1095,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205013927/Legetoej/Lego-Technic-2022-Ford-GT-42154-Sammenlign-Priser"
+      }
+    ]
   }
 ]

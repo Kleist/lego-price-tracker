@@ -3780,5 +3780,63 @@
         "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 345,
+    "legoPriceDkk": 350,
+    "shopsInStock": 6,
+    "retiringSoon": false,
+    "cheapestShop": "Klodshelten",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 275,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 345,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 349,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-lego-iconic-jule-honningkagehus-40809/23T87K/"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 350,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 508,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 509,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 589,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 749,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433464857/Legetoej/LEGO-Jule-honningkagehus-40809-Sammenlign-Priser"
+      }
+    ]
   }
 ]

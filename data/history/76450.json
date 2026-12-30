@@ -4738,5 +4738,39 @@
         "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-bogniche-hogwarts-tm-ekspressen-76450/23RS76/"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 720,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Klovnen Tulles Legetøj",
+    "offers": [
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 720,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3547199924/Legetoej/LEGO-Harry-Potter-Book-Nook-76450-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 777,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3547199924/Legetoej/LEGO-Harry-Potter-Book-Nook-76450-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 895,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3547199924/Legetoej/LEGO-Harry-Potter-Book-Nook-76450-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 899,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-bogniche-hogwarts-tm-ekspressen-76450/23RS76/"
+      }
+    ]
   }
 ]

@@ -5978,5 +5978,69 @@
         "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 1266,
+    "legoPriceDkk": null,
+    "shopsInStock": 7,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1266,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1285,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 1333,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 1366,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1399,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-lamborghini-countach-5000-quattrovalvole-10337/23MT5E/"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 1495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1777,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3321185685/Legetoej/LEGO-Icons-Lamborghini-Countach-5000-Quattrovalvole-10337-Sammenlign-Priser"
+      }
+    ]
   }
 ]

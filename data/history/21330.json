@@ -5888,5 +5888,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3732783793/Legetoej/LEGO-Ideas-Home-Alone-21330-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 2695,
+    "legoPriceDkk": 2300,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodshelten",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1999,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3732783793/Legetoej/LEGO-Ideas-Home-Alone-21330-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 2300,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3732783793/Legetoej/LEGO-Ideas-Home-Alone-21330-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 2695,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3732783793/Legetoej/LEGO-Ideas-Home-Alone-21330-Sammenlign-Priser"
+      }
+    ]
   }
 ]

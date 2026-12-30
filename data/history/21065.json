@@ -1642,5 +1642,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3539718556/Legetoej/LEGO-Sagrada-Familia-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 5199,
+    "legoPriceDkk": 6100,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 5199,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3539718556/Legetoej/LEGO-Sagrada-Familia-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 6100,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3539718556/Legetoej/LEGO-Sagrada-Familia-Sammenlign-Priser"
+      }
+    ]
   }
 ]

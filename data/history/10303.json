@@ -2870,5 +2870,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3202094649/Legetoej/LEGO-Icons-Loop-Coaster-10303-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 6658,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 6658,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3202094649/Legetoej/LEGO-Icons-Loop-Coaster-10303-Sammenlign-Priser"
+      }
+    ]
   }
 ]

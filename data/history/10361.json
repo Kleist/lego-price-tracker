@@ -3794,5 +3794,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 799,
+    "legoPriceDkk": 1000,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "BR-Legetøj",
+    "offers": [
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 799,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 799,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1000,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1095,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3432863586/Legetoej/LEGO-Juleekspressen-10361-Sammenlign-Priser"
+      }
+    ]
   }
 ]

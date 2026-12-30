@@ -326,5 +326,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3707479096/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-i-miniudgave-40975-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 350,
+    "legoPriceDkk": 350,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "LEGO",
+    "offers": [
+      {
+        "shop": "LEGO",
+        "priceDkk": 350,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3707479096/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-i-miniudgave-40975-Sammenlign-Priser"
+      }
+    ]
   }
 ]

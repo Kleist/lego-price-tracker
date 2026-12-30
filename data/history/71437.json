@@ -5846,5 +5846,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3263835877/Legetoej/LEGO-Super-Mario-the-Bowser-Express-Train-71437-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 888,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 888,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3263835877/Legetoej/LEGO-Super-Mario-the-Bowser-Express-Train-71437-Sammenlign-Priser"
+      }
+    ]
   }
 ]

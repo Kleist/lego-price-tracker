@@ -4706,5 +4706,81 @@
         "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 329,
+    "legoPriceDkk": 530,
+    "shopsInStock": 7,
+    "retiringSoon": false,
+    "cheapestShop": "Bilka",
+    "offers": [
+      {
+        "shop": "Bilka",
+        "priceDkk": 329,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 355,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 375,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 453,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 524,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 525,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 529,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-ford-bronco-r-suv-42213/23RM8T/"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 529,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 529,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 530,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 530,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3582228195/Legetoej/LEGO-Ford-Bronco-SUV-Sammenlign-Priser"
+      }
+    ]
   }
 ]

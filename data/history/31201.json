@@ -4606,5 +4606,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3200041619/Legetoej/LEGO-Harry-Potter-Hogwarts-Crests-31201-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 1421,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 1421,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200041619/Legetoej/LEGO-Harry-Potter-Hogwarts-Crests-31201-Sammenlign-Priser"
+      }
+    ]
   }
 ]

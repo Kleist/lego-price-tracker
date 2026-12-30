@@ -5790,5 +5790,21 @@
     "shopsInStock": 0,
     "retiringSoon": false,
     "cheapestShop": null
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 2529,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 2529,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3321323657/Legetoej/Lego-Super-Mario-World-Mario-Yoshi-71438-Sammenlign-Priser"
+      }
+    ]
   }
 ]

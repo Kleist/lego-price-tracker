@@ -1978,5 +1978,51 @@
         "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 704,
+    "legoPriceDkk": 900,
+    "shopsInStock": 4,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 704,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 759,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 792,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 859,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 899,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-star-wars-tm-opskaleret-minifigur-af-darth-vader-tm-75461/23X74M/"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3535455965/Legetoej/LEGO-Star-Wars-75461-Opskaleret-Minifigur-Sammenlign-Priser"
+      }
+    ]
   }
 ]

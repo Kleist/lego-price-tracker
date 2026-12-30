@@ -5870,5 +5870,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3207492174/Legetoej/Lego-Technic-Liebherr-Crawler-Crane-LR-13000-42146-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 5449,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 5449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207492174/Legetoej/Lego-Technic-Liebherr-Crawler-Crane-LR-13000-42146-Sammenlign-Priser"
+      }
+    ]
   }
 ]

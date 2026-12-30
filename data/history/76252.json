@@ -3386,5 +3386,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3433422711/Legetoej/Light-My-Bricks-LMB-2.0-LED-Lyskit-til-LEGO-Batman-Batcave-Shadow-Box-76252-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 1124,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1124,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433422711/Legetoej/Light-My-Bricks-LMB-2.0-LED-Lyskit-til-LEGO-Batman-Batcave-Shadow-Box-76252-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 1189,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3433422711/Legetoej/Light-My-Bricks-LMB-2.0-LED-Lyskit-til-LEGO-Batman-Batcave-Shadow-Box-76252-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5912,5 +5912,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 2295,
+    "legoPriceDkk": null,
+    "shopsInStock": 4,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique",
+    "offers": [
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 2295,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser"
+      },
+      {
+        "shop": "Street Bill",
+        "priceDkk": 2725,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 2789,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 2799,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3311750923/Legetoej/LEGO-Icons-NASA-Artemis-affyringssystem-10341-Sammenlign-Priser"
+      }
+    ]
   }
 ]

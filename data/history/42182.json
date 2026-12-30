@@ -5894,5 +5894,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3533812469/Legetoej/LEGO-Technic-NASA-Apollo-maanebil-%E2%80%93-LRV-42182-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 1379,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1379,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3533812469/Legetoej/LEGO-Technic-NASA-Apollo-maanebil-%E2%80%93-LRV-42182-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1379,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3533812469/Legetoej/LEGO-Technic-NASA-Apollo-maanebil-%E2%80%93-LRV-42182-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3533812469/Legetoej/LEGO-Technic-NASA-Apollo-maanebil-%E2%80%93-LRV-42182-Sammenlign-Priser"
+      }
+    ]
   }
 ]

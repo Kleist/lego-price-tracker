@@ -2360,5 +2360,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 2144,
+    "legoPriceDkk": 2500,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 2144,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 2149,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 2500,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 3215,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3457716707/Legetoej/LEGO-Den-gamle-bydel-15-aars-jubilaeum-71861-Sammenlign-Priser"
+      }
+    ]
   }
 ]

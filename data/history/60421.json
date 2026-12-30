@@ -3582,5 +3582,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3306091748/Legetoej/LEGO-City-Robot-World-Rutsjebanepark-60421-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "minPriceDkk": 1449,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3306091748/Legetoej/LEGO-City-Robot-World-Rutsjebanepark-60421-Sammenlign-Priser"
+      }
+    ]
   }
 ]
