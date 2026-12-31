@@ -566,5 +566,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3444631976/Legetoej/LEGO-Noppenheimer-Bahnhof-Studgate-Train-Station-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 4495,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 4495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3444631976/Legetoej/LEGO-Noppenheimer-Bahnhof-Studgate-Train-Station-Sammenlign-Priser"
+      }
+    ]
   }
 ]

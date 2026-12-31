@@ -5094,5 +5094,13 @@
         "url": "https://www.pricerunner.dk/pl/72-3202477373/Legetoej/LEGO-Super-Mario-Den-maegtige-Bowser-71411-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 2345,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
   }
 ]

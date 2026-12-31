@@ -5886,5 +5886,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3200491190/Legetoej/Lego-Creator-Expert-Titanic-10294-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 5300,
+    "legoPriceDkk": 5300,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "LEGO",
+    "offers": [
+      {
+        "shop": "LEGO",
+        "priceDkk": 5300,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200491190/Legetoej/Lego-Creator-Expert-Titanic-10294-Sammenlign-Priser"
+      }
+    ]
   }
 ]

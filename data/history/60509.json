@@ -46,5 +46,21 @@
         "url": "https://www.coolshop.dk/produkt/lego-lego-city-havnegodstog-med-kran-og-lastbil-60509/23X6Z4/"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 858,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 858,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-lego-city-havnegodstog-med-kran-og-lastbil-60509/23X6Z4/"
+      }
+    ]
   }
 ]

@@ -4638,5 +4638,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3206863896/Legetoej/LEGO-Harry-Potter-Quidditch-Trunk-76416-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 1158,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 1158,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3206863896/Legetoej/LEGO-Harry-Potter-Quidditch-Trunk-76416-Sammenlign-Priser"
+      }
+    ]
   }
 ]

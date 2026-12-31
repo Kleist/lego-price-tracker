@@ -4158,5 +4158,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3200864012/Legetoej/Lego-Star-Wars-AT-AT-75313-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 10999,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 10999,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-star-wars-at-at-75313/239T5U/"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 11399,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200864012/Legetoej/Lego-Star-Wars-AT-AT-75313-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5344,5 +5344,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3364392897/Legetoej/LEGO-Promotional-40504-Hommage-an-Eine-Minifigur-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 1095,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1095,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3364392897/Legetoej/LEGO-Promotional-40504-Hommage-an-Eine-Minifigur-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 1095,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3364392897/Legetoej/LEGO-Promotional-40504-Hommage-an-Eine-Minifigur-Sammenlign-Priser"
+      }
+    ]
   }
 ]

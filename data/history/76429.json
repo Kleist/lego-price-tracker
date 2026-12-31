@@ -5922,5 +5922,33 @@
         "url": "https://www.coolshop.dk/produkt/lego-harry-potter-talende-fordelingshat-76429/23J87X/"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 788,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 788,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3585004161/Legetoej/LEGO-Harry-Potter-Talende-Fordelingshat-76429-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 895,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3585004161/Legetoej/LEGO-Harry-Potter-Talende-Fordelingshat-76429-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 900,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-talende-fordelingshat-76429/23J87X/"
+      }
+    ]
   }
 ]

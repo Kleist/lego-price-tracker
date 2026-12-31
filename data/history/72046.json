@@ -4258,5 +4258,105 @@
         "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 363,
+    "legoPriceDkk": 530,
+    "shopsInStock": 14,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 355,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 363,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 369,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 371,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 379,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-super-mario-game-boy-tm-72046/23SZ9H/"
+      },
+      {
+        "shop": "Mortens Corner",
+        "priceDkk": 395,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 428,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 428,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 429,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 471,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 525,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Rogerz",
+        "priceDkk": 529,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boozt",
+        "priceDkk": 529,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 530,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 530,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3428431973/Legetoej/LEGO-Super-Mario-72046-Game-Boy-Sammenlign-Priser"
+      }
+    ]
   }
 ]

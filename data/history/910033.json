@@ -5850,5 +5850,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3318965361/Legetoej/LEGO-Bricklink-Old-Train-Engine-Shed-910033-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 2395,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Magnibrique",
+    "offers": [
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 2395,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3318965361/Legetoej/LEGO-Bricklink-Old-Train-Engine-Shed-910033-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3318965361/Legetoej/LEGO-Bricklink-Old-Train-Engine-Shed-910033-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toysstore",
+        "priceDkk": 2610,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3318965361/Legetoej/LEGO-Bricklink-Old-Train-Engine-Shed-910033-Sammenlign-Priser"
+      }
+    ]
   }
 ]

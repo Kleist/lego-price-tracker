@@ -5862,5 +5862,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3235454117/Legetoej/LEGO-Technic-Mars-Exploration-Rover-42180-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 1088,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1088,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3235454117/Legetoej/LEGO-Technic-Mars-Exploration-Rover-42180-Sammenlign-Priser"
+      }
+    ]
   }
 ]

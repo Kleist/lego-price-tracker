@@ -1784,5 +1784,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3524864446/Legetoej/Light-My-Bricks-LMB-2.0-Kit-Lego-Ninjago-City-Workshops-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 944,
+    "legoPriceDkk": null,
+    "shopsInStock": 2,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 944,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3524864446/Legetoej/Light-My-Bricks-LMB-2.0-Kit-Lego-Ninjago-City-Workshops-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 1049,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3524864446/Legetoej/Light-My-Bricks-LMB-2.0-Kit-Lego-Ninjago-City-Workshops-Sammenlign-Priser"
+      }
+    ]
   }
 ]

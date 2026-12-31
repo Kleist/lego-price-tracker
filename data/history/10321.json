@@ -5782,5 +5782,45 @@
         "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 1995,
+    "legoPriceDkk": null,
+    "shopsInStock": 5,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1995,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 2532,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 2559,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 2659,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 2692,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207960033/Legetoej/Lego-Icons-Chevrolet-Corvette-1961-10321-Sammenlign-Priser"
+      }
+    ]
   }
 ]

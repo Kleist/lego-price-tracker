@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:57:27.449Z",
+  "updatedAt": "2026-12-31T14:12:48.424Z",
   "sets": [
     {
       "setNum": "21065",
@@ -23,7 +23,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31203",
@@ -47,7 +47,7 @@
       "pctVsMedian1y": 109,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10307",
@@ -71,7 +71,7 @@
       "pctVsMedian1y": -2.6,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Toysstore",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10294",
@@ -95,7 +95,7 @@
       "pctVsMedian1y": 6,
       "latestShopsInStock": 1,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75419",
@@ -119,7 +119,7 @@
       "pctVsMedian1y": -0.1,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "11377",
@@ -143,7 +143,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 12,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "72153",
@@ -185,13 +185,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 9999,
+      "latestMinPriceDkk": 10999,
       "medianPrice1yDkk": 9999,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 0,
-      "latestShopsInStock": 5,
-      "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "pctVsMedian1y": 10,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "Coolshop.dk",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75331",
@@ -237,9 +237,9 @@
       "medianPrice1yDkk": 3329,
       "pctVsListPrice": -12.8,
       "pctVsMedian1y": 2.1,
-      "latestShopsInStock": 10,
+      "latestShopsInStock": 8,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71799",
@@ -263,7 +263,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75457",
@@ -335,7 +335,7 @@
       "pctVsMedian1y": -4.2,
       "latestShopsInStock": 5,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "11388",
@@ -503,7 +503,7 @@
       "pctVsMedian1y": 11,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71861",
@@ -527,7 +527,7 @@
       "pctVsMedian1y": -14.2,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43222",
@@ -569,13 +569,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 8099,
+      "latestMinPriceDkk": 7121,
       "medianPrice1yDkk": 3350,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 141.8,
+      "pctVsMedian1y": 112.6,
       "latestShopsInStock": 2,
-      "latestCheapestShop": "Boligcenter",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21373",
@@ -623,7 +623,7 @@
       "pctVsMedian1y": 61.6,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21061",
@@ -647,7 +647,7 @@
       "pctVsMedian1y": 6.8,
       "latestShopsInStock": 6,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31201",
@@ -671,7 +671,7 @@
       "pctVsMedian1y": 13.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76271",
@@ -791,7 +791,7 @@
       "pctVsMedian1y": -3.3,
       "latestShopsInStock": 15,
       "latestCheapestShop": "MID Hobby",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910059",
@@ -815,7 +815,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21356",
@@ -839,7 +839,7 @@
       "pctVsMedian1y": 14.1,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910002",
@@ -863,7 +863,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910049",
@@ -887,7 +887,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76210",
@@ -1007,7 +1007,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76252",
@@ -1031,7 +1031,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910068",
@@ -1079,7 +1079,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21330",
@@ -1103,7 +1103,7 @@
       "pctVsMedian1y": 45.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodshelten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75397",
@@ -1173,9 +1173,9 @@
       "medianPrice1yDkk": 2449,
       "pctVsListPrice": -27.1,
       "pctVsMedian1y": 4.1,
-      "latestShopsInStock": 12,
+      "latestShopsInStock": 13,
       "latestCheapestShop": "Bog & idé",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910027",
@@ -1223,7 +1223,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76178",
@@ -1290,12 +1290,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 3849,
-      "medianPrice1yDkk": 2500,
+      "medianPrice1yDkk": 2600,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 54,
+      "pctVsMedian1y": 48,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10303",
@@ -1314,12 +1314,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 6658,
-      "medianPrice1yDkk": 4743,
+      "medianPrice1yDkk": 5673,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 40.4,
+      "pctVsMedian1y": 17.4,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21348",
@@ -1413,9 +1413,9 @@
       "medianPrice1yDkk": 1799,
       "pctVsListPrice": null,
       "pctVsMedian1y": 27.6,
-      "latestShopsInStock": 4,
+      "latestShopsInStock": 2,
       "latestCheapestShop": "Magnibrique",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10356",
@@ -1511,7 +1511,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71814",
@@ -1607,7 +1607,7 @@
       "pctVsMedian1y": 1.4,
       "latestShopsInStock": 11,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31204",
@@ -1679,7 +1679,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910055",
@@ -1703,7 +1703,7 @@
       "pctVsMedian1y": 82.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910008",
@@ -1847,7 +1847,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76457",
@@ -1869,9 +1869,9 @@
       "medianPrice1yDkk": 2829,
       "pctVsListPrice": -4,
       "pctVsMedian1y": 1.8,
-      "latestShopsInStock": 8,
+      "latestShopsInStock": 9,
       "latestCheapestShop": "Geekd",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910044",
@@ -1895,7 +1895,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toysstore",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910058",
@@ -1985,13 +1985,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 1950,
-      "latestMinPriceDkk": 1939,
-      "medianPrice1yDkk": 1871,
-      "pctVsListPrice": -0.6,
-      "pctVsMedian1y": 3.6,
-      "latestShopsInStock": 10,
-      "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "latestMinPriceDkk": 1899,
+      "medianPrice1yDkk": 1877,
+      "pctVsListPrice": -2.6,
+      "pctVsMedian1y": 1.2,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76262",
@@ -2135,7 +2135,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10335",
@@ -2159,7 +2159,7 @@
       "pctVsMedian1y": 50,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Geekd",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76391",
@@ -2183,7 +2183,7 @@
       "pctVsMedian1y": 11.5,
       "latestShopsInStock": 5,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75409",
@@ -2373,9 +2373,9 @@
       "medianPrice1yDkk": 1419,
       "pctVsListPrice": null,
       "pctVsMedian1y": 33.9,
-      "latestShopsInStock": 3,
+      "latestShopsInStock": 6,
       "latestCheapestShop": "Bog & idé",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42146",
@@ -2394,12 +2394,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 5449,
-      "medianPrice1yDkk": 4522,
+      "medianPrice1yDkk": 4586,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 20.5,
+      "pctVsMedian1y": 18.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31207",
@@ -2447,7 +2447,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 3,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43020",
@@ -2517,9 +2517,9 @@
       "medianPrice1yDkk": 1760,
       "pctVsListPrice": null,
       "pctVsMedian1y": 33.2,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910013",
@@ -2591,7 +2591,7 @@
       "pctVsMedian1y": 6.4,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910035",
@@ -2615,7 +2615,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76218",
@@ -2735,7 +2735,7 @@
       "pctVsMedian1y": 13.7,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910057",
@@ -2879,7 +2879,7 @@
       "pctVsMedian1y": -1.9,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910054",
@@ -2927,7 +2927,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21344",
@@ -2949,9 +2949,9 @@
       "medianPrice1yDkk": 3995,
       "pctVsListPrice": null,
       "pctVsMedian1y": 0,
-      "latestShopsInStock": 2,
+      "latestShopsInStock": 3,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10306",
@@ -2999,7 +2999,7 @@
       "pctVsMedian1y": 1.2,
       "latestShopsInStock": 6,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "77078",
@@ -3161,13 +3161,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2862,
+      "latestMinPriceDkk": 3545,
       "medianPrice1yDkk": 1749,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 63.6,
-      "latestShopsInStock": 2,
-      "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "pctVsMedian1y": 102.7,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "CDON DK",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910065",
@@ -3287,7 +3287,7 @@
       "pctVsMedian1y": 11.1,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10283",
@@ -3305,13 +3305,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1913,
+      "latestMinPriceDkk": 1912,
       "medianPrice1yDkk": 1600,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 19.6,
+      "pctVsMedian1y": 19.5,
       "latestShopsInStock": 7,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10317",
@@ -3335,7 +3335,7 @@
       "pctVsMedian1y": 117.6,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "910033",
@@ -3359,7 +3359,7 @@
       "pctVsMedian1y": -7.8,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Magnibrique",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21337",
@@ -3599,7 +3599,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76355",
@@ -3623,7 +3623,7 @@
       "pctVsMedian1y": 0.1,
       "latestShopsInStock": 3,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "72050",
@@ -3863,7 +3863,7 @@
       "pctVsMedian1y": 0.9,
       "latestShopsInStock": 10,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21325",
@@ -3909,9 +3909,9 @@
       "medianPrice1yDkk": 1390,
       "pctVsListPrice": -23.5,
       "pctVsMedian1y": 7.3,
-      "latestShopsInStock": 16,
+      "latestShopsInStock": 17,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42129",
@@ -4149,9 +4149,9 @@
       "medianPrice1yDkk": 1315,
       "pctVsListPrice": -11.3,
       "pctVsMedian1y": 4.6,
-      "latestShopsInStock": 6,
+      "latestShopsInStock": 4,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21338",
@@ -4197,9 +4197,9 @@
       "medianPrice1yDkk": 1062,
       "pctVsListPrice": -43.8,
       "pctVsMedian1y": -15.3,
-      "latestShopsInStock": 34,
+      "latestShopsInStock": 35,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42670",
@@ -4367,7 +4367,7 @@
       "pctVsMedian1y": 13.6,
       "latestShopsInStock": 13,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "77082",
@@ -4511,7 +4511,7 @@
       "pctVsMedian1y": 27.8,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "72306",
@@ -4655,7 +4655,7 @@
       "pctVsMedian1y": 43.4,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31208",
@@ -4799,7 +4799,7 @@
       "pctVsMedian1y": 4.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31216",
@@ -4967,7 +4967,7 @@
       "pctVsMedian1y": 294.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43269",
@@ -5205,9 +5205,9 @@
       "medianPrice1yDkk": 846,
       "pctVsListPrice": -30.1,
       "pctVsMedian1y": -0.8,
-      "latestShopsInStock": 11,
+      "latestShopsInStock": 12,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42228",
@@ -5231,7 +5231,7 @@
       "pctVsMedian1y": -22.9,
       "latestShopsInStock": 24,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71847",
@@ -5298,12 +5298,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1320,
-      "medianPrice1yDkk": 1209,
+      "medianPrice1yDkk": 1210,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 9.2,
+      "pctVsMedian1y": 9.1,
       "latestShopsInStock": 8,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42206",
@@ -5325,9 +5325,9 @@
       "medianPrice1yDkk": 1249,
       "pctVsListPrice": -30.7,
       "pctVsMedian1y": -0.2,
-      "latestShopsInStock": 17,
+      "latestShopsInStock": 18,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10352",
@@ -5394,12 +5394,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 1244,
-      "medianPrice1yDkk": 1141,
+      "medianPrice1yDkk": 1142,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 9,
+      "pctVsMedian1y": 8.9,
       "latestShopsInStock": 14,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76453",
@@ -5447,7 +5447,7 @@
       "pctVsMedian1y": 73,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "80044",
@@ -5517,9 +5517,9 @@
       "medianPrice1yDkk": 925,
       "pctVsListPrice": -25.7,
       "pctVsMedian1y": 4.4,
-      "latestShopsInStock": 15,
+      "latestShopsInStock": 12,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43245",
@@ -5613,9 +5613,9 @@
       "medianPrice1yDkk": 1239,
       "pctVsListPrice": -6.2,
       "pctVsMedian1y": 15,
-      "latestShopsInStock": 18,
+      "latestShopsInStock": 19,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "77015",
@@ -5783,7 +5783,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 8,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75685",
@@ -5855,7 +5855,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42231",
@@ -5879,7 +5879,7 @@
       "pctVsMedian1y": 13.9,
       "latestShopsInStock": 13,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75417",
@@ -5949,9 +5949,9 @@
       "medianPrice1yDkk": 1166,
       "pctVsListPrice": null,
       "pctVsMedian1y": 8.6,
-      "latestShopsInStock": 7,
-      "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "latestShopsInStock": 10,
+      "latestCheapestShop": "Coolshop.dk",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10358",
@@ -6137,13 +6137,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2328,
+      "latestMinPriceDkk": 2424,
       "medianPrice1yDkk": 2511,
       "pctVsListPrice": null,
-      "pctVsMedian1y": -7.3,
+      "pctVsMedian1y": -3.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42154",
@@ -6167,7 +6167,7 @@
       "pctVsMedian1y": 6.6,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21066",
@@ -6335,7 +6335,7 @@
       "pctVsMedian1y": 9,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43018",
@@ -6503,7 +6503,7 @@
       "pctVsMedian1y": 5.5,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Tullitoys",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "40507",
@@ -6599,7 +6599,7 @@
       "pctVsMedian1y": 28.9,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75357",
@@ -6815,7 +6815,7 @@
       "pctVsMedian1y": -0.1,
       "latestShopsInStock": 15,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10351",
@@ -6863,7 +6863,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41737",
@@ -7029,9 +7029,9 @@
       "medianPrice1yDkk": 799,
       "pctVsListPrice": -29.2,
       "pctVsMedian1y": 6.3,
-      "latestShopsInStock": 14,
+      "latestShopsInStock": 15,
       "latestCheapestShop": "MID Hobby",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "60508",
@@ -7050,12 +7050,12 @@
       "exitDate": null,
       "legoPriceDkk": 1600,
       "latestMinPriceDkk": 899,
-      "medianPrice1yDkk": 1168,
+      "medianPrice1yDkk": 1159,
       "pctVsListPrice": -43.8,
-      "pctVsMedian1y": -23,
+      "pctVsMedian1y": -22.4,
       "latestShopsInStock": 23,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43301",
@@ -7223,7 +7223,7 @@
       "pctVsMedian1y": -21.2,
       "latestShopsInStock": 20,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71858",
@@ -7341,9 +7341,9 @@
       "medianPrice1yDkk": 1039,
       "pctVsListPrice": -20.1,
       "pctVsMedian1y": 0,
-      "latestShopsInStock": 11,
+      "latestShopsInStock": 8,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42604",
@@ -7605,9 +7605,9 @@
       "medianPrice1yDkk": 881,
       "pctVsListPrice": null,
       "pctVsMedian1y": 187.1,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43025",
@@ -7727,7 +7727,7 @@
       "pctVsMedian1y": 33.4,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71478",
@@ -7986,12 +7986,12 @@
       "exitDate": null,
       "legoPriceDkk": 1000,
       "latestMinPriceDkk": 818,
-      "medianPrice1yDkk": 767,
+      "medianPrice1yDkk": 793,
       "pctVsListPrice": -18.2,
-      "pctVsMedian1y": 6.6,
+      "pctVsMedian1y": 3.2,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43008",
@@ -8063,7 +8063,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41806",
@@ -8231,7 +8231,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42673",
@@ -8327,7 +8327,7 @@
       "pctVsMedian1y": 12.1,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42152",
@@ -8927,7 +8927,7 @@
       "pctVsMedian1y": 61.4,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31387",
@@ -8951,7 +8951,7 @@
       "pctVsMedian1y": -4.9,
       "latestShopsInStock": 8,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41757",
@@ -8999,7 +8999,7 @@
       "pctVsMedian1y": 92.9,
       "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "72039",
@@ -9143,7 +9143,7 @@
       "pctVsMedian1y": -2.3,
       "latestShopsInStock": 20,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75364",
@@ -9335,7 +9335,7 @@
       "pctVsMedian1y": -0.4,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21346",
@@ -9527,7 +9527,7 @@
       "pctVsMedian1y": 10.2,
       "latestShopsInStock": 4,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "40506",
@@ -9671,7 +9671,7 @@
       "pctVsMedian1y": -5.9,
       "latestShopsInStock": 19,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75430",
@@ -9959,7 +9959,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41731",
@@ -10415,7 +10415,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 3,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76352",
@@ -10559,7 +10559,7 @@
       "pctVsMedian1y": -6,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31153",
@@ -10919,7 +10919,7 @@
       "pctVsMedian1y": -10.1,
       "latestShopsInStock": 11,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76304",
@@ -11663,7 +11663,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71836",
@@ -11724,18 +11724,18 @@
       "rebrickableUrl": "https://rebrickable.com/sets/76470-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76470",
       "pricerunnerUrl": "https://www.pricerunner.dk/pl/72-3444494402/Legetoej/LEGO-Harry-Potter-76470-Fortryllet-Flyvende-Ford-Anglia-Sammenlign-Priser",
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 699,
-      "latestMinPriceDkk": 403,
+      "latestMinPriceDkk": 402,
       "medianPrice1yDkk": 458,
-      "pctVsListPrice": -42.3,
-      "pctVsMedian1y": -12,
+      "pctVsListPrice": -42.5,
+      "pctVsMedian1y": -12.2,
       "latestShopsInStock": 14,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75583",
@@ -12239,7 +12239,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43268",
@@ -12333,9 +12333,9 @@
       "medianPrice1yDkk": 588,
       "pctVsListPrice": null,
       "pctVsMedian1y": 22.4,
-      "latestShopsInStock": 3,
+      "latestShopsInStock": 4,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41744",
@@ -13218,12 +13218,12 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 858,
-      "medianPrice1yDkk": 860,
+      "medianPrice1yDkk": 859,
       "pctVsListPrice": null,
-      "pctVsMedian1y": -0.2,
+      "pctVsMedian1y": -0.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76994",
@@ -13511,7 +13511,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "42223",
@@ -14327,7 +14327,7 @@
       "pctVsMedian1y": 2.1,
       "latestShopsInStock": 9,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "72167",
@@ -15119,7 +15119,7 @@
       "pctVsMedian1y": 24.6,
       "latestShopsInStock": 4,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "77000",
@@ -15647,7 +15647,7 @@
       "pctVsMedian1y": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75407",
@@ -15791,7 +15791,7 @@
       "pctVsMedian1y": -5.2,
       "latestShopsInStock": 20,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "10330",
@@ -17399,7 +17399,7 @@
       "pctVsMedian1y": 18.4,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "41727",
@@ -17519,7 +17519,7 @@
       "pctVsMedian1y": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21357",
@@ -17927,7 +17927,7 @@
       "pctVsMedian1y": -21.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "71434",
@@ -18189,9 +18189,9 @@
       "medianPrice1yDkk": 349,
       "pctVsListPrice": -33,
       "pctVsMedian1y": 1.7,
-      "latestShopsInStock": 19,
-      "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "latestShopsInStock": 20,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76413",
@@ -18215,7 +18215,7 @@
       "pctVsMedian1y": 0.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76918",
@@ -18455,7 +18455,7 @@
       "pctVsMedian1y": -16,
       "latestShopsInStock": 24,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "43258",
@@ -18911,7 +18911,7 @@
       "pctVsMedian1y": 33.8,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "60439",
@@ -20681,13 +20681,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 350,
-      "latestMinPriceDkk": 345,
+      "latestMinPriceDkk": 319,
       "medianPrice1yDkk": 350,
-      "pctVsListPrice": -1.4,
-      "pctVsMedian1y": -1.4,
-      "latestShopsInStock": 6,
-      "latestCheapestShop": "Klodshelten",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "pctVsListPrice": -8.9,
+      "pctVsMedian1y": -8.9,
+      "latestShopsInStock": 8,
+      "latestCheapestShop": "Conrad",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "21588",
@@ -20706,12 +20706,12 @@
       "exitDate": null,
       "legoPriceDkk": 400,
       "latestMinPriceDkk": 234,
-      "medianPrice1yDkk": 264,
+      "medianPrice1yDkk": 261,
       "pctVsListPrice": -41.5,
-      "pctVsMedian1y": -11.4,
-      "latestShopsInStock": 17,
+      "pctVsMedian1y": -10.3,
+      "latestShopsInStock": 18,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "75402",
@@ -21599,7 +21599,7 @@
       "pctVsMedian1y": 9.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "76284",
@@ -22919,7 +22919,7 @@
       "pctVsMedian1y": 3.7,
       "latestShopsInStock": 14,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "31158",
@@ -23220,7 +23220,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/42685-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42685",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -24233,13 +24233,13 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 269,
-      "latestMinPriceDkk": 172,
+      "latestMinPriceDkk": 176,
       "medianPrice1yDkk": 169,
-      "pctVsListPrice": -36.1,
-      "pctVsMedian1y": 1.8,
+      "pctVsListPrice": -34.6,
+      "pctVsMedian1y": 4.1,
       "latestShopsInStock": 14,
-      "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2026-12-30T13:57:27.449Z"
+      "latestCheapestShop": "Toyspace",
+      "lastCheckedAt": "2026-12-31T14:12:48.424Z"
     },
     {
       "setNum": "40755",
@@ -25164,7 +25164,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/31169-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31169",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -30180,7 +30180,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/77242-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/77242",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -41988,7 +41988,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/60400-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60400",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -43764,11 +43764,11 @@
       "rebrickableUrl": "https://rebrickable.com/sets/77053-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/77053",
       "pricerunnerUrl": null,
-      "retiringSoon": false,
+      "retiringSoon": true,
       "retired": false,
       "availability": null,
       "exitDate": null,
-      "legoPriceDkk": null,
+      "legoPriceDkk": 89,
       "latestMinPriceDkk": null,
       "medianPrice1yDkk": null,
       "pctVsListPrice": null,

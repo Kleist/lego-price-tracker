@@ -5584,5 +5584,51 @@
         "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 2869,
+    "legoPriceDkk": null,
+    "shopsInStock": 5,
+    "retiringSoon": false,
+    "cheapestShop": "GoBlue.dk",
+    "offers": [
+      {
+        "shop": "GoBlue.dk",
+        "priceDkk": 2869,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2929,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 2987,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 3029,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 3119,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 4299,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381946197/Legetoej/LEGO-Ninjago-City-Gardens-71741-Sammenlign-Priser"
+      }
+    ]
   }
 ]

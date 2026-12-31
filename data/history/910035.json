@@ -2526,5 +2526,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3362289871/Legetoej/LEGO-Toemmerjernbane-%28910035%29-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 1995,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1995,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3362289871/Legetoej/LEGO-Toemmerjernbane-%28910035%29-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5934,5 +5934,33 @@
         "url": "https://www.pricerunner.dk/pl/72-3368903060/Legetoej/LEGO-Icons-the-Endurance-10335-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 3149,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Geekd",
+    "offers": [
+      {
+        "shop": "Geekd",
+        "priceDkk": 3149,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3368903060/Legetoej/LEGO-Icons-the-Endurance-10335-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3249,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3368903060/Legetoej/LEGO-Icons-the-Endurance-10335-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 3899,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3368903060/Legetoej/LEGO-Icons-the-Endurance-10335-Sammenlign-Priser"
+      }
+    ]
   }
 ]

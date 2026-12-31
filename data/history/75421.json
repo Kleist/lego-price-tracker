@@ -2040,5 +2040,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3449457532/Legetoej/LEGO-Star-Wars-SMART-Play-Darth-Vader-s-TIE-Fighter-75421-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 749,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 473,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3449457532/Legetoej/LEGO-Star-Wars-SMART-Play-Darth-Vader-s-TIE-Fighter-75421-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 749,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3449457532/Legetoej/LEGO-Star-Wars-SMART-Play-Darth-Vader-s-TIE-Fighter-75421-Sammenlign-Priser"
+      }
+    ]
   }
 ]

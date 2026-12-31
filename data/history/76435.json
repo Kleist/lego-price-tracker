@@ -5206,5 +5206,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3324174888/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-Storsalen-76435-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "minPriceDkk": 4524,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 4524,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3324174888/Legetoej/LEGO-Harry-Potter-Hogwarts-slottet-Storsalen-76435-Sammenlign-Priser"
+      }
+    ]
   }
 ]
