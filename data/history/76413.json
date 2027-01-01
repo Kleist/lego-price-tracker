@@ -2750,5 +2750,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3205084700/Legetoej/Lego-Hogwarts-Room-of-Requirement-76413-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 945,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 945,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205084700/Legetoej/Lego-Hogwarts-Room-of-Requirement-76413-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -238,5 +238,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3798410581/Legetoej/LEGO-BrickLink-Designer-Program-Wild-West-Train-910044-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 3495,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore",
+    "offers": [
+      {
+        "shop": "Toysstore",
+        "priceDkk": 3495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3798410581/Legetoej/LEGO-BrickLink-Designer-Program-Wild-West-Train-910044-Sammenlign-Priser"
+      }
+    ]
   }
 ]

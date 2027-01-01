@@ -5412,5 +5412,13 @@
     "shopsInStock": 0,
     "retiringSoon": false,
     "cheapestShop": "Klodsbiksen"
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 2349,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen"
   }
 ]

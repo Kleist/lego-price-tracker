@@ -5238,5 +5238,105 @@
         "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 172,
+    "legoPriceDkk": 269,
+    "shopsInStock": 14,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE",
+    "offers": [
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 172,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 176,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 185,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 189,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 199,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 199,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 206,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 209,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 209,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 220,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 242,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Kids-world.dk",
+        "priceDkk": 243,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 269,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magasin Onlineshop",
+        "priceDkk": 270,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 275,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3459691155/Legetoej/LEGO-Creator-Retro-telefon-31174-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5102,5 +5102,13 @@
     "shopsInStock": 0,
     "retiringSoon": false,
     "cheapestShop": "CDON DK"
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 2345,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK"
   }
 ]

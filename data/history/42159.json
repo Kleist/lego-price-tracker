@@ -3422,5 +3422,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3207770384/Legetoej/LEGO-Technic-Yamaha-MT-10-SP-42159-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 2424,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 2424,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207770384/Legetoej/LEGO-Technic-Yamaha-MT-10-SP-42159-Sammenlign-Priser"
+      }
+    ]
   }
 ]

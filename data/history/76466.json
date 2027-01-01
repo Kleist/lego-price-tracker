@@ -3476,5 +3476,87 @@
         "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 1005,
+    "legoPriceDkk": 1300,
+    "shopsInStock": 11,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 966,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1005,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 1040,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1075,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-de-vises-sten-samlerudgave-76466/23V4RC/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 1075,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1094,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 1097,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 1119,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 1172,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1295,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1300,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1315,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3450274773/Legetoej/LEGO-Harry-Potter-76466-Vismandssten-Samlededition-Sammenlign-Priser"
+      }
+    ]
   }
 ]

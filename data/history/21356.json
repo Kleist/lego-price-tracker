@@ -5370,5 +5370,45 @@
         "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 2495,
+    "legoPriceDkk": null,
+    "shopsInStock": 4,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 2495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
+      },
+      {
+        "shop": "Magnibrique",
+        "priceDkk": 2495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 2522,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 2594,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 3899,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3399497080/Legetoej/LEGO-Floddamper-Ideas-21356-Sammenlign-Priser"
+      }
+    ]
   }
 ]

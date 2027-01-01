@@ -5974,5 +5974,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 4775,
+    "legoPriceDkk": 4900,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Toysstore",
+    "offers": [
+      {
+        "shop": "Toysstore",
+        "priceDkk": 4775,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 4900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 7299,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 7538,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3203519997/Legetoej/Lego-Icons-Eiffel-Tower-10307-Sammenlign-Priser"
+      }
+    ]
   }
 ]

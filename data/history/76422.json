@@ -2254,5 +2254,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3207276346/Legetoej/LEGO-Harry-Potter-Diagon-Alley-Weasleys-Wizard-Wheezes-76422-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 2826,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 2826,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3207276346/Legetoej/LEGO-Harry-Potter-Diagon-Alley-Weasleys-Wizard-Wheezes-76422-Sammenlign-Priser"
+      }
+    ]
   }
 ]

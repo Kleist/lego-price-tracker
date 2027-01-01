@@ -5974,5 +5974,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3303240512/Legetoej/Lego-LEGO-Harry-Potter-Stormvind-76427-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 527,
+    "legoPriceDkk": null,
+    "shopsInStock": 4,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 527,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3303240512/Legetoej/Lego-LEGO-Harry-Potter-Stormvind-76427-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 528,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3303240512/Legetoej/Lego-LEGO-Harry-Potter-Stormvind-76427-Sammenlign-Priser"
+      },
+      {
+        "shop": "Pipilegetøj",
+        "priceDkk": 530,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3303240512/Legetoej/Lego-LEGO-Harry-Potter-Stormvind-76427-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 639,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3303240512/Legetoej/Lego-LEGO-Harry-Potter-Stormvind-76427-Sammenlign-Priser"
+      }
+    ]
   }
 ]

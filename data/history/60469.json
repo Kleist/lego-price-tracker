@@ -5088,5 +5088,69 @@
         "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 530,
+    "legoPriceDkk": null,
+    "shopsInStock": 9,
+    "retiringSoon": false,
+    "cheapestShop": "CS MEGASTORE",
+    "offers": [
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 530,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 533,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Elgiganten",
+        "priceDkk": 549,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 558,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 575,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 608,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 640,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 677,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 795,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3408713295/Legetoej/LEGO-City-Hovedbanegaard-60469-Sammenlign-Priser"
+      }
+    ]
   }
 ]

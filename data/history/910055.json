@@ -1358,5 +1358,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3538491387/Legetoej/LEGO-BrickLink-910055-Gold-Mine-Expedition-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 6013,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 6013,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3538491387/Legetoej/LEGO-BrickLink-910055-Gold-Mine-Expedition-Sammenlign-Priser"
+      }
+    ]
   }
 ]

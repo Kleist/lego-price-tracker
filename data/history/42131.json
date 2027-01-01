@@ -2662,5 +2662,13 @@
     "shopsInStock": 0,
     "retiringSoon": false,
     "cheapestShop": null
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": null,
+    "legoPriceDkk": null,
+    "shopsInStock": 0,
+    "retiringSoon": false,
+    "cheapestShop": null
   }
 ]

@@ -2182,5 +2182,93 @@
         "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "minPriceDkk": 4239,
+    "legoPriceDkk": 5300,
+    "shopsInStock": 12,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 4239,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 4239,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Føtex",
+        "priceDkk": 4239,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 4239,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 4594,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 4908,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 4909,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-icons-ringenes-herre-minas-tirith-tm-11377/23X8H6/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 4909,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 5249,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 5300,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 5358,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Boligcenter",
+        "priceDkk": 6099,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      },
+      {
+        "shop": "Street Bill",
+        "priceDkk": 7275,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3493889673/Legetoej/LEGO-Ringenes-Herre-Minas-Tirith-Sammenlign-Priser"
+      }
+    ]
   }
 ]
