@@ -1,5 +1,7 @@
 import type { HistoryEntry, LegoSet } from "./types.ts";
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
 export function computeMedian(values: number[]): number | null {
   if (values.length === 0) return null;
   const sorted = [...values].sort((a, b) => a - b);
@@ -18,7 +20,7 @@ export function computeMedianPriceLastYear(
 ): number | null {
   const refMs = Date.parse(referenceDateIso.slice(0, 10));
   if (Number.isNaN(refMs)) return null;
-  const cutoffMs = refMs - 365 * 24 * 60 * 60 * 1000;
+  const cutoffMs = refMs - 365 * DAY_MS;
 
   const prices: number[] = [];
   for (const entry of history) {
@@ -29,6 +31,38 @@ export function computeMedianPriceLastYear(
     }
   }
   return computeMedian(prices);
+}
+
+/**
+ * Finds the most recent recorded price on or before `referenceDate - days`
+ * (within a 7-day lookback window so occasional missing days still match).
+ */
+export function findPriceDaysAgo(
+  history: HistoryEntry[],
+  referenceDateIso: string,
+  days: number,
+): number | null {
+  const refMs = Date.parse(referenceDateIso.slice(0, 10));
+  if (Number.isNaN(refMs)) return null;
+  const targetMs = refMs - days * DAY_MS;
+  const minBoundMs = targetMs - 7 * DAY_MS;
+
+  let bestMs = Number.NEGATIVE_INFINITY;
+  let bestPrice: number | null = null;
+  for (const entry of history) {
+    if (entry.minPriceDkk === null) continue;
+    const entryMs = Date.parse(entry.date);
+    if (
+      !Number.isNaN(entryMs) &&
+      entryMs <= targetMs &&
+      entryMs >= minBoundMs &&
+      entryMs >= bestMs
+    ) {
+      bestMs = entryMs;
+      bestPrice = entry.minPriceDkk;
+    }
+  }
+  return bestPrice;
 }
 
 export function computePercentChange(
@@ -42,7 +76,9 @@ export function computePercentChange(
   ) {
     return null;
   }
-  return Math.round(((currentPrice - referencePrice) / referencePrice) * 1000) / 10;
+  return (
+    Math.round(((currentPrice - referencePrice) / referencePrice) * 1000) / 10
+  );
 }
 
 export function extractLegoOfferPrice(history: HistoryEntry[]): number | null {
@@ -76,5 +112,13 @@ export function applyPriceStats(
   set.pctVsMedian1y = computePercentChange(
     set.latestMinPriceDkk,
     set.medianPrice1yDkk,
+  );
+  set.pctChange7d = computePercentChange(
+    set.latestMinPriceDkk,
+    findPriceDaysAgo(history, referenceDateIso, 7),
+  );
+  set.pctChange30d = computePercentChange(
+    set.latestMinPriceDkk,
+    findPriceDaysAgo(history, referenceDateIso, 30),
   );
 }

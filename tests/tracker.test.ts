@@ -153,6 +153,8 @@ describe("alert evaluation and email formatting", () => {
     medianPrice1yDkk: 3499,
     pctVsListPrice: -23.1,
     pctVsMedian1y: -14.3,
+    pctChange7d: -10.5,
+    pctChange30d: -15.0,
     latestShopsInStock: 2,
     latestCheapestShop: "Coolshop.dk",
     lastCheckedAt: "2026-12-27T06:00:00Z",
@@ -266,6 +268,8 @@ describe("Quick Rate staging helpers", () => {
       medianPrice1yDkk: null,
       pctVsListPrice: null,
       pctVsMedian1y: null,
+      pctChange7d: null,
+      pctChange30d: null,
       latestShopsInStock: null,
       latestCheapestShop: null,
       lastCheckedAt: null,
@@ -300,6 +304,8 @@ describe("Quick Rate staging helpers", () => {
       medianPrice1yDkk: null,
       pctVsListPrice: null,
       pctVsMedian1y: null,
+      pctChange7d: null,
+      pctChange30d: null,
       latestShopsInStock: null,
       latestCheapestShop: null,
       lastCheckedAt: null,
@@ -547,6 +553,22 @@ describe("price change stats and sorting", () => {
         cheapestShop: null,
       },
       {
+        date: "2026-11-28",
+        minPriceDkk: 3600,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: null,
+      },
+      {
+        date: "2026-12-21",
+        minPriceDkk: 3500,
+        legoPriceDkk: null,
+        shopsInStock: null,
+        retiringSoon: false,
+        cheapestShop: null,
+      },
+      {
         date: "2026-12-28",
         minPriceDkk: 3000,
         legoPriceDkk: null,
@@ -560,7 +582,7 @@ describe("price change stats and sorting", () => {
       },
     ];
 
-    expect(computeMedianPriceLastYear(history, "2026-12-28")).toBe(3400);
+    expect(computeMedianPriceLastYear(history, "2026-12-28")).toBe(3500);
     expect(computePercentChange(3000, 4000)).toBe(-25);
 
     const set: LegoSet = {
@@ -583,22 +605,28 @@ describe("price change stats and sorting", () => {
       medianPrice1yDkk: null,
       pctVsListPrice: null,
       pctVsMedian1y: null,
+      pctChange7d: null,
+      pctChange30d: null,
       latestShopsInStock: 5,
       latestCheapestShop: "Proshop.dk",
       lastCheckedAt: null,
     };
     applyPriceStats(set, history, "2026-12-28");
     expect(set.legoPriceDkk).toBe(4000);
-    expect(set.medianPrice1yDkk).toBe(3400);
+    expect(set.medianPrice1yDkk).toBe(3500);
     expect(set.pctVsListPrice).toBe(-25);
-    expect(set.pctVsMedian1y).toBe(-11.8);
+    expect(set.pctVsMedian1y).toBe(-14.3);
+    expect(set.pctChange7d).toBe(-14.3);
+    expect(set.pctChange30d).toBe(-16.7);
   });
 
-  it("sorts by % vs list price and % vs 1y median with nulls last", () => {
+  it("sorts by % vs list price, % vs 1y median, and recent 7d/30d drops with nulls last", () => {
     const mk = (
       setNum: string,
       pctVsListPrice: number | null,
       pctVsMedian1y: number | null,
+      pctChange7d: number | null = null,
+      pctChange30d: number | null = null,
     ): LegoSet => ({
       setNum,
       rebrickableSetNum: `${setNum}-1`,
@@ -619,15 +647,17 @@ describe("price change stats and sorting", () => {
       medianPrice1yDkk: null,
       pctVsListPrice,
       pctVsMedian1y,
+      pctChange7d,
+      pctChange30d,
       latestShopsInStock: null,
       latestCheapestShop: null,
       lastCheckedAt: null,
     });
 
     const sets = [
-      mk("A", -10, -5),
-      mk("B", null, -20),
-      mk("C", -30, 5),
+      mk("A", -10, -5, -8, -12),
+      mk("B", null, -20, -25, null),
+      mk("C", -30, 5, 0, -30),
     ];
 
     expect(sortSets(sets, "vs-list-asc").map((s) => s.setNum)).toEqual([
@@ -641,6 +671,16 @@ describe("price change stats and sorting", () => {
       "C",
     ]);
     expect(sortSets(sets, "vs-median-desc").map((s) => s.setNum)).toEqual([
+      "C",
+      "A",
+      "B",
+    ]);
+    expect(sortSets(sets, "drop-7d").map((s) => s.setNum)).toEqual([
+      "B",
+      "A",
+      "C",
+    ]);
+    expect(sortSets(sets, "drop-30d").map((s) => s.setNum)).toEqual([
       "C",
       "A",
       "B",

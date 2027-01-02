@@ -378,11 +378,23 @@ function renderGrid(): void {
     body.appendChild(quickRow);
     body.appendChild(metrics);
 
+    const has7d =
+      typeof set.pctChange7d === "number" &&
+      (set.pctChange7d !== 0 || sortMode === "drop-7d");
+    const has30d =
+      typeof set.pctChange30d === "number" &&
+      (set.pctChange30d !== 0 || sortMode === "drop-30d");
     const hasListPct = typeof set.pctVsListPrice === "number";
     const hasMedPct = typeof set.pctVsMedian1y === "number";
-    if (hasListPct || hasMedPct) {
+    if (has7d || has30d || hasListPct || hasMedPct) {
       const deltas = document.createElement("div");
       deltas.className = "card-deltas";
+      if (has7d && set.pctChange7d !== null) {
+        deltas.appendChild(createDeltaPill(set.pctChange7d, "7d"));
+      }
+      if (has30d && set.pctChange30d !== null) {
+        deltas.appendChild(createDeltaPill(set.pctChange30d, "30d"));
+      }
       if (hasListPct && set.pctVsListPrice !== null) {
         deltas.appendChild(createDeltaPill(set.pctVsListPrice, "vs list"));
       }
@@ -609,6 +621,12 @@ async function openDetail(set: LegoSet): Promise<void> {
   if (metaEl) {
     const parts = [
       `${set.theme} (${set.year})`,
+      typeof set.pctChange7d === "number"
+        ? `7d: ${formatPct(set.pctChange7d)}`
+        : null,
+      typeof set.pctChange30d === "number"
+        ? `30d: ${formatPct(set.pctChange30d)}`
+        : null,
       typeof set.legoPriceDkk === "number"
         ? `List: ${formatDkk(set.legoPriceDkk)}${typeof set.pctVsListPrice === "number" ? ` (${formatPct(set.pctVsListPrice)})` : ""}`
         : null,

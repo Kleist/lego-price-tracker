@@ -71,6 +71,8 @@ export const LegoSetSchema = z.object({
   medianPrice1yDkk: z.number().positive().nullable().default(null),
   pctVsListPrice: z.number().nullable().default(null),
   pctVsMedian1y: z.number().nullable().default(null),
+  pctChange7d: z.number().nullable().default(null),
+  pctChange30d: z.number().nullable().default(null),
   latestShopsInStock: z.number().int().min(0).nullable().default(null),
   latestCheapestShop: z.string().nullable().default(null),
   lastCheckedAt: z.string().nullable().default(null),

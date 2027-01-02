@@ -115,6 +115,8 @@ export function filterSets(params: {
 
 export type SortMode =
   | "pieces-desc"
+  | "drop-7d"
+  | "drop-30d"
   | "vs-list-asc"
   | "vs-list-desc"
   | "vs-median-asc"
@@ -138,7 +140,11 @@ export function sortSets(sets: LegoSet[], mode: SortMode): LegoSet[] {
   const copy = [...sets];
   copy.sort((a, b) => {
     let cmp = 0;
-    if (mode === "vs-list-asc") {
+    if (mode === "drop-7d") {
+      cmp = compareNullableNumber(a.pctChange7d, b.pctChange7d, "asc");
+    } else if (mode === "drop-30d") {
+      cmp = compareNullableNumber(a.pctChange30d, b.pctChange30d, "asc");
+    } else if (mode === "vs-list-asc") {
       cmp = compareNullableNumber(a.pctVsListPrice, b.pctVsListPrice, "asc");
     } else if (mode === "vs-list-desc") {
       cmp = compareNullableNumber(a.pctVsListPrice, b.pctVsListPrice, "desc");

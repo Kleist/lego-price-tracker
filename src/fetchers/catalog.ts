@@ -190,6 +190,8 @@ export function buildCatalogSets(
       medianPrice1yDkk: prev?.medianPrice1yDkk ?? null,
       pctVsListPrice: prev?.pctVsListPrice ?? null,
       pctVsMedian1y: prev?.pctVsMedian1y ?? null,
+      pctChange7d: prev?.pctChange7d ?? null,
+      pctChange30d: prev?.pctChange30d ?? null,
       latestShopsInStock: prev?.latestShopsInStock ?? null,
       latestCheapestShop: prev?.latestCheapestShop ?? null,
       lastCheckedAt: prev?.lastCheckedAt ?? null,
