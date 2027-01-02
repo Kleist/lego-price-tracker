@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:47:22.322Z",
+  "updatedAt": "2027-01-02T13:23:57.577Z",
   "sets": [
     {
       "setNum": "21065",
@@ -25,7 +25,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31203",
@@ -51,7 +51,7 @@
       "pctChange30d": 109,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10307",
@@ -69,15 +69,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 4900,
-      "latestMinPriceDkk": 4775,
+      "latestMinPriceDkk": 4900,
       "medianPrice1yDkk": 4900,
-      "pctVsListPrice": -2.6,
-      "pctVsMedian1y": -2.6,
-      "pctChange7d": 0,
-      "pctChange30d": 0,
-      "latestShopsInStock": 3,
-      "latestCheapestShop": "Toysstore",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "pctVsListPrice": 0,
+      "pctVsMedian1y": 0,
+      "pctChange7d": 2.6,
+      "pctChange30d": 2.6,
+      "latestShopsInStock": 2,
+      "latestCheapestShop": "LEGO",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10294",
@@ -101,9 +101,9 @@
       "pctVsMedian1y": 6,
       "pctChange7d": 0,
       "pctChange30d": 1,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 2,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75419",
@@ -129,7 +129,7 @@
       "pctChange30d": -0.1,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "11377",
@@ -153,9 +153,9 @@
       "pctVsMedian1y": 0,
       "pctChange7d": 0,
       "pctChange30d": 0,
-      "latestShopsInStock": 12,
+      "latestShopsInStock": 11,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "72153",
@@ -207,7 +207,7 @@
       "pctChange30d": 10,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75331",
@@ -257,9 +257,9 @@
       "pctVsMedian1y": 2.1,
       "pctChange7d": 0,
       "pctChange30d": 3,
-      "latestShopsInStock": 9,
+      "latestShopsInStock": 7,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71799",
@@ -285,7 +285,7 @@
       "pctChange30d": 1,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75457",
@@ -363,7 +363,7 @@
       "pctChange30d": -0.9,
       "latestShopsInStock": 5,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "11388",
@@ -545,7 +545,7 @@
       "pctChange30d": 5.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71861",
@@ -569,9 +569,9 @@
       "pctVsMedian1y": -14.2,
       "pctChange7d": -0.2,
       "pctChange30d": -0.2,
-      "latestShopsInStock": 4,
+      "latestShopsInStock": 5,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43222",
@@ -623,7 +623,7 @@
       "pctChange30d": 11.4,
       "latestShopsInStock": 2,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21373",
@@ -675,7 +675,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21061",
@@ -701,7 +701,7 @@
       "pctChange30d": 25.8,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31201",
@@ -727,7 +727,7 @@
       "pctChange30d": 18.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76271",
@@ -855,9 +855,9 @@
       "pctVsMedian1y": -3.3,
       "pctChange7d": 0,
       "pctChange30d": -1.4,
-      "latestShopsInStock": 15,
+      "latestShopsInStock": 12,
       "latestCheapestShop": "MID Hobby",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910059",
@@ -883,7 +883,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21356",
@@ -907,9 +907,9 @@
       "pctVsMedian1y": 14.1,
       "pctChange7d": 0,
       "pctChange30d": 14.1,
-      "latestShopsInStock": 4,
-      "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "latestShopsInStock": 3,
+      "latestCheapestShop": "Magnibrique",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910002",
@@ -935,7 +935,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910049",
@@ -961,7 +961,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76210",
@@ -1091,7 +1091,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76252",
@@ -1117,7 +1117,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910068",
@@ -1169,7 +1169,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21330",
@@ -1195,7 +1195,7 @@
       "pctChange30d": 34.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodshelten",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75397",
@@ -1271,9 +1271,9 @@
       "pctVsMedian1y": 4.1,
       "pctChange7d": 0,
       "pctChange30d": 6.4,
-      "latestShopsInStock": 12,
+      "latestShopsInStock": 11,
       "latestCheapestShop": "Bog & idé",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910027",
@@ -1325,7 +1325,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76178",
@@ -1403,7 +1403,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10303",
@@ -1421,15 +1421,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 5735,
-      "medianPrice1yDkk": 5735,
+      "latestMinPriceDkk": 6658,
+      "medianPrice1yDkk": 6169,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 0,
-      "pctChange7d": -13.9,
-      "pctChange30d": 27.6,
+      "pctVsMedian1y": 7.9,
+      "pctChange7d": 0,
+      "pctChange30d": 48.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21348",
@@ -1525,15 +1525,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2495,
+      "latestMinPriceDkk": 2700,
       "medianPrice1yDkk": 1799,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 38.7,
-      "pctChange7d": 8.7,
-      "pctChange30d": 20,
-      "latestShopsInStock": 2,
-      "latestCheapestShop": "Magnibrique",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "pctVsMedian1y": 50.1,
+      "pctChange7d": 17.6,
+      "pctChange30d": 29.9,
+      "latestShopsInStock": 1,
+      "latestCheapestShop": "Street Bill",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10356",
@@ -1614,6 +1614,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71888",
+      "rebrickableSetNum": "71888-1",
+      "name": "Ivo's Ninja Dojo",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 3495,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71888-1/182903.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71888-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71888",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "76476",
       "rebrickableSetNum": "76476-1",
       "name": "The Ministry of Magic – Collectors' Edition",
@@ -1637,7 +1663,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71814",
@@ -1741,7 +1767,7 @@
       "pctChange30d": 12.2,
       "latestShopsInStock": 8,
       "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31204",
@@ -1819,7 +1845,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910055",
@@ -1845,7 +1871,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910008",
@@ -1952,6 +1978,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11391",
+      "rebrickableSetNum": "11391-1",
+      "name": "Clock Tower",
+      "year": 2027,
+      "theme": "Modular Buildings",
+      "pieces": 3264,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11391-1/185483.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11391-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11391",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "21359",
       "rebrickableSetNum": "21359-1",
       "name": "Italian Riviera",
@@ -2001,7 +2053,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76457",
@@ -2025,9 +2077,35 @@
       "pctVsMedian1y": 1.8,
       "pctChange7d": 0,
       "pctChange30d": 0,
-      "latestShopsInStock": 9,
-      "latestCheapestShop": "Geekd",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "latestShopsInStock": 10,
+      "latestCheapestShop": "CS MEGASTORE",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
+    },
+    {
+      "setNum": "75467",
+      "rebrickableSetNum": "75467-1",
+      "name": "A New Hope Movie Poster",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 3209,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75467-1/183159.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75467-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75467",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
     },
     {
       "setNum": "910044",
@@ -2053,7 +2131,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toysstore",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910058",
@@ -2157,7 +2235,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 8,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76262",
@@ -2313,7 +2391,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10335",
@@ -2339,7 +2417,7 @@
       "pctChange30d": 26.2,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Geekd",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76391",
@@ -2365,7 +2443,7 @@
       "pctChange30d": -3,
       "latestShopsInStock": 5,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75409",
@@ -2524,6 +2602,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "31222",
+      "rebrickableSetNum": "31222-1",
+      "name": "Vincent van Gogh – Almond Blossom",
+      "year": 2027,
+      "theme": "LEGO Art",
+      "pieces": 2902,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31222-1/185506.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31222-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31222",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "10312",
       "rebrickableSetNum": "10312-1",
       "name": "Jazz Club",
@@ -2573,7 +2677,7 @@
       "pctChange30d": 34,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Bog & idé",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42146",
@@ -2599,7 +2703,7 @@
       "pctChange30d": 3.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31207",
@@ -2651,7 +2755,7 @@
       "pctChange30d": -7.4,
       "latestShopsInStock": 3,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43020",
@@ -2729,7 +2833,7 @@
       "pctChange30d": 2.3,
       "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910013",
@@ -2805,9 +2909,9 @@
       "pctVsMedian1y": 6.4,
       "pctChange7d": 1.7,
       "pctChange30d": 18,
-      "latestShopsInStock": 6,
+      "latestShopsInStock": 7,
       "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910035",
@@ -2833,7 +2937,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76218",
@@ -2871,6 +2975,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/910004-1/118506.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/910004-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/910004",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "42248",
+      "rebrickableSetNum": "42248-1",
+      "name": "Ferrari F80",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 2689,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42248-1/185370.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42248-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42248",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -2963,7 +3093,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910057",
@@ -3119,7 +3249,7 @@
       "pctChange30d": -1.9,
       "latestShopsInStock": 0,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910054",
@@ -3171,7 +3301,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21344",
@@ -3197,7 +3327,7 @@
       "pctChange30d": 3.8,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10306",
@@ -3249,7 +3379,7 @@
       "pctChange30d": -2.7,
       "latestShopsInStock": 6,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "77078",
@@ -3431,7 +3561,7 @@
       "pctChange30d": 61.6,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910065",
@@ -3561,7 +3691,7 @@
       "pctChange30d": 11.1,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10283",
@@ -3579,15 +3709,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 1912,
+      "latestMinPriceDkk": 1913,
       "medianPrice1yDkk": 1600,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 19.5,
-      "pctChange7d": 0.2,
-      "pctChange30d": 5.2,
+      "pctVsMedian1y": 19.6,
+      "pctChange7d": 0.3,
+      "pctChange30d": 5.3,
       "latestShopsInStock": 7,
       "latestCheapestShop": "GoBlue.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10317",
@@ -3613,7 +3743,7 @@
       "pctChange30d": 102,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "910033",
@@ -3639,7 +3769,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Magnibrique",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21337",
@@ -3899,7 +4029,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 0,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76355",
@@ -3923,9 +4053,9 @@
       "pctVsMedian1y": 0,
       "pctChange7d": 0,
       "pctChange30d": -0.1,
-      "latestShopsInStock": 4,
+      "latestShopsInStock": 3,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "72050",
@@ -4185,7 +4315,7 @@
       "pctChange30d": 24.2,
       "latestShopsInStock": 9,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21325",
@@ -4235,9 +4365,9 @@
       "pctVsMedian1y": 7.3,
       "pctChange7d": 2,
       "pctChange30d": 10.5,
-      "latestShopsInStock": 17,
+      "latestShopsInStock": 16,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42129",
@@ -4497,7 +4627,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 4,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21338",
@@ -4549,7 +4679,7 @@
       "pctChange30d": 21.8,
       "latestShopsInStock": 34,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42670",
@@ -4731,7 +4861,7 @@
       "pctChange30d": 12,
       "latestShopsInStock": 13,
       "latestCheapestShop": "Spelexperten",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "77082",
@@ -4887,7 +5017,7 @@
       "pctChange30d": 2.3,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "72306",
@@ -4994,6 +5124,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11392",
+      "rebrickableSetNum": "11392-1",
+      "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
+      "year": 2027,
+      "theme": "Icons",
+      "pieces": 1837,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11392-1/184102.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11392-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11392",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "80113",
       "rebrickableSetNum": "80113-1",
       "name": "Family Reunion Celebration",
@@ -5035,15 +5191,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": null,
-      "latestMinPriceDkk": 2443,
+      "latestMinPriceDkk": 1803,
       "medianPrice1yDkk": 1261,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 93.7,
-      "pctChange7d": 8.5,
-      "pctChange30d": -11.2,
+      "pctVsMedian1y": 43,
+      "pctChange7d": -19.9,
+      "pctChange30d": -34.5,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31208",
@@ -5199,7 +5355,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31216",
@@ -5381,7 +5537,7 @@
       "pctChange30d": 35,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43269",
@@ -5641,7 +5797,7 @@
       "pctChange30d": 3.5,
       "latestShopsInStock": 10,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42228",
@@ -5667,7 +5823,7 @@
       "pctChange30d": -20.1,
       "latestShopsInStock": 24,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71847",
@@ -5745,7 +5901,7 @@
       "pctChange30d": 11.1,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42206",
@@ -5771,7 +5927,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 17,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10352",
@@ -5849,7 +6005,7 @@
       "pctChange30d": 11.1,
       "latestShopsInStock": 13,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76453",
@@ -5901,7 +6057,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "80044",
@@ -5971,15 +6127,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 1300,
-      "latestMinPriceDkk": 1005,
+      "latestMinPriceDkk": 1040,
       "medianPrice1yDkk": 925,
-      "pctVsListPrice": -22.7,
-      "pctVsMedian1y": 8.6,
-      "pctChange7d": 4,
-      "pctChange30d": 43.8,
+      "pctVsListPrice": -20,
+      "pctVsMedian1y": 12.4,
+      "pctChange7d": 7.7,
+      "pctChange30d": 48.8,
       "latestShopsInStock": 11,
-      "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "latestCheapestShop": "Klovnen Tulles Legetøj",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43245",
@@ -6083,7 +6239,7 @@
       "pctChange30d": 16,
       "latestShopsInStock": 18,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "77015",
@@ -6265,7 +6421,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 8,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75685",
@@ -6343,7 +6499,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42231",
@@ -6369,7 +6525,7 @@
       "pctChange30d": 14.4,
       "latestShopsInStock": 13,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75417",
@@ -6447,7 +6603,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 10,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10358",
@@ -6655,7 +6811,7 @@
       "pctChange30d": 31.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42154",
@@ -6674,14 +6830,14 @@
       "exitDate": null,
       "legoPriceDkk": null,
       "latestMinPriceDkk": 787,
-      "medianPrice1yDkk": 737,
+      "medianPrice1yDkk": 738,
       "pctVsListPrice": null,
-      "pctVsMedian1y": 6.8,
+      "pctVsMedian1y": 6.6,
       "pctChange7d": 0,
       "pctChange30d": 7.2,
       "latestShopsInStock": 3,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21066",
@@ -6863,7 +7019,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43018",
@@ -6927,6 +7083,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11383-1/177489.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11383-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11383",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11394",
+      "rebrickableSetNum": "11394-1",
+      "name": "French Bulldog Puppy",
+      "year": 2027,
+      "theme": "Icons",
+      "pieces": 1417,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11394-1/185531.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11394-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11394",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -7045,7 +7227,7 @@
       "pctChange30d": 0.6,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Tullitoys",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "40507",
@@ -7149,7 +7331,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75357",
@@ -7381,9 +7563,9 @@
       "pctVsMedian1y": -0.1,
       "pctChange7d": 0,
       "pctChange30d": 0,
-      "latestShopsInStock": 15,
+      "latestShopsInStock": 16,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10351",
@@ -7435,7 +7617,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41737",
@@ -7617,7 +7799,7 @@
       "pctChange30d": 12,
       "latestShopsInStock": 14,
       "latestCheapestShop": "MID Hobby",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "60508",
@@ -7643,7 +7825,7 @@
       "pctChange30d": 25,
       "latestShopsInStock": 23,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43301",
@@ -7802,6 +7984,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71883",
+      "rebrickableSetNum": "71883-1",
+      "name": "Destiny's Bounty",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 1284,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71883-1/184171.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71883-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71883",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "21367",
       "rebrickableSetNum": "21367-1",
       "name": "Tintin Moon Rocket",
@@ -7823,9 +8031,9 @@
       "pctVsMedian1y": -21.2,
       "pctChange7d": -11.9,
       "pctChange30d": -19.1,
-      "latestShopsInStock": 21,
+      "latestShopsInStock": 20,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71858",
@@ -7955,7 +8163,7 @@
       "pctChange30d": 4.8,
       "latestShopsInStock": 8,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42604",
@@ -8241,7 +8449,7 @@
       "pctChange30d": 120.9,
       "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43025",
@@ -8371,7 +8579,7 @@
       "pctChange30d": 33.4,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71478",
@@ -8657,7 +8865,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 5,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43008",
@@ -8735,7 +8943,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41806",
@@ -8917,7 +9125,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42673",
@@ -9021,7 +9229,7 @@
       "pctChange30d": 8.7,
       "latestShopsInStock": 9,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42152",
@@ -9319,6 +9527,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71512-1/164799.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71512-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71512",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "77084",
+      "rebrickableSetNum": "77084-1",
+      "name": "P-1000",
+      "year": 2027,
+      "theme": "Fortnite",
+      "pieces": 1103,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/77084-1/183710.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/77084-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/77084",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -9671,7 +9905,7 @@
       "pctChange30d": 62.8,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31387",
@@ -9697,7 +9931,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 8,
       "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41757",
@@ -9749,7 +9983,7 @@
       "pctChange30d": 17.7,
       "latestShopsInStock": 0,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "72039",
@@ -9903,9 +10137,9 @@
       "pctVsMedian1y": -2.3,
       "pctChange7d": 0,
       "pctChange30d": 1.2,
-      "latestShopsInStock": 20,
+      "latestShopsInStock": 19,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75364",
@@ -10113,7 +10347,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21346",
@@ -10319,9 +10553,9 @@
       "pctVsMedian1y": 10.2,
       "pctChange7d": 0,
       "pctChange30d": 17.3,
-      "latestShopsInStock": 4,
+      "latestShopsInStock": 5,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "40506",
@@ -10477,7 +10711,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 19,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75430",
@@ -10521,6 +10755,32 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 899,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "43057",
+      "rebrickableSetNum": "43057-1",
+      "name": "F1 Race Week Calendar 2027",
+      "year": 2027,
+      "theme": "Editions",
+      "pieces": 1006,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/43057-1/185560.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/43057-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/43057",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
       "latestMinPriceDkk": null,
       "medianPrice1yDkk": null,
       "pctVsListPrice": null,
@@ -10789,7 +11049,7 @@
       "pctChange30d": -29.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41731",
@@ -10853,6 +11113,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71786-1/130316.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71786-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71786",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "75482",
+      "rebrickableSetNum": "75482-1",
+      "name": "Up-Scaled Luke Skywalker Minifigure",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 981,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75482-1/183114.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75482-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75482",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -11283,7 +11569,7 @@
       "pctChange30d": 9.8,
       "latestShopsInStock": 3,
       "latestCheapestShop": "BR-Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76352",
@@ -11439,7 +11725,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 7,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31153",
@@ -11829,7 +12115,7 @@
       "pctChange30d": -7.2,
       "latestShopsInStock": 11,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76304",
@@ -12635,7 +12921,7 @@
       "pctChange30d": 0,
       "latestShopsInStock": 2,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71836",
@@ -12713,7 +12999,7 @@
       "pctChange30d": -10,
       "latestShopsInStock": 12,
       "latestCheapestShop": "Proshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75583",
@@ -13259,7 +13545,7 @@
       "pctChange30d": 3.6,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43268",
@@ -13340,6 +13626,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "75495",
+      "rebrickableSetNum": "75495-1",
+      "name": "Stormtrooper (Concept Art) Helmet",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 832,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75495-1/183105.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75495-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75495",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "76450",
       "rebrickableSetNum": "76450-1",
       "name": "Book Nook: Hogwarts Express",
@@ -13361,9 +13673,9 @@
       "pctVsMedian1y": 22.4,
       "pctChange7d": 0,
       "pctChange30d": 24.4,
-      "latestShopsInStock": 4,
+      "latestShopsInStock": 2,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41744",
@@ -14325,7 +14637,7 @@
       "pctChange30d": null,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Coolshop.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76994",
@@ -14637,7 +14949,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "42223",
@@ -15342,6 +15654,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71882",
+      "rebrickableSetNum": "71882-1",
+      "name": "Gardoz the Transforming Dragon",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 758,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71882-1/184170.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71882-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71882",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "60432",
       "rebrickableSetNum": "60432-1",
       "name": "Command Rover and Crane Loader",
@@ -15521,7 +15859,7 @@
       "pctChange30d": 5.6,
       "latestShopsInStock": 9,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "72167",
@@ -16122,6 +16460,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71889",
+      "rebrickableSetNum": "71889-1",
+      "name": "Earth Mech Battle Unit",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 733,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71889-1/184172.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71889-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71889",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "42205",
       "rebrickableSetNum": "42205-1",
       "name": "Chevrolet Corvette Stingray",
@@ -16379,7 +16743,7 @@
       "pctChange30d": 24.3,
       "latestShopsInStock": 4,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "77000",
@@ -16443,6 +16807,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75380-1/139282.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75380-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75380",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "75480",
+      "rebrickableSetNum": "75480-1",
+      "name": "Duel on Bespin",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 718,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75480-1/183125.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75480-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75480",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -16673,7 +17063,7 @@
       "name": "Heartlake City Art & Design School",
       "year": 2027,
       "theme": "Friends",
-      "pieces": 710,
+      "pieces": 711,
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42728-1/184128.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42728-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42728",
@@ -16756,7 +17146,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/42208-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42208",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -16949,9 +17339,9 @@
       "pctVsMedian1y": 0,
       "pctChange7d": 0,
       "pctChange30d": 0,
-      "latestShopsInStock": 1,
+      "latestShopsInStock": 0,
       "latestCheapestShop": "LEGO",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75407",
@@ -17107,7 +17497,7 @@
       "pctChange30d": -1.8,
       "latestShopsInStock": 19,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "10330",
@@ -17561,6 +17951,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76922-1/133013.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76922-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76922",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "75478",
+      "rebrickableSetNum": "75478-1",
+      "name": "Rebel Y-Wing Starfighter",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 675,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75478-1/183141.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75478-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75478",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -18410,6 +18826,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11515",
+      "rebrickableSetNum": "11515-1",
+      "name": "Peony Bouquet",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 633,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11515-1/182907.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11515-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11515",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "60420",
       "rebrickableSetNum": "60420-1",
       "name": "Yellow Construction Excavator",
@@ -18523,6 +18965,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76249-1/123069.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76249-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76249",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "75466",
+      "rebrickableSetNum": "75466-1",
+      "name": "Darth Vader 2 in 1 Wall Art",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 628,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75466-1/183177.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75466-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75466",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -18847,9 +19315,9 @@
       "pctVsMedian1y": 18.4,
       "pctChange7d": -1.4,
       "pctChange30d": 0,
-      "latestShopsInStock": 5,
+      "latestShopsInStock": 4,
       "latestCheapestShop": "Klovnen Tulles Legetøj",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "41727",
@@ -18979,7 +19447,7 @@
       "pctChange30d": null,
       "latestShopsInStock": null,
       "latestCheapestShop": null,
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21357",
@@ -19173,6 +19641,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/21596-1/172374.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/21596-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/21596",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11519",
+      "rebrickableSetNum": "11519-1",
+      "name": "Wild Orchid",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 606,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11519-1/182933.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11519-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11519",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -19421,7 +19915,7 @@
       "pctChange30d": -22.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "71434",
@@ -19705,9 +20199,9 @@
       "pctVsMedian1y": 1.7,
       "pctChange7d": 0,
       "pctChange30d": 18.7,
-      "latestShopsInStock": 19,
-      "latestCheapestShop": "Komplett.dk",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "latestShopsInStock": 20,
+      "latestCheapestShop": "Proshop.dk",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76413",
@@ -19733,7 +20227,7 @@
       "pctChange30d": -0.1,
       "latestShopsInStock": 1,
       "latestCheapestShop": "CDON DK",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76918",
@@ -19993,7 +20487,7 @@
       "pctChange30d": -7.9,
       "latestShopsInStock": 24,
       "latestCheapestShop": "Elgiganten",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "43258",
@@ -20135,6 +20629,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71820-1/139964.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71820-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71820",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "42254",
+      "rebrickableSetNum": "42254-1",
+      "name": "Solar System Planets in Orbit",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 572,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42254-1/182789.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42254-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42254",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -20487,7 +21007,7 @@
       "pctChange30d": 0.4,
       "latestShopsInStock": 2,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "60439",
@@ -22403,15 +22923,15 @@
       "availability": null,
       "exitDate": null,
       "legoPriceDkk": 350,
-      "latestMinPriceDkk": 306,
+      "latestMinPriceDkk": 345,
       "medianPrice1yDkk": 350,
-      "pctVsListPrice": -12.6,
-      "pctVsMedian1y": -12.6,
-      "pctChange7d": 11.3,
-      "pctChange30d": 14.6,
+      "pctVsListPrice": -1.4,
+      "pctVsMedian1y": -1.4,
+      "pctChange7d": 25.5,
+      "pctChange30d": 29.2,
       "latestShopsInStock": 7,
-      "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "latestCheapestShop": "Klodshelten",
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "21588",
@@ -22437,7 +22957,7 @@
       "pctChange30d": 17.6,
       "latestShopsInStock": 18,
       "latestCheapestShop": "Bilka",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "75402",
@@ -22527,6 +23047,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/71458-1/121869.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/71458-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/71458",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "71879",
+      "rebrickableSetNum": "71879-1",
+      "name": "Zane's Transforming Mech",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 493,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71879-1/184167.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71879-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71879",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -23399,7 +23945,7 @@
       "pctChange30d": 58.4,
       "latestShopsInStock": 1,
       "latestCheapestShop": "Klodsbiksen",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "76284",
@@ -24546,6 +25092,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "43036",
+      "rebrickableSetNum": "43036-1",
+      "name": "Lamine Yamal – Football Highlights",
+      "year": 2027,
+      "theme": "Editions",
+      "pieces": 430,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/43036-1/185896.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/43036-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/43036",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40725",
       "rebrickableSetNum": "40725-1",
       "name": "Cherry Blossoms",
@@ -24827,9 +25399,9 @@
       "pctVsMedian1y": 3.7,
       "pctChange7d": 2.3,
       "pctChange30d": 1.1,
-      "latestShopsInStock": 14,
+      "latestShopsInStock": 13,
       "latestCheapestShop": "Toyspace",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "31158",
@@ -25196,6 +25768,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "50038",
+      "rebrickableSetNum": "50038-1",
+      "name": "Parakeets on Floral Branch",
+      "year": 2027,
+      "theme": "Creator",
+      "pieces": 409,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/50038-1/186116.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/50038-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/50038",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "42614",
       "rebrickableSetNum": "42614-1",
       "name": "Vintage Fashion Store",
@@ -25257,6 +25855,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31163-1/149717.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31163-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31163",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11516",
+      "rebrickableSetNum": "11516-1",
+      "name": "Cherry Blossom Branches",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 405,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11516-1/182920.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11516-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11516",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -25595,6 +26219,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76431-1/140042.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76431-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76431",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31404",
+      "rebrickableSetNum": "31404-1",
+      "name": "Music Decor: Beautiful Pink Guitar",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 394,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31404-1/184138.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31404-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31404",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -26257,9 +26907,9 @@
       "pctVsMedian1y": 1.8,
       "pctChange7d": 0,
       "pctChange30d": 15.4,
-      "latestShopsInStock": 14,
+      "latestShopsInStock": 13,
       "latestCheapestShop": "CS MEGASTORE",
-      "lastCheckedAt": "2027-01-01T14:47:22.322Z"
+      "lastCheckedAt": "2027-01-02T13:23:57.577Z"
     },
     {
       "setNum": "40755",
@@ -26912,6 +27562,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "75470",
+      "rebrickableSetNum": "75470-1",
+      "name": "Mustafar Duel",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 372,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75470-1/183149.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75470-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75470",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "11512",
       "rebrickableSetNum": "11512-1",
       "name": "Hanging Golden Pothos",
@@ -26947,6 +27623,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60478-1/164885.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60478-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60478",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "71881",
+      "rebrickableSetNum": "71881-1",
+      "name": "Kai's Dual Pull-Back Racers",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 370,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71881-1/184169.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71881-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71881",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -27129,6 +27831,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/31172-1/152104.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/31172-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/31172",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "71877",
+      "rebrickableSetNum": "71877-1",
+      "name": "Jay's Transforming Jet",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 365,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71877-1/184166.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71877-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71877",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -28654,6 +29382,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11046",
+      "rebrickableSetNum": "11046-1",
+      "name": "Creative Flower Garden with Animals",
+      "year": 2027,
+      "theme": "Classic",
+      "pieces": 333,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11046-1/184214.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11046-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11046",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "42198",
       "rebrickableSetNum": "42198-1",
       "name": "Bush Plane",
@@ -28975,6 +29729,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76257-1/130069.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76257-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76257",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31401",
+      "rebrickableSetNum": "31401-1",
+      "name": "Wild Animals: Tropical Macaw Parrot",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 326,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31401-1/184136.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31401-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31401",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -29512,6 +30292,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "42246",
+      "rebrickableSetNum": "42246-1",
+      "name": "Monster Jam Classroom Crusher Pull-Back",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 320,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42246-1/184412.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42246-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42246",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "72156",
       "rebrickableSetNum": "72156-1",
       "name": "Trainer's Buggy Adventure with Squirtle",
@@ -29850,6 +30656,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "42726",
+      "rebrickableSetNum": "42726-1",
+      "name": "Birthday Pajama Party",
+      "year": 2027,
+      "theme": "Friends",
+      "pieces": 313,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42726-1/184127.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42726-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42726",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "72158",
       "rebrickableSetNum": "72158-1",
       "name": "Sprigatito, Fuecoco and Quaxly Battle",
@@ -30067,32 +30899,6 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60431-1/133843.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60431-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60431",
-      "pricerunnerUrl": null,
-      "retiringSoon": false,
-      "retired": false,
-      "availability": null,
-      "exitDate": null,
-      "legoPriceDkk": null,
-      "latestMinPriceDkk": null,
-      "medianPrice1yDkk": null,
-      "pctVsListPrice": null,
-      "pctVsMedian1y": null,
-      "pctChange7d": null,
-      "pctChange30d": null,
-      "latestShopsInStock": null,
-      "latestCheapestShop": null,
-      "lastCheckedAt": null
-    },
-    {
-      "setNum": "42726",
-      "rebrickableSetNum": "42726-1",
-      "name": "Birthday Pajama Party",
-      "year": 2027,
-      "theme": "Friends",
-      "pieces": 310,
-      "imageUrl": "https://cdn.rebrickable.com/media/sets/42726-1/184127.jpg",
-      "rebrickableUrl": "https://rebrickable.com/sets/42726-1/",
-      "legoDkUrl": "https://www.lego.com/da-dk/product/42726",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -30978,7 +31784,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/75636-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75636",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -32216,6 +33022,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "77280",
+      "rebrickableSetNum": "77280-1",
+      "name": "Lamborghini Fenomeno Super Sports Car",
+      "year": 2027,
+      "theme": "Speed Champions",
+      "pieces": 280,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/77280-1/184159.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/77280-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/77280",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40884",
       "rebrickableSetNum": "40884-1",
       "name": "Drift & Raven Figures",
@@ -32745,6 +33577,58 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76259-1/130014.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76259-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76259",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11518",
+      "rebrickableSetNum": "11518-1",
+      "name": "Lovely Plants",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 274,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11518-1/184125.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11518-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11518",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31397",
+      "rebrickableSetNum": "31397-1",
+      "name": "Kawaii Style Bento Box",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 274,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31397-1/184132.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31397-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31397",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -34920,6 +35804,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "42247",
+      "rebrickableSetNum": "42247-1",
+      "name": "Monster Jam DinoSPIKE Pull-Back",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 249,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42247-1/184399.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42247-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42247",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "72045",
       "rebrickableSetNum": "72045-1",
       "name": "Mario Kart – Shy Guy & P-Wing",
@@ -35137,6 +36047,58 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76919-1/137105.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76919-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76919",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31400",
+      "rebrickableSetNum": "31400-1",
+      "name": "Cute Animals: Playful Bunny",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 244,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31400-1/184135.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31400-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31400",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31403",
+      "rebrickableSetNum": "31403-1",
+      "name": "Cool Skateboard Deck Art",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 244,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31403-1/184137.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31403-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31403",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -35674,6 +36636,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "50029",
+      "rebrickableSetNum": "50029-1",
+      "name": "Ticket Booth",
+      "year": 2027,
+      "theme": "Icons",
+      "pieces": 237,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/50029-1/186105.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/50029-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/50029",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "42678",
       "rebrickableSetNum": "42678-1",
       "name": "Pet Accessories Van",
@@ -36177,6 +37165,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40639-1/131654.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40639-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40639",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31411",
+      "rebrickableSetNum": "31411-1",
+      "name": "Beautiful Butterflies with a Flower",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 231,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31411-1/184139.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31411-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31411",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -36801,6 +37815,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/76244-1/130127.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/76244-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/76244",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31398",
+      "rebrickableSetNum": "31398-1",
+      "name": "Mecha Super Robot",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 222,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31398-1/184133.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31398-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31398",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -37711,6 +38751,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/42625-1/140750.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/42625-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/42625",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "42717",
+      "rebrickableSetNum": "42717-1",
+      "name": "Family Dollhouse",
+      "year": 2027,
+      "theme": "Friends",
+      "pieces": 212,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42717-1/183660.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42717-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42717",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -39054,6 +40120,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "77088",
+      "rebrickableSetNum": "77088-1",
+      "name": "Guaco's Tacos",
+      "year": 2027,
+      "theme": "Fortnite",
+      "pieces": 193,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/77088-1/183725.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/77088-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/77088",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "10794",
       "rebrickableSetNum": "10794-1",
       "name": "Team Spidey Web Spinner Headquarters",
@@ -39184,6 +40276,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71876",
+      "rebrickableSetNum": "71876-1",
+      "name": "Kai's Red Fire Dragon",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 191,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71876-1/184165.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71876-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71876",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40651",
       "rebrickableSetNum": "40651-1",
       "name": "Australia Postcard",
@@ -39193,6 +40311,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40651-1/131377.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40651-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40651",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31395",
+      "rebrickableSetNum": "31395-1",
+      "name": "Cute Animals: Baby Penguins",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 190,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31395-1/184129.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31395-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31395",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -40848,6 +41992,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "75476",
+      "rebrickableSetNum": "75476-1",
+      "name": "Endor Battle Pack",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 168,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75476-1/184176.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75476-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75476",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40812",
       "rebrickableSetNum": "40812-1",
       "name": "Snowman Ornaments",
@@ -41264,6 +42434,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "75464",
+      "rebrickableSetNum": "75464-1",
+      "name": "Anakin Skywalker's Jedi Starfighter",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 160,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75464-1/184175.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75464-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75464",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40780",
       "rebrickableSetNum": "40780-1",
       "name": "Birthday Cake",
@@ -41394,6 +42590,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "40977",
+      "rebrickableSetNum": "40977-1",
+      "name": "Hearts of Love",
+      "year": 2027,
+      "theme": "Seasonal / Valentine",
+      "pieces": 158,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/40977-1/184461.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/40977-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/40977",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "42714",
       "rebrickableSetNum": "42714-1",
       "name": "Birthday Party Cupcake",
@@ -41429,6 +42651,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/40889-1/182520.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/40889-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/40889",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "31396",
+      "rebrickableSetNum": "31396-1",
+      "name": "Magical Mermaid",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 157,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31396-1/184131.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31396-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31396",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -41767,6 +43015,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/43223-1/127547.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/43223-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/43223",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "71875",
+      "rebrickableSetNum": "71875-1",
+      "name": "Lloyd vs. Ras Spinner Battle",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 153,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71875-1/181870.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71875-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71875",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -42148,6 +43422,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "34106",
+      "rebrickableSetNum": "34106-1",
+      "name": "Spriinkles - Birthday Party Elephant",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 149,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34106-1/183942.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34106-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34106",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "43283",
       "rebrickableSetNum": "43283-1",
       "name": "Cinderella Animal Friends Castle",
@@ -42365,6 +43665,58 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60373-1/130949.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60373-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60373",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "34101",
+      "rebrickableSetNum": "34101-1",
+      "name": "Melodii - Music Unicorn",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 146,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34101-1/183886.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34101-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34101",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "34102",
+      "rebrickableSetNum": "34102-1",
+      "name": "Sunnii – Flower Bunny",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 146,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34102-1/183915.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34102-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34102",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -42720,6 +44072,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "34105",
+      "rebrickableSetNum": "34105-1",
+      "name": "Yummii - Picnic Panda",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 139,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34105-1/183930.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34105-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34105",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "76963",
       "rebrickableSetNum": "76963-1",
       "name": "Baby Dinosaur Rescue Center",
@@ -42876,6 +44254,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "34104",
+      "rebrickableSetNum": "34104-1",
+      "name": "Swiftii - Adventure Puppy",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 137,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34104-1/183916.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34104-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34104",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "11214",
       "rebrickableSetNum": "11214-1",
       "name": "Fairy Roller Coaster and Tea Party",
@@ -43015,6 +44419,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/75580-1/139463.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/75580-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/75580",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "34103",
+      "rebrickableSetNum": "34103-1",
+      "name": "Charlii – Trendy Cat",
+      "year": 2027,
+      "theme": "Cutelings",
+      "pieces": 135,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/34103-1/183901.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/34103-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/34103",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -43578,6 +45008,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "31399",
+      "rebrickableSetNum": "31399-1",
+      "name": "Micro Cyber Spaceship",
+      "year": 2027,
+      "theme": "Creator / Creator 3-in-1",
+      "pieces": 126,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/31399-1/184134.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/31399-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/31399",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "40904",
       "rebrickableSetNum": "40904-1",
       "name": "Festive Gingerbread Lantern",
@@ -43994,6 +45450,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "75463",
+      "rebrickableSetNum": "75463-1",
+      "name": "Luke Skywalker's X-Wing Microfighter",
+      "year": 2027,
+      "theme": "Star Wars",
+      "pieces": 120,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/75463-1/184174.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/75463-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/75463",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "76302",
       "rebrickableSetNum": "76302-1",
       "name": "Superman Mech vs. Lex Luthor",
@@ -44133,6 +45615,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60492-1/173027.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60492-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60492",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11229",
+      "rebrickableSetNum": "11229-1",
+      "name": "Creative Flowers",
+      "year": 2027,
+      "theme": "Other",
+      "pieces": 117,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11229-1/184471.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11229-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11229",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -44341,6 +45849,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/11204-1/156935.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/11204-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/11204",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "42244",
+      "rebrickableSetNum": "42244-1",
+      "name": "Dune Buggy",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 113,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/42244-1/184424.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/42244-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/42244",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -44679,6 +46213,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/41733-1/131806.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/41733-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/41733",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "71880",
+      "rebrickableSetNum": "71880-1",
+      "name": "Arin's Transforming Bike",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 108,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71880-1/184168.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71880-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71880",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -46932,6 +48492,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "72118",
+      "rebrickableSetNum": "72118-1",
+      "name": "All-in-One Activator (with SMART Brick)",
+      "year": 2027,
+      "theme": "Other",
+      "pieces": 81,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/72118-1/184140.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/72118-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/72118",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "60485",
       "rebrickableSetNum": "60485-1",
       "name": "Hot Rod",
@@ -47374,6 +48960,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11532",
+      "rebrickableSetNum": "11532-1",
+      "name": "Buttercup Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 78,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11532-1/182954.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11532-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11532",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "60481",
       "rebrickableSetNum": "60481-1",
       "name": "Rides – Police Truck",
@@ -47410,7 +49022,7 @@
       "rebrickableUrl": "https://rebrickable.com/sets/77053-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/77053",
       "pricerunnerUrl": null,
-      "retiringSoon": true,
+      "retiringSoon": false,
       "retired": false,
       "availability": null,
       "exitDate": null,
@@ -47608,6 +49220,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11536",
+      "rebrickableSetNum": "11536-1",
+      "name": "Nasturtium Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 75,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11536-1/182984.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11536-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11536",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "21251",
       "rebrickableSetNum": "21251-1",
       "name": "Steve's Desert Expedition",
@@ -47773,6 +49411,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/10416-1/133815.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/10416-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/10416",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11537",
+      "rebrickableSetNum": "11537-1",
+      "name": "Chicory Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 73,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11537-1/182994.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11537-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11537",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -48163,6 +49827,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/60376-1/130693.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/60376-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/60376",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11535",
+      "rebrickableSetNum": "11535-1",
+      "name": "Sweet Pea Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 69,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11535-1/182983.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11535-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11535",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,
@@ -48908,6 +50598,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "30761",
+      "rebrickableSetNum": "30761-1",
+      "name": "Sun, Earth and Moon in Orbit Mini-Build",
+      "year": 2027,
+      "theme": "Technic",
+      "pieces": 62,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/30761-1/184199.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/30761-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/30761",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "30709",
       "rebrickableSetNum": "30709-1",
       "name": "Ferrari 499P - Hypercar",
@@ -49480,6 +51196,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "71873",
+      "rebrickableSetNum": "71873-1",
+      "name": "Cole vs. Evil Cole Spinner",
+      "year": 2027,
+      "theme": "Ninjago",
+      "pieces": 58,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/71873-1/181860.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/71873-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/71873",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "30734",
       "rebrickableSetNum": "30734-1",
       "name": "Mini F1 ACADEMY Car",
@@ -49740,6 +51482,32 @@
       "lastCheckedAt": null
     },
     {
+      "setNum": "11534",
+      "rebrickableSetNum": "11534-1",
+      "name": "Bluebell Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 57,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11534-1/182973.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11534-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11534",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
       "setNum": "10427",
       "rebrickableSetNum": "10427-1",
       "name": "Interactive Adventure Train",
@@ -49827,6 +51595,32 @@
       "imageUrl": "https://cdn.rebrickable.com/media/sets/912304-1/134444.jpg",
       "rebrickableUrl": "https://rebrickable.com/sets/912304-1/",
       "legoDkUrl": "https://www.lego.com/da-dk/product/912304",
+      "pricerunnerUrl": null,
+      "retiringSoon": false,
+      "retired": false,
+      "availability": null,
+      "exitDate": null,
+      "legoPriceDkk": null,
+      "latestMinPriceDkk": null,
+      "medianPrice1yDkk": null,
+      "pctVsListPrice": null,
+      "pctVsMedian1y": null,
+      "pctChange7d": null,
+      "pctChange30d": null,
+      "latestShopsInStock": null,
+      "latestCheapestShop": null,
+      "lastCheckedAt": null
+    },
+    {
+      "setNum": "11533",
+      "rebrickableSetNum": "11533-1",
+      "name": "Malva Flowers",
+      "year": 2027,
+      "theme": "Botanicals",
+      "pieces": 56,
+      "imageUrl": "https://cdn.rebrickable.com/media/sets/11533-1/182963.jpg",
+      "rebrickableUrl": "https://rebrickable.com/sets/11533-1/",
+      "legoDkUrl": "https://www.lego.com/da-dk/product/11533",
       "pricerunnerUrl": null,
       "retiringSoon": false,
       "retired": false,

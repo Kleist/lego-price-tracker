@@ -6034,5 +6034,39 @@
         "url": "https://www.coolshop.dk/produkt/lego-technic-mercedes-benz-g-500-professional-line-42177/23N4WX/"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 1900,
+    "legoPriceDkk": null,
+    "shopsInStock": 3,
+    "retiringSoon": false,
+    "cheapestShop": "Bog & idé",
+    "offers": [
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 1900,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3455085884/Legetoej/LEGO-Mercedes-Benz-G-500-Professional-Line-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1919,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3455085884/Legetoej/LEGO-Mercedes-Benz-G-500-Professional-Line-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1945,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3455085884/Legetoej/LEGO-Mercedes-Benz-G-500-Professional-Line-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1949,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-mercedes-benz-g-500-professional-line-42177/23N4WX/"
+      }
+    ]
   }
 ]

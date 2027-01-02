@@ -2646,5 +2646,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3200217901/Legetoej/LEGO-Art-World-Map-31203-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 10441,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 10441,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3200217901/Legetoej/LEGO-Art-World-Map-31203-Sammenlign-Priser"
+      }
+    ]
   }
 ]

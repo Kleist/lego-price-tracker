@@ -5918,5 +5918,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3331548059/Legetoej/LEGO-DC-Batman-The-Classic-TV-Series-Batmobile-Set-and-DC-Collectibles-76328-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 1803,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 1803,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3331548059/Legetoej/LEGO-DC-Batman-The-Classic-TV-Series-Batmobile-Set-and-DC-Collectibles-76328-Sammenlign-Priser"
+      }
+    ]
   }
 ]

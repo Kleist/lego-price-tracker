@@ -6028,5 +6028,39 @@
         "url": "https://www.pricerunner.dk/pl/72-3330455810/Legetoej/LEGO-Harry-Potter-Vindelhuset-%E2%80%93-samlerudgave-76437-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 3545,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1999,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-vindelhuset-76437/23NX8T/"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 2862,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3330455810/Legetoej/LEGO-Harry-Potter-Vindelhuset-%E2%80%93-samlerudgave-76437-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 3545,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3330455810/Legetoej/LEGO-Harry-Potter-Vindelhuset-%E2%80%93-samlerudgave-76437-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 3545,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3330455810/Legetoej/LEGO-Harry-Potter-Vindelhuset-%E2%80%93-samlerudgave-76437-Sammenlign-Priser"
+      }
+    ]
   }
 ]

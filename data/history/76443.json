@@ -6074,5 +6074,51 @@
         "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 360,
+    "legoPriceDkk": null,
+    "shopsInStock": 4,
+    "retiringSoon": false,
+    "cheapestShop": "Klovnen Tulles Legetøj",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 341,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-hagrid-tm-og-harrys-motorcykeltur-76443/23Q4CY/"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 360,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 365,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 392,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 449,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
+      },
+      {
+        "shop": "Matas",
+        "priceDkk": 450,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3381709043/Legetoej/LEGO-Harry-Potter-Hagrid-og-Harrys-Motorcykeltur-76443-Sammenlign-Priser"
+      }
+    ]
   }
 ]

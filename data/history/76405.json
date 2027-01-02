@@ -4964,5 +4964,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3202508395/Legetoej/LEGO-Harry-Potter-Hogwarts-Express-Collectors-Edition-76405-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 6495,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 6495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3202508395/Legetoej/LEGO-Harry-Potter-Hogwarts-Express-Collectors-Edition-76405-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -6326,5 +6326,99 @@
         "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 1244,
+    "legoPriceDkk": null,
+    "shopsInStock": 13,
+    "retiringSoon": false,
+    "cheapestShop": "Coolshop.dk",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1244,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-ducati-panigale-v4-s-motorcykel-42202/23Q4EU/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 1244,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1244,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1244,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 1349,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1357,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 1392,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 1409,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 1410,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 1443,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1445,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1495,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 1506,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      },
+      {
+        "shop": "Pipilegetøj",
+        "priceDkk": 1550,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3380967385/Legetoej/LEGO-Technic-Ducati-Panigale-V4-S-motorcykel-42202-Sammenlign-Priser"
+      }
+    ]
   }
 ]

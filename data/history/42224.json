@@ -3644,5 +3644,105 @@
         "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 849,
+    "legoPriceDkk": 1200,
+    "shopsInStock": 14,
+    "retiringSoon": false,
+    "cheapestShop": "MID Hobby",
+    "offers": [
+      {
+        "shop": "MID Hobby",
+        "priceDkk": 849,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 861,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 869,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 959,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 959,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klovnen Tulles Legetøj",
+        "priceDkk": 960,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 961,
+        "inStock": true,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-porsche-911-gt3-r-rexy-ao-racing-racerbil-42224/23V4SZ/"
+      },
+      {
+        "shop": "Coolshop",
+        "priceDkk": 961,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Spelexperten",
+        "priceDkk": 965,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 988,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 1034,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Geekd",
+        "priceDkk": 1079,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Føtex",
+        "priceDkk": 1120,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bog & idé",
+        "priceDkk": 1150,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1200,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3451164753/Legetoej/LEGO-Porsche-911-GT3-R-Rexy-AO-Racing-Racerbil-Sammenlign-Priser"
+      }
+    ]
   }
 ]

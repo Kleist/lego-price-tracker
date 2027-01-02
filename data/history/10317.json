@@ -5902,5 +5902,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3205724629/Legetoej/Lego-Icons-Land-Rover-Classic-Defender-90-10317-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 4342,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "CDON DK",
+    "offers": [
+      {
+        "shop": "CDON DK",
+        "priceDkk": 4342,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3205724629/Legetoej/Lego-Icons-Land-Rover-Classic-Defender-90-10317-Sammenlign-Priser"
+      }
+    ]
   }
 ]

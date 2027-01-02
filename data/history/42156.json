@@ -5918,5 +5918,21 @@
         "url": "https://www.pricerunner.dk/pl/72-3206043907/Legetoej/Lego-Technic-Peugeot-9X8-24H-Le-Mans-Hybrid-Hypercar-42156-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 1349,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Toyspace",
+    "offers": [
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1349,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3206043907/Legetoej/Lego-Technic-Peugeot-9X8-24H-Le-Mans-Hybrid-Hypercar-42156-Sammenlign-Priser"
+      }
+    ]
   }
 ]

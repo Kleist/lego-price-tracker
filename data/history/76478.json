@@ -2086,5 +2086,45 @@
         "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 818,
+    "legoPriceDkk": 1000,
+    "shopsInStock": 5,
+    "retiringSoon": false,
+    "cheapestShop": "Proshop.dk",
+    "offers": [
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 818,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
+      },
+      {
+        "shop": "happii.dk",
+        "priceDkk": 861,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
+      },
+      {
+        "shop": "Merlin",
+        "priceDkk": 894,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 894,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 1000,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489536669/Legetoej/LEGO-Harry-Potter-76478-Dumbledores-Kontor-Sammenlign-Priser"
+      }
+    ]
   }
 ]

@@ -5956,5 +5956,27 @@
         "url": "https://www.pricerunner.dk/pl/72-3201564681/Legetoej/Lego-Technic-Ferrari-Daytona-SP3-42143-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 3849,
+    "legoPriceDkk": null,
+    "shopsInStock": 1,
+    "retiringSoon": false,
+    "cheapestShop": "Klodsbiksen",
+    "offers": [
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 3499,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-technic-ferrari-daytona-sp3-42143/23AU5S/"
+      },
+      {
+        "shop": "Klodsbiksen",
+        "priceDkk": 3849,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3201564681/Legetoej/Lego-Technic-Ferrari-Daytona-SP3-42143-Sammenlign-Priser"
+      }
+    ]
   }
 ]

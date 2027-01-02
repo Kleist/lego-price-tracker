@@ -2306,5 +2306,81 @@
         "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "minPriceDkk": 1489,
+    "legoPriceDkk": 2000,
+    "shopsInStock": 9,
+    "retiringSoon": false,
+    "cheapestShop": "BR-Legetøj",
+    "offers": [
+      {
+        "shop": "BR-Legetøj",
+        "priceDkk": 1489,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "Bilka",
+        "priceDkk": 1489,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "Proshop.dk",
+        "priceDkk": 1497,
+        "inStock": false,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "avXperten",
+        "priceDkk": 1575,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "CS MEGASTORE",
+        "priceDkk": 1593,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "Coolshop.dk",
+        "priceDkk": 1627,
+        "inStock": false,
+        "url": "https://www.coolshop.dk/produkt/lego-harry-potter-tm-hogwarts-tm-slottet-oestfloejen-76473/23X6ZQ/"
+      },
+      {
+        "shop": "Komplett.dk",
+        "priceDkk": 1629,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "Klodshelten",
+        "priceDkk": 1795,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "Toyspace",
+        "priceDkk": 1944,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "LEGO",
+        "priceDkk": 2000,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      },
+      {
+        "shop": "CDON DK",
+        "priceDkk": 2010,
+        "inStock": true,
+        "url": "https://www.pricerunner.dk/pl/72-3489030665/Legetoej/LEGO-Harry-Potter-76473-Hogwarts-Slottet-Sammenlign-Priser"
+      }
+    ]
   }
 ]
